@@ -1,0 +1,47 @@
+{
+  "chain": "arbitrum-one",
+  "pairs": 2393,
+  "by_class_and_zero_signer": {
+    "family_two_way|lookalike": {
+      "pairs": 1,
+      "usd": 299327.82
+    },
+    "family_two_way|other": {
+      "pairs": 5,
+      "usd": 103554.68
+    },
+    "family_two_way|victim": {
+      "pairs": 2105,
+      "usd": 37170829.13
+    },
+    "no_prior_one_way|other": {
+      "pairs": 1,
+      "usd": 3.55
+    },
+    "no_prior_one_way|victim": {
+      "pairs": 1,
+      "usd": 0.0
+    },
+    "prior_contact|other": {
+      "pairs": 211,
+      "usd": 389955.21
+    },
+    "prior_contact|victim": {
+      "pairs": 51,
+      "usd": 1295110.58
+    },
+    "self_pair|victim": {
+      "pairs": 18,
+      "usd": 1464.46
+    }
+  },
+  "payout_signer": {
+    "victim": 2390,
+    "other": 2,
+    "lookalike": 1
+  },
+  "zero_method": {
+    "transfer": 2192,
+    "other": 201
+  }
+}

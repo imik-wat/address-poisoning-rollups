@@ -1,0 +1,40 @@
+{
+ "note": "end of each chain's corpus: the last block pulled, the last block with a log and its time (Unix seconds); from checks/corpus_index.py",
+ "chains": {
+  "arbitrum-one": {
+   "chunks": 99,
+   "last_chunk": "chunk_000490000000_000491701806",
+   "end_block": 491701805,
+   "last_log_block": 491701805,
+   "last_log_ts": 1786018705
+  },
+  "base": {
+   "chunks": 10,
+   "last_chunk": "chunk_000045000000_000049743280",
+   "end_block": 49743279,
+   "last_log_block": 49743279,
+   "last_log_ts": 1786275905
+  },
+  "optimism": {
+   "chunks": 32,
+   "last_chunk": "chunk_000155000000_000155265270",
+   "end_block": 155265269,
+   "last_log_block": 155265269,
+   "last_log_ts": 1786129315
+  },
+  "polygon-zkevm": {
+   "chunks": 7,
+   "last_chunk": "chunk_000030000000_000033391890",
+   "end_block": 33391889,
+   "last_log_block": 33390594,
+   "last_log_ts": 1783089889
+  },
+  "zksync-era": {
+   "chunks": 15,
+   "last_chunk": "chunk_000070000000_000071454452",
+   "end_block": 71454451,
+   "last_log_block": 71454451,
+   "last_log_ts": 1785954934
+  }
+ }
+}

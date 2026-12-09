@@ -1,0 +1,131 @@
+{
+ "design": "docs/WP5_DESIGN.md (amendment 1)",
+ "row_groups_per_chunk": 2,
+ "large_usd": 1000000,
+ "chains": {
+  "arbitrum-one": [
+   {
+    "chunk": "chunk_000245000000_000250000000",
+    "row_groups": [
+     18,
+     19
+    ],
+    "of": 37,
+    "logs": 665303,
+    "U_usd": 1520658249.25,
+    "round_trip_share_of_U": 0.04850205788653445,
+    "large_share_of_U": 0.17678356360364006
+   },
+   {
+    "chunk": "chunk_000370000000_000375000000",
+    "row_groups": [
+     29,
+     30
+    ],
+    "of": 58,
+    "logs": 523854,
+    "U_usd": 2169438645.64,
+    "round_trip_share_of_U": 0.007486683980958037,
+    "large_share_of_U": 0.45730001408961607
+   },
+   {
+    "chunk": "chunk_000490000000_000491701806",
+    "row_groups": [
+     4,
+     5
+    ],
+    "of": 9,
+    "logs": 1325096,
+    "U_usd": 1335381034.09,
+    "round_trip_share_of_U": 0.004433937366738496,
+    "large_share_of_U": 0.30466814015448473
+   }
+  ],
+  "optimism": [
+   {
+    "chunk": "chunk_000080000000_000085000000",
+    "row_groups": [
+     8,
+     9
+    ],
+    "of": 16,
+    "logs": 647938,
+    "U_usd": 2797360670.1,
+    "round_trip_share_of_U": 0.7688686809998116,
+    "large_share_of_U": 0.010785173217784272
+   },
+   {
+    "chunk": "chunk_000120000000_000125000000",
+    "row_groups": [
+     114,
+     115
+    ],
+    "of": 229,
+    "logs": 297720,
+    "U_usd": 753002601.59,
+    "round_trip_share_of_U": 0.02847628573637031,
+    "large_share_of_U": 0.042906993952193294
+   },
+   {
+    "chunk": "chunk_000155000000_000155265270",
+    "row_groups": [
+     15,
+     16
+    ],
+    "of": 31,
+    "logs": 385812,
+    "U_usd": 2569686909.71,
+    "round_trip_share_of_U": 0.0012973683902142523,
+    "large_share_of_U": 0.002974244138900405
+   }
+  ],
+  "base": [
+   {
+    "chunk": "chunk_000025000000_000030000000",
+    "row_groups": [
+     614,
+     615
+    ],
+    "of": 1229,
+    "logs": 281161,
+    "U_usd": 3581708682.83,
+    "round_trip_share_of_U": 0.01880153845398287,
+    "large_share_of_U": 0.3018773753916394
+   },
+   {
+    "chunk": "chunk_000035000000_000040000000",
+    "row_groups": [
+     961,
+     962
+    ],
+    "of": 1922,
+    "logs": 662907,
+    "U_usd": 3911061823.39,
+    "round_trip_share_of_U": 0.001900926886744423,
+    "large_share_of_U": 0.5503884265134509
+   },
+   {
+    "chunk": "chunk_000045000000_000049743280",
+    "row_groups": [
+     606,
+     607
+    ],
+    "of": 1213,
+    "logs": 657067,
+    "U_usd": 8774147119.38,
+    "round_trip_share_of_U": 0.8903003781334132,
+    "large_share_of_U": 0.922779054613949
+   }
+  ]
+ },
+ "range": {
+  "round_trip_share_of_U": [
+   0.0012973683902142523,
+   0.8903003781334132
+  ],
+  "large_share_of_U": [
+   0.002974244138900405,
+   0.922779054613949
+  ]
+ }
+}

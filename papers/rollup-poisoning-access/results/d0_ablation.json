@@ -1,0 +1,201 @@
+{
+ "window_days": 30,
+ "cells": {
+  "d0": "no time-respecting match, no sender check",
+  "d1": "time-respecting match, no sender check",
+  "s": "sender check (and V != L), no time-respecting match",
+  "d2": "time-respecting match and sender check (and V != L)"
+ },
+ "scope": "step-4 pairs (every pair with a non-zero V->L payment after its first zero-value log and no earlier non-zero transfer between V and L); complete for successes and loss, not for attempts",
+ "chains": {
+  "arbitrum-one": {
+   "d0": {
+    "successes": 2393,
+    "stable_usd": 39260245.43,
+    "classes_on_step4_pairs": {
+     "poisoning_success": 2393,
+     "poisoning_attempt": 322
+    }
+   },
+   "d1": {
+    "successes": 219,
+    "stable_usd": 392223.06,
+    "classes_on_step4_pairs": {
+     "no_time_respecting_poison": 2259,
+     "poisoning_success": 219,
+     "poisoning_attempt": 171,
+     "known_counterparty": 66
+    }
+   },
+   "s": {
+    "successes": 218,
+    "stable_usd": 792841.26,
+    "classes_on_step4_pairs": {
+     "no_other_signed_poison": 2326,
+     "poisoning_success": 218,
+     "poisoning_attempt": 171
+    }
+   },
+   "d2": {
+    "successes": 212,
+    "stable_usd": 389958.76,
+    "classes_on_step4_pairs": {
+     "no_time_respecting_poison": 2259,
+     "poisoning_success": 212,
+     "poisoning_attempt": 171,
+     "no_other_signed_poison": 72,
+     "known_counterparty": 1
+    }
+   },
+   "s_and_d0": 218,
+   "s_and_d1": 212,
+   "s_and_d2": 212,
+   "d2_not_s": 0,
+   "s_not_d2": {
+    "pairs": 6,
+    "stable_usd": 402882.5,
+    "max_pair_usd": 299327.82,
+    "d1_class": {
+     "no_time_respecting_poison": 4,
+     "known_counterparty": 2
+    }
+   }
+  },
+  "optimism": {
+   "d0": {
+    "successes": 280,
+    "stable_usd": 1067637.44,
+    "classes_on_step4_pairs": {
+     "poisoning_success": 280,
+     "poisoning_attempt": 64
+    }
+   },
+   "d1": {
+    "successes": 56,
+    "stable_usd": 27392.07,
+    "classes_on_step4_pairs": {
+     "no_time_respecting_poison": 236,
+     "poisoning_success": 56,
+     "poisoning_attempt": 32,
+     "known_counterparty": 20
+    }
+   },
+   "s": {
+    "successes": 62,
+    "stable_usd": 32037.85,
+    "classes_on_step4_pairs": {
+     "no_other_signed_poison": 245,
+     "poisoning_success": 62,
+     "poisoning_attempt": 36,
+     "self_pair": 1
+    }
+   },
+   "d2": {
+    "successes": 54,
+    "stable_usd": 27360.32,
+    "classes_on_step4_pairs": {
+     "no_time_respecting_poison": 236,
+     "poisoning_success": 54,
+     "poisoning_attempt": 32,
+     "no_other_signed_poison": 20,
+     "known_counterparty": 1,
+     "self_pair": 1
+    }
+   },
+   "s_and_d0": 62,
+   "s_and_d1": 54,
+   "s_and_d2": 54,
+   "d2_not_s": 0,
+   "s_not_d2": {
+    "pairs": 8,
+    "stable_usd": 4677.54,
+    "max_pair_usd": 4667.39,
+    "d1_class": {
+     "known_counterparty": 4,
+     "no_time_respecting_poison": 4
+    }
+   }
+  },
+  "base": {
+   "d0": {
+    "successes": 1864,
+    "stable_usd": 4655638.81,
+    "classes_on_step4_pairs": {
+     "poisoning_success": 1864,
+     "poisoning_attempt": 163
+    }
+   },
+   "d1": {
+    "successes": 186,
+    "stable_usd": 594070.34,
+    "classes_on_step4_pairs": {
+     "no_time_respecting_poison": 1722,
+     "poisoning_success": 186,
+     "poisoning_attempt": 94,
+     "known_counterparty": 25
+    }
+   },
+   "s": {
+    "successes": 189,
+    "stable_usd": 621499.49,
+    "classes_on_step4_pairs": {
+     "no_other_signed_poison": 1738,
+     "poisoning_success": 189,
+     "poisoning_attempt": 96,
+     "known_counterparty": 4
+    }
+   },
+   "d2": {
+    "successes": 181,
+    "stable_usd": 593099.3,
+    "classes_on_step4_pairs": {
+     "no_time_respecting_poison": 1722,
+     "poisoning_success": 181,
+     "poisoning_attempt": 94,
+     "no_other_signed_poison": 23,
+     "known_counterparty": 7
+    }
+   },
+   "s_and_d0": 189,
+   "s_and_d1": 181,
+   "s_and_d2": 181,
+   "d2_not_s": 0,
+   "s_not_d2": {
+    "pairs": 8,
+    "stable_usd": 28400.19,
+    "max_pair_usd": 24000.0,
+    "d1_class": {
+     "no_time_respecting_poison": 5,
+     "known_counterparty": 3
+    }
+   }
+  }
+ },
+ "pooled": {
+  "d0": {
+   "successes": 4537,
+   "stable_usd": 44983521.68
+  },
+  "d1": {
+   "successes": 461,
+   "stable_usd": 1013685.47
+  },
+  "s": {
+   "successes": 469,
+   "stable_usd": 1446378.6
+  },
+  "d2": {
+   "successes": 447,
+   "stable_usd": 1010418.38
+  },
+  "s_and_d0": 469,
+  "s_and_d1": 447,
+  "s_and_d2": 447,
+  "d2_not_s": 0,
+  "s_not_d2": {
+   "pairs": 22,
+   "stable_usd": 435960.23,
+   "max_pair_usd": 299327.82
+  }
+ }
+}

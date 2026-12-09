@@ -1,0 +1,66 @@
+{
+  "chain": "base",
+  "pairs_relabelled": 2027,
+  "d0_reproduces_pipeline": true,
+  "window_days": 30,
+  "match_rule": {
+    "d1, d2": "any counterparty X != L with L's 4/4 display key, before t",
+    "d1b, d2b": "the detector's recorded best match only, before t"
+  },
+  "d0": {
+    "classes": {
+      "poisoning_success": 1864,
+      "poisoning_attempt": 163
+    },
+    "successes": 1864,
+    "victims": 1847,
+    "stable_usd": 4655638.81
+  },
+  "d1": {
+    "classes": {
+      "no_time_respecting_poison": 1722,
+      "poisoning_success": 186,
+      "poisoning_attempt": 94,
+      "known_counterparty": 25
+    },
+    "successes": 186,
+    "victims": 184,
+    "stable_usd": 594070.34
+  },
+  "d2": {
+    "classes": {
+      "no_time_respecting_poison": 1722,
+      "poisoning_success": 181,
+      "poisoning_attempt": 94,
+      "no_other_signed_poison": 23,
+      "known_counterparty": 7
+    },
+    "successes": 181,
+    "victims": 179,
+    "stable_usd": 593099.3
+  },
+  "d1b": {
+    "classes": {
+      "no_time_respecting_poison": 1735,
+      "poisoning_success": 149,
+      "known_counterparty": 75,
+      "poisoning_attempt": 68
+    },
+    "successes": 149,
+    "victims": 147,
+    "stable_usd": 204501.62
+  },
+  "d2b": {
+    "classes": {
+      "no_time_respecting_poison": 1735,
+      "poisoning_success": 145,
+      "poisoning_attempt": 68,
+      "known_counterparty": 58,
+      "no_other_signed_poison": 21
+    },
+    "successes": 145,
+    "victims": 143,
+    "stable_usd": 204461.58
+  },
+  "d2_successes_that_were_d0_successes": 181
+}

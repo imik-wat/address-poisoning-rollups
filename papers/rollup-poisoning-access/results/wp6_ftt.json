@@ -1,0 +1,220 @@
+{
+ "design": "docs/WP6_DESIGN.md",
+ "window_days": 30,
+ "chains": {
+  "arbitrum-one": {
+   "inbound": {
+    "pairs": 14044,
+    "pairs_with_any_payment": 332,
+    "d0": {
+     "no_later_payment": 13712,
+     "known_counterparty": 183,
+     "poisoning_success": 81,
+     "poisoning_attempt": 68
+    },
+    "d2": {
+     "no_later_payment": 13712,
+     "no_time_respecting_poison": 184,
+     "known_counterparty": 145,
+     "no_other_signed_poison": 2,
+     "poisoning_success": 1
+    },
+    "d2_successes": 1,
+    "d2_loss_F_usd": 0.0,
+    "d2_delay_median_s": 85.0,
+    "d2_successes_r_with_code": 0,
+    "d0_only": {
+     "d0_not_d2": 80,
+     "by_d2_class": {
+      "no_time_respecting_poison": 48,
+      "known_counterparty": 32
+     },
+     "no_match_pairs": 48,
+     "no_match_victims": 48,
+     "no_match_recipients": 44,
+     "no_match_contracts": 226,
+     "no_match_signers": 14
+    }
+   },
+   "outbound": {
+    "pairs": 1159861,
+    "pairs_with_any_payment": 272,
+    "d0": {
+     "no_later_payment": 1159589,
+     "known_counterparty": 115,
+     "poisoning_success": 79,
+     "poisoning_attempt": 78
+    },
+    "d2": {
+     "no_later_payment": 1159589,
+     "no_time_respecting_poison": 103,
+     "poisoning_success": 57,
+     "poisoning_attempt": 56,
+     "no_other_signed_poison": 36,
+     "known_counterparty": 20
+    },
+    "d2_successes": 57,
+    "d2_loss_F_usd": 177482.94,
+    "d2_delay_median_s": 430400.0,
+    "d2_successes_r_with_code": 6,
+    "d0_only": {
+     "d0_not_d2": 22,
+     "by_d2_class": {
+      "no_time_respecting_poison": 21,
+      "known_counterparty": 1
+     },
+     "no_match_pairs": 21,
+     "no_match_victims": 21,
+     "no_match_recipients": 21,
+     "no_match_contracts": 5,
+     "no_match_signers": 21
+    }
+   },
+   "pairs_overlap": {
+    "success_pairs": 57,
+    "also_zero_value_d2": 47,
+    "dust_only": 1,
+    "new_pairs": 9,
+    "new_loss_F_usd": 154714.03,
+    "new_loss_F_max_usd": 82360.81,
+    "new_with_code": 0,
+    "with_code": 6,
+    "with_code_also_zero_value_d2": 6,
+    "with_code_len_7702": 4,
+    "loss_F_usd": 177482.94
+   }
+  },
+  "optimism": {
+   "inbound": {
+    "pairs": 9572,
+    "pairs_with_any_payment": 9512,
+    "d0": {
+     "poisoning_success": 5686,
+     "known_counterparty": 3217,
+     "poisoning_attempt": 609,
+     "no_later_payment": 60
+    },
+    "d2": {
+     "no_time_respecting_poison": 5611,
+     "known_counterparty": 3888,
+     "no_later_payment": 60,
+     "poisoning_success": 11,
+     "poisoning_attempt": 2
+    },
+    "d2_successes": 11,
+    "d2_loss_F_usd": 0.0,
+    "d2_delay_median_s": 68.0,
+    "d2_successes_r_with_code": 0,
+    "d0_only": {
+     "d0_not_d2": 5678,
+     "by_d2_class": {
+      "no_time_respecting_poison": 4870,
+      "known_counterparty": 808
+     },
+     "no_match_pairs": 4870,
+     "no_match_victims": 4286,
+     "no_match_recipients": 4631,
+     "no_match_contracts": 1,
+     "no_match_signers": 1
+    }
+   },
+   "outbound": {
+    "pairs": 326679,
+    "pairs_with_any_payment": 1802,
+    "d0": {
+     "no_later_payment": 324877,
+     "known_counterparty": 1787,
+     "poisoning_success": 8,
+     "poisoning_attempt": 7
+    },
+    "d2": {
+     "no_later_payment": 324877,
+     "known_counterparty": 1765,
+     "no_time_respecting_poison": 22,
+     "poisoning_success": 8,
+     "poisoning_attempt": 7
+    },
+    "d2_successes": 8,
+    "d2_loss_F_usd": 0.0,
+    "d2_delay_median_s": 40913.0,
+    "d2_successes_r_with_code": 0,
+    "d0_only": {
+     "d0_not_d2": 0,
+     "by_d2_class": {},
+     "no_match_pairs": 0,
+     "no_match_victims": 0,
+     "no_match_recipients": 0,
+     "no_match_contracts": 0,
+     "no_match_signers": 0
+    }
+   },
+   "pairs_overlap": {
+    "success_pairs": 17,
+    "also_zero_value_d2": 9,
+    "dust_only": 0,
+    "new_pairs": 8,
+    "new_loss_F_usd": 0.0,
+    "new_loss_F_max_usd": 0.0,
+    "new_with_code": 0,
+    "with_code": 0,
+    "with_code_also_zero_value_d2": 0,
+    "with_code_len_7702": 0,
+    "loss_F_usd": 0.0
+   }
+  },
+  "base": {
+   "outbound": {
+    "pairs": 17155,
+    "pairs_with_any_payment": 1,
+    "d0": {
+     "no_later_payment": 17154,
+     "known_counterparty": 1
+    },
+    "d2": {
+     "no_later_payment": 17154,
+     "known_counterparty": 1
+    },
+    "d2_successes": 0,
+    "d2_loss_F_usd": 0.0,
+    "d2_delay_median_s": null,
+    "d2_successes_r_with_code": 0,
+    "d0_only": {
+     "d0_not_d2": 0,
+     "by_d2_class": {},
+     "no_match_pairs": 0,
+     "no_match_victims": 0,
+     "no_match_recipients": 0,
+     "no_match_contracts": 0,
+     "no_match_signers": 0
+    }
+   },
+   "pairs_overlap": {
+    "success_pairs": 0,
+    "also_zero_value_d2": 0,
+    "dust_only": 0,
+    "new_pairs": 0,
+    "new_loss_F_usd": 0.0,
+    "new_loss_F_max_usd": 0.0,
+    "new_with_code": 0,
+    "with_code": 0,
+    "with_code_also_zero_value_d2": 0,
+    "with_code_len_7702": 0,
+    "loss_F_usd": 0.0
+   }
+  }
+ },
+ "pooled_pairs_overlap": {
+  "success_pairs": 74,
+  "also_zero_value_d2": 56,
+  "dust_only": 1,
+  "new_pairs": 17,
+  "new_loss_F_usd": 154714.03,
+  "new_with_code": 0,
+  "with_code": 6,
+  "with_code_also_zero_value_d2": 6,
+  "with_code_len_7702": 4,
+  "loss_F_usd": 177482.94,
+  "new_loss_F_max_usd": 82360.81
+ },
+ "note": "pairs_overlap counts distinct (V, r) once over both orientations; successes are not yet validated by reading (design)"
+}

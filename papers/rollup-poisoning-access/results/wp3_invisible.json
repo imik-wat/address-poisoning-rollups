@@ -1,0 +1,212 @@
+{
+ "note": "docs/WP3_INVISIBLE.md; no class is folded into a recall figure",
+ "measured": {
+  "victims_above_cap": {
+   "by_chain": {
+    "arbitrum-one": {
+     "ztt_candidates": 45031229,
+     "rows_matched_within_cap": 34760208,
+     "rows_of_capped_victims": 10271021,
+     "share_of_rows_capped": 0.228087
+    },
+    "optimism": {
+     "ztt_candidates": 8179754,
+     "rows_matched_within_cap": 5907088,
+     "rows_of_capped_victims": 2272666,
+     "share_of_rows_capped": 0.27784
+    },
+    "base": {
+     "ztt_candidates": 79124633,
+     "rows_matched_within_cap": 62195497,
+     "rows_of_capped_victims": 16929136,
+     "share_of_rows_capped": 0.213955
+    },
+    "zksync-era": {
+     "ztt_candidates": 1254963,
+     "rows_matched_within_cap": 967918,
+     "rows_of_capped_victims": 287045,
+     "share_of_rows_capped": 0.228728
+    },
+    "polygon-zkevm": {
+     "ztt_candidates": 86407,
+     "rows_matched_within_cap": 81423,
+     "rows_of_capped_victims": 4984,
+     "share_of_rows_capped": 0.057681
+    }
+   },
+   "sensitivity": {
+    "arbitrum-one@cap1024": {
+     "cap": 1024,
+     "ztt_candidates": 45031229,
+     "rows_matched_within_cap": 37282592,
+     "rows_of_capped_victims": 7748637,
+     "share_of_rows_capped": 0.172073,
+     "poisoning_candidates": 30594260
+    }
+   }
+  },
+  "payments_after_30_days": {
+   "arbitrum-one": {
+    "d2_successes_30_days": 212,
+    "d2_successes_end_of_data": 383,
+    "after_30_days": 171,
+    "loss_after_30_days_floor_usd": 428543.89
+   },
+   "optimism": {
+    "d2_successes_30_days": 54,
+    "d2_successes_end_of_data": 86,
+    "after_30_days": 32,
+    "loss_after_30_days_floor_usd": 43908.73
+   },
+   "base": {
+    "d2_successes_30_days": 181,
+    "d2_successes_end_of_data": 275,
+    "after_30_days": 94,
+    "loss_after_30_days_floor_usd": 43288.59
+   },
+   "pooled": {
+    "d2_successes_30_days": 447,
+    "d2_successes_end_of_data": 744,
+    "after_30_days": 297,
+    "loss_after_30_days_floor_usd": 515741.21
+   }
+  },
+  "crafted_near_misses_levels_2_3": {
+   "arbitrum-one": {
+    "pairs_level_3": 539692,
+    "pairs_level_2": 31161,
+    "level_3_label": "beyond chance",
+    "level_2_label": "partly beyond chance",
+    "outcome_positive_missed": 12
+   },
+   "optimism": {
+    "pairs_level_3": 83158,
+    "pairs_level_2": 5140,
+    "level_3_label": "beyond chance",
+    "level_2_label": "partly beyond chance",
+    "outcome_positive_missed": 0
+   },
+   "base": {
+    "pairs_level_3": 441366,
+    "pairs_level_2": 16482,
+    "level_3_label": "beyond chance",
+    "level_2_label": "partly beyond chance",
+    "outcome_positive_missed": 4
+   }
+  },
+  "levels_0_1": {
+   "arbitrum-one": {
+    "sampled_pairs": 10507,
+    "positive_in_sample": 999,
+    "estimate": 13742.1,
+    "ci95": [
+     12092.9,
+     15376.0
+    ],
+    "d0_positive_in_sample": 1588
+   },
+   "optimism": {
+    "sampled_pairs": 3520,
+    "positive_in_sample": 241,
+    "estimate": 3645.2,
+    "ci95": [
+     2811.1,
+     4506.8
+    ],
+    "d0_positive_in_sample": 379
+   },
+   "base": {
+    "sampled_pairs": 6654,
+    "positive_in_sample": 622,
+    "estimate": 20036.6,
+    "ci95": [
+     15724.5,
+     24808.9
+    ],
+    "d0_positive_in_sample": 986
+   }
+  },
+  "fake_token_lures": {
+   "arbitrum-one": {
+    "outbound": {
+     "rows_flagged_4_4": 15563747,
+     "candidate_rows": 28792018,
+     "exact_impersonators": 380
+    },
+    "inbound": {
+     "rows_flagged_4_4": 121938,
+     "candidate_rows": 28792018,
+     "exact_impersonators": 380
+    },
+    "note": "whole-history counterparty sets, exact impersonators only, no payout label (WP6); inbound rows on Arbitrum include an unresolved lead of a genuine router labelled as a lookalike"
+   },
+   "optimism": {
+    "outbound": {
+     "rows_flagged_4_4": 741134,
+     "candidate_rows": 950668,
+     "exact_impersonators": 2
+    },
+    "inbound": {
+     "rows_flagged_4_4": 51923,
+     "candidate_rows": 950668,
+     "exact_impersonators": 2
+    },
+    "note": "whole-history counterparty sets, exact impersonators only, no payout label (WP6); inbound rows on Arbitrum include an unresolved lead of a genuine router labelled as a lookalike"
+   },
+   "base": {
+    "outbound": {
+     "rows_flagged_4_4": 617322,
+     "candidate_rows": 1108942,
+     "exact_impersonators": 1
+    },
+    "inbound": {
+     "rows_flagged_4_4": 0,
+     "candidate_rows": 1108942,
+     "exact_impersonators": 1
+    },
+    "note": "whole-history counterparty sets, exact impersonators only, no payout label (WP6); inbound rows on Arbitrum include an unresolved lead of a genuine router labelled as a lookalike"
+   },
+   "zksync-era": {
+    "outbound": {
+     "rows_flagged_4_4": 0,
+     "candidate_rows": 1934706,
+     "exact_impersonators": 31
+    },
+    "inbound": {
+     "rows_flagged_4_4": 0,
+     "candidate_rows": 1934706,
+     "exact_impersonators": 31
+    },
+    "note": "whole-history counterparty sets, exact impersonators only, no payout label (WP6); inbound rows on Arbitrum include an unresolved lead of a genuine router labelled as a lookalike"
+   }
+  }
+ },
+ "not_measured": [
+  "dust lures (non-zero registry transfer below $1 from L to V)",
+  "lures in tokens outside the registry other than exact impersonators",
+  "native-value lures and native-value payments",
+  "rows removed by the systemic-address exclusion"
+ ],
+ "context_registry_share_of_transfer_logs": {
+  "arbitrum-one": {
+   "transfer_logs": 3120371412,
+   "registry_logs": 2140077033,
+   "registry_share": 0.68584
+  },
+  "optimism": {
+   "transfer_logs": 2528844292,
+   "registry_logs": 1153456306,
+   "registry_share": 0.45612
+  },
+  "base": {
+   "transfer_logs": 9468734929,
+   "registry_logs": 4334815410,
+   "registry_share": 0.457803
+  },
+  "zksync-era": {
+   "transfer_logs": 2175681014,
+   "registry_logs": 436682847,
+   "registry_share": 0.200711
+  }
+ }
+}

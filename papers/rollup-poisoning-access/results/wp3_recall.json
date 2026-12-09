@@ -1,0 +1,287 @@
+{
+ "design": "docs/WP3_DESIGN.md",
+ "window_days": 30,
+ "seed": 20261202,
+ "bootstrap": 2000,
+ "chains": {
+  "arbitrum-one": {
+   "caught": 212,
+   "missed_levels_2_3": 12,
+   "recall": 0.946429,
+   "wilson95": [
+    0.908711,
+    0.969093
+   ],
+   "cluster_boot95_by_address": [
+    0.91592,
+    0.973684
+   ],
+   "misses_by_level": {
+    "2": 2,
+    "3": 10
+   },
+   "misses_by_ab": [
+    {
+     "a": 3,
+     "b": 5,
+     "n": 4
+    },
+    {
+     "a": 5,
+     "b": 3,
+     "n": 3
+    },
+    {
+     "a": 2,
+     "b": 5,
+     "n": 2
+    },
+    {
+     "a": 3,
+     "b": 4,
+     "n": 2
+    },
+    {
+     "a": 4,
+     "b": 3,
+     "n": 1
+    }
+   ],
+   "rules": {
+    "a4b4": {
+     "recall": 0.946429,
+     "wilson95": [
+      0.908711,
+      0.969093
+     ]
+    },
+    "a3b4": {
+     "recall": 0.973214,
+     "wilson95": [
+      0.942804,
+      0.987667
+     ]
+    },
+    "L3": {
+     "recall": 0.991071,
+     "wilson95": [
+      0.968036,
+      0.997548
+     ]
+    }
+   },
+   "outcome_positive_levels_0_1": {
+    "sampled_pairs": 10507,
+    "positive_in_sample": 999,
+    "estimate": 13742.1,
+    "ci95": [
+     12092.9,
+     15376.0
+    ],
+    "d0_positive_in_sample": 1588
+   },
+   "pairs_flagged_in_frame": {
+    "a4b4": 7017199,
+    "a3b4": 7355383,
+    "L3": 7565065
+   },
+   "floor_if_every_level_0_1_pair_were_an_attack": 0.01518
+  },
+  "optimism": {
+   "caught": 54,
+   "missed_levels_2_3": 0,
+   "recall": 1.0,
+   "wilson95": [
+    0.933586,
+    1.0
+   ],
+   "cluster_boot95_by_address": [
+    1.0,
+    1.0
+   ],
+   "misses_by_level": {},
+   "misses_by_ab": [],
+   "rules": {
+    "a4b4": {
+     "recall": 1.0,
+     "wilson95": [
+      0.933586,
+      1.0
+     ]
+    },
+    "a3b4": {
+     "recall": 1.0,
+     "wilson95": [
+      0.933586,
+      1.0
+     ]
+    },
+    "L3": {
+     "recall": 1.0,
+     "wilson95": [
+      0.933586,
+      1.0
+     ]
+    }
+   },
+   "outcome_positive_levels_0_1": {
+    "sampled_pairs": 3520,
+    "positive_in_sample": 241,
+    "estimate": 3645.2,
+    "ci95": [
+     2811.1,
+     4506.8
+    ],
+    "d0_positive_in_sample": 379
+   },
+   "pairs_flagged_in_frame": {
+    "a4b4": 2255530,
+    "a3b4": 2319988,
+    "L3": 2339207
+   },
+   "floor_if_every_level_0_1_pair_were_an_attack": 0.014598
+  },
+  "base": {
+   "caught": 181,
+   "missed_levels_2_3": 4,
+   "recall": 0.978378,
+   "wilson95": [
+    0.945734,
+    0.99156
+   ],
+   "cluster_boot95_by_address": [
+    0.956522,
+    0.994624
+   ],
+   "misses_by_level": {
+    "2": 1,
+    "3": 3
+   },
+   "misses_by_ab": [
+    {
+     "a": 4,
+     "b": 3,
+     "n": 3
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "n": 1
+    }
+   ],
+   "rules": {
+    "a4b4": {
+     "recall": 0.978378,
+     "wilson95": [
+      0.945734,
+      0.99156
+     ]
+    },
+    "a3b4": {
+     "recall": 0.978378,
+     "wilson95": [
+      0.945734,
+      0.99156
+     ]
+    },
+    "L3": {
+     "recall": 0.994595,
+     "wilson95": [
+      0.970022,
+      0.999045
+     ]
+    }
+   },
+   "outcome_positive_levels_0_1": {
+    "sampled_pairs": 6654,
+    "positive_in_sample": 622,
+    "estimate": 20036.6,
+    "ci95": [
+     15724.5,
+     24808.9
+    ],
+    "d0_positive_in_sample": 986
+   },
+   "pairs_flagged_in_frame": {
+    "a4b4": 13463754,
+    "a3b4": 13674320,
+    "L3": 13920658
+   },
+   "floor_if_every_level_0_1_pair_were_an_attack": 0.008951
+  }
+ },
+ "pooled": {
+  "caught": 447,
+  "missed_levels_2_3": 16,
+  "recall": 0.965443,
+  "wilson95": [
+   0.944607,
+   0.978619
+  ],
+  "cluster_boot95_by_address": [
+   0.948052,
+   0.980562
+  ],
+  "misses_by_level": {
+   "2": 3,
+   "3": 13
+  },
+  "misses_by_ab": [
+   {
+    "a": 3,
+    "b": 5,
+    "n": 4
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "n": 4
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "n": 3
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "n": 2
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "n": 2
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "n": 1
+   }
+  ],
+  "rules": {
+   "a4b4": {
+    "recall": 0.965443,
+    "wilson95": [
+     0.944607,
+     0.978619
+    ]
+   },
+   "a3b4": {
+    "recall": 0.978402,
+    "wilson95": [
+     0.960704,
+     0.988227
+    ]
+   },
+   "L3": {
+    "recall": 0.993521,
+    "wilson95": [
+     0.981125,
+     0.997794
+    ]
+   }
+  },
+  "note": "sum over the chains run, not over independent actors",
+  "floor_if_every_level_0_1_pair_were_an_attack": 0.011798
+ }
+}

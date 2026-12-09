@@ -1,0 +1,38 @@
+{
+  "chain": "base",
+  "match_rule": "any counterparty X != L with L's 4/4 display key",
+  "full": {
+    "rows": 53485610,
+    "attack_pairs": 13479390,
+    "victims": 6613383
+  },
+  "tr": {
+    "rows": 53283660,
+    "attack_pairs": 13468340,
+    "victims": 6612291
+  },
+  "tr_other": {
+    "rows": 53273643,
+    "attack_pairs": 13466020,
+    "victims": 6612125
+  },
+  "best_match_only": {
+    "tr": {
+      "rows": 47437233,
+      "attack_pairs": 12967718,
+      "victims": 6571390
+    },
+    "tr_other": {
+      "rows": 47427914,
+      "attack_pairs": 12965698,
+      "victims": 6571221
+    }
+  },
+  "rows_victim_sent": 17094,
+  "rows_lookalike_sent": 11244,
+  "rows_self_pair": 1555,
+  "crosscheck_step4": {
+    "status": "identical",
+    "pairs": 2027
+  }
+}

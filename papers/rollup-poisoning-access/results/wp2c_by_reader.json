@@ -1,0 +1,499 @@
+{
+ "note": "descriptive, not fixed by the protocol; the audit against each reader's own verdict before discussion, and the removed pairs with undecided verdicts counted both ways",
+ "all": {
+  "audit_by_reader": {
+   "audit_items": 50,
+   "read_by_both": 11,
+   "read_by_rater1_only": 39,
+   "by_stratum": {
+    "R1": 7,
+    "R2": 3,
+    "R3": 1,
+    "S": 39
+   },
+   "vs_final": {
+    "items": 50,
+    "differ": 7,
+    "differ_wilson_95": [
+     0.06950833427016294,
+     0.2618619371058554
+    ],
+    "table_script_by_reader": {
+     "P": {
+      "P": 37,
+      "N": 0,
+      "U": 0
+     },
+     "N": {
+      "P": 0,
+      "N": 3,
+      "U": 2
+     },
+     "U": {
+      "P": 1,
+      "N": 4,
+      "U": 3
+     }
+    }
+   },
+   "vs_rater1": {
+    "items": 50,
+    "differ": 4,
+    "differ_wilson_95": [
+     0.03154951408859298,
+     0.18838246918342838
+    ],
+    "table_script_by_reader": {
+     "P": {
+      "P": 37,
+      "N": 0,
+      "U": 0
+     },
+     "N": {
+      "P": 0,
+      "N": 3,
+      "U": 2
+     },
+     "U": {
+      "P": 1,
+      "N": 1,
+      "U": 6
+     }
+    }
+   },
+   "vs_rater2": {
+    "items": 11,
+    "differ": 4,
+    "differ_wilson_95": [
+     0.15166471095367573,
+     0.6461988254921511
+    ],
+    "table_script_by_reader": {
+     "P": {
+      "P": 6,
+      "N": 0,
+      "U": 0
+     },
+     "N": {
+      "P": 0,
+      "N": 1,
+      "U": 0
+     },
+     "U": {
+      "P": 0,
+      "N": 4,
+      "U": 0
+     }
+    }
+   },
+   "script_P": {
+    "items": 37,
+    "read_by_both": 6,
+    "vs_final": {
+     "items": 37,
+     "differ": 0,
+     "differ_wilson_95": [
+      0.0,
+      0.09405782583720251
+     ],
+     "table_script_by_reader": {
+      "P": {
+       "P": 37,
+       "N": 0,
+       "U": 0
+      },
+      "N": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      },
+      "U": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      }
+     }
+    },
+    "vs_rater1": {
+     "items": 37,
+     "differ": 0,
+     "differ_wilson_95": [
+      0.0,
+      0.09405782583720251
+     ],
+     "table_script_by_reader": {
+      "P": {
+       "P": 37,
+       "N": 0,
+       "U": 0
+      },
+      "N": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      },
+      "U": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      }
+     }
+    },
+    "vs_rater2": {
+     "items": 6,
+     "differ": 0,
+     "differ_wilson_95": [
+      2.7755575615628914e-17,
+      0.3903342879021653
+     ],
+     "table_script_by_reader": {
+      "P": {
+       "P": 6,
+       "N": 0,
+       "U": 0
+      },
+      "N": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      },
+      "U": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      }
+     }
+    }
+   }
+  },
+  "removed_both_ways": {
+   "undecided_as_not": {
+    "point": 0.0,
+    "conservative_95": [
+     0.0,
+     347.02413739059784
+    ],
+    "strata": {
+     "R1": {
+      "read": 60,
+      "count": 0,
+      "size": 340,
+      "census": false,
+      "wilson_95": [
+       0.0,
+       0.06017185214208986
+      ]
+     },
+     "R2": {
+      "read": 40,
+      "count": 0,
+      "size": 3727,
+      "census": false,
+      "wilson_95": [
+       0.0,
+       0.08762160119728664
+      ]
+     },
+     "R3": {
+      "read": 23,
+      "count": 0,
+      "size": 23,
+      "census": true,
+      "wilson_95": [
+       0.0,
+       0.14311661845042686
+      ]
+     }
+    }
+   },
+   "undecided_as_poisoning": {
+    "point": 2626.2166666666667,
+    "conservative_95": [
+     2006.0358706434213,
+     3145.699959760785
+    ],
+    "strata": {
+     "R1": {
+      "read": 60,
+      "count": 34,
+      "size": 340,
+      "census": false,
+      "wilson_95": [
+       0.44103438776125564,
+       0.6842760319531324
+      ]
+     },
+     "R2": {
+      "read": 40,
+      "count": 26,
+      "size": 3727,
+      "census": false,
+      "wilson_95": [
+       0.49505880837257693,
+       0.7786547112682372
+      ]
+     },
+     "R3": {
+      "read": 23,
+      "count": 11,
+      "size": 23,
+      "census": true,
+      "wilson_95": [
+       0.29237157416646653,
+       0.6703726266357259
+      ]
+     }
+    }
+   },
+   "removed": 4090
+  }
+ },
+ "without_seen": {
+  "audit_by_reader": {
+   "audit_items": 46,
+   "read_by_both": 10,
+   "read_by_rater1_only": 36,
+   "by_stratum": {
+    "R1": 7,
+    "R2": 3,
+    "R3": 1,
+    "S": 35
+   },
+   "vs_final": {
+    "items": 46,
+    "differ": 7,
+    "differ_wilson_95": [
+     0.07572282227805464,
+     0.28224139552060995
+    ],
+    "table_script_by_reader": {
+     "P": {
+      "P": 34,
+      "N": 0,
+      "U": 0
+     },
+     "N": {
+      "P": 0,
+      "N": 3,
+      "U": 2
+     },
+     "U": {
+      "P": 1,
+      "N": 4,
+      "U": 2
+     }
+    }
+   },
+   "vs_rater1": {
+    "items": 46,
+    "differ": 4,
+    "differ_wilson_95": [
+     0.03433586789472588,
+     0.2032466407411883
+    ],
+    "table_script_by_reader": {
+     "P": {
+      "P": 34,
+      "N": 0,
+      "U": 0
+     },
+     "N": {
+      "P": 0,
+      "N": 3,
+      "U": 2
+     },
+     "U": {
+      "P": 1,
+      "N": 1,
+      "U": 5
+     }
+    }
+   },
+   "vs_rater2": {
+    "items": 10,
+    "differ": 4,
+    "differ_wilson_95": [
+     0.16818032970623614,
+     0.6873262302663417
+    ],
+    "table_script_by_reader": {
+     "P": {
+      "P": 5,
+      "N": 0,
+      "U": 0
+     },
+     "N": {
+      "P": 0,
+      "N": 1,
+      "U": 0
+     },
+     "U": {
+      "P": 0,
+      "N": 4,
+      "U": 0
+     }
+    }
+   },
+   "script_P": {
+    "items": 34,
+    "read_by_both": 5,
+    "vs_final": {
+     "items": 34,
+     "differ": 0,
+     "differ_wilson_95": [
+      0.0,
+      0.10151455415332376
+     ],
+     "table_script_by_reader": {
+      "P": {
+       "P": 34,
+       "N": 0,
+       "U": 0
+      },
+      "N": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      },
+      "U": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      }
+     }
+    },
+    "vs_rater1": {
+     "items": 34,
+     "differ": 0,
+     "differ_wilson_95": [
+      0.0,
+      0.10151455415332376
+     ],
+     "table_script_by_reader": {
+      "P": {
+       "P": 34,
+       "N": 0,
+       "U": 0
+      },
+      "N": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      },
+      "U": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      }
+     }
+    },
+    "vs_rater2": {
+     "items": 5,
+     "differ": 0,
+     "differ_wilson_95": [
+      0.0,
+      0.43448246478317476
+     ],
+     "table_script_by_reader": {
+      "P": {
+       "P": 5,
+       "N": 0,
+       "U": 0
+      },
+      "N": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      },
+      "U": {
+       "P": 0,
+       "N": 0,
+       "U": 0
+      }
+     }
+    }
+   }
+  },
+  "removed_both_ways": {
+   "undecided_as_not": {
+    "point": 0.0,
+    "conservative_95": [
+     0.0,
+     350.9063910766668
+    ],
+    "strata": {
+     "R1": {
+      "read": 59,
+      "count": 0,
+      "size": 340,
+      "census": false,
+      "wilson_95": [
+       0.0,
+       0.061129370526788386
+      ]
+     },
+     "R2": {
+      "read": 40,
+      "count": 0,
+      "size": 3727,
+      "census": false,
+      "wilson_95": [
+       0.0,
+       0.08762160119728664
+      ]
+     },
+     "R3": {
+      "read": 21,
+      "count": 0,
+      "size": 23,
+      "census": false,
+      "wilson_95": [
+       0.0,
+       0.154639018924847
+      ]
+     }
+    }
+   },
+   "undecided_as_poisoning": {
+    "point": 2623.6718724778048,
+    "conservative_95": [
+     1998.7871066270866,
+     3148.2903959327846
+    ],
+    "strata": {
+     "R1": {
+      "read": 59,
+      "count": 33,
+      "size": 340,
+      "census": false,
+      "wilson_95": [
+       0.43289354829158677,
+       0.678497882323879
+      ]
+     },
+     "R2": {
+      "read": 40,
+      "count": 26,
+      "size": 3727,
+      "census": false,
+      "wilson_95": [
+       0.49505880837257693,
+       0.7786547112682372
+      ]
+     },
+     "R3": {
+      "read": 21,
+      "count": 10,
+      "size": 23,
+      "census": false,
+      "wilson_95": [
+       0.2834400610153417,
+       0.6763046541715557
+      ]
+     }
+    }
+   },
+   "removed": 4090
+  }
+ }
+}

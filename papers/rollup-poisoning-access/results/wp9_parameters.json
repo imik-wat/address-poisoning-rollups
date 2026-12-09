@@ -1,0 +1,110 @@
+{
+ "detector": {
+  "utility_cap": 256,
+  "systemic_leading_zeros": 6,
+  "min_prefix": 4,
+  "min_suffix": 4,
+  "levels_tracked": 8,
+  "feature_sample_rate_levels_0_1": 0.01,
+  "feature_sample_seed": 42,
+  "feature_sample_rate_observed": {
+   "arbitrum-one": {
+    "0": 0.009927,
+    "1": 0.009931
+   },
+   "optimism": {
+    "0": 0.009958,
+    "1": 0.010181
+   },
+   "base": {
+    "0": 0.001963,
+    "1": 0.001903
+   }
+  }
+ },
+ "label": {
+  "payout_window_s": 2592000
+ },
+ "wp2c": {
+  "seed_sample": 2026112901,
+  "seed_shuffle": 2026112902
+ },
+ "wp2d": {
+  "thresholds_usd": [
+   1,
+   10,
+   100,
+   1000,
+   10000
+  ],
+  "top_incidents": [
+   "1",
+   "5",
+   "10",
+   "1%",
+   "100"
+  ],
+  "top_victims": [
+   1,
+   5,
+   10
+  ],
+  "windows_days": [
+   7,
+   30,
+   90,
+   180
+  ],
+  "censoring_recent_days": 180
+ },
+ "wp3": {
+  "seed": 20261202,
+  "bootstrap": 2000,
+  "bootstrap_cluster": "candidate address r",
+  "dust_usd": 1.0,
+  "weth_prefilter_min_price": 500.0
+ },
+ "wp4": {
+  "beyond_chance_share": 0.01,
+  "fit_tolerance": 0.1
+ },
+ "wp7": {
+  "symmetric_displays": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "survey_displays": {
+   "MetaMask history (extension and mobile)": [
+    5,
+    5
+   ],
+   "Rabby history and send": [
+    6,
+    6
+   ],
+   "Rainbow send/confirm; Safe on small screens": [
+    4,
+    4
+   ],
+   "Arbiscan / Optimistic Etherscan / Basescan transfer list (server HTML)": [
+    8,
+    9
+   ],
+   "ZKsync explorer transfers table": [
+    11,
+    4
+   ],
+   "ZKsync explorer transactions table": [
+    5,
+    4
+   ],
+   "Blockscout lists": [
+    2,
+    4
+   ]
+  }
+ }
+}

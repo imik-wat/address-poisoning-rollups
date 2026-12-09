@@ -1,0 +1,106 @@
+{
+ "design": "docs/WP3_DUST_DESIGN.md",
+ "window_days": 30,
+ "dust_usd": 1.0,
+ "chains": {
+  "arbitrum-one": {
+   "frame_victims": 3590589,
+   "dust_rows": 43565487,
+   "dust_pairs": 6566218,
+   "victims_with_dust": 1645083,
+   "pairs_with_match_before_last_dust": 3875344,
+   "lure_pairs": 3875344,
+   "classes": {
+    "poisoning_attempt": 3841918,
+    "known_counterparty": 33263,
+    "poisoning_success": 163
+   },
+   "successes": 163,
+   "loss_F_usd": 283295.1,
+   "delay_median_s": 175924.0,
+   "delay_within_1h_share": 0.171779,
+   "lure_pairs_with_zero_value_rows": 2292164,
+   "overlap_wp2b_d2_class": {
+    "poisoning_attempt": 2023799,
+    "known_counterparty": 267895,
+    "no_qualifying_row": 364,
+    "poisoning_success": 106
+   },
+   "successes_also_wp2b_pairs": {
+    "poisoning_success": 81,
+    "not a WP2b pair": 48,
+    "poisoning_attempt": 26,
+    "known_counterparty": 8
+   }
+  },
+  "optimism": {
+   "frame_victims": 1668079,
+   "dust_rows": 16191238,
+   "dust_pairs": 1007462,
+   "victims_with_dust": 399363,
+   "pairs_with_match_before_last_dust": 306744,
+   "lure_pairs": 306744,
+   "classes": {
+    "poisoning_attempt": 303463,
+    "known_counterparty": 3258,
+    "poisoning_success": 23
+   },
+   "successes": 23,
+   "loss_F_usd": 9130.01,
+   "delay_median_s": 186778.0,
+   "delay_within_1h_share": 0.173913,
+   "lure_pairs_with_zero_value_rows": 196126,
+   "overlap_wp2b_d2_class": {
+    "poisoning_attempt": 142198,
+    "known_counterparty": 53899,
+    "no_qualifying_row": 20,
+    "poisoning_success": 9
+   },
+   "successes_also_wp2b_pairs": {
+    "known_counterparty": 7,
+    "poisoning_success": 7,
+    "not a WP2b pair": 6,
+    "poisoning_attempt": 3
+   }
+  },
+  "base": {
+   "frame_victims": 6613383,
+   "dust_rows": 95717744,
+   "dust_pairs": 10625899,
+   "victims_with_dust": 2726677,
+   "pairs_with_match_before_last_dust": 4047991,
+   "lure_pairs": 4047991,
+   "classes": {
+    "poisoning_attempt": 4001170,
+    "known_counterparty": 46629,
+    "poisoning_success": 192
+   },
+   "successes": 192,
+   "loss_F_usd": 153523.24,
+   "delay_median_s": 155563.0,
+   "delay_within_1h_share": 0.276042,
+   "lure_pairs_with_zero_value_rows": 2212468,
+   "overlap_wp2b_d2_class": {
+    "poisoning_attempt": 1797870,
+    "known_counterparty": 413743,
+    "no_qualifying_row": 756,
+    "poisoning_success": 99
+   },
+   "successes_also_wp2b_pairs": {
+    "poisoning_success": 74,
+    "not a WP2b pair": 65,
+    "known_counterparty": 29,
+    "poisoning_attempt": 24
+   }
+  }
+ },
+ "pooled": {
+  "frame_victims": 11872051,
+  "dust_rows": 155474469,
+  "dust_pairs": 18199579,
+  "lure_pairs": 8230079,
+  "successes": 378,
+  "loss_F_usd": 445948.35,
+  "note": "sum over the chains run, not over independent actors"
+ }
+}

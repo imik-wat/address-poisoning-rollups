@@ -1,0 +1,43 @@
+{
+  "chain": "base",
+  "pairs": 1864,
+  "by_class_and_zero_signer": {
+    "family_two_way|other": {
+      "pairs": 8,
+      "usd": 28400.19
+    },
+    "family_two_way|victim": {
+      "pairs": 1628,
+      "usd": 3908385.41
+    },
+    "no_prior_one_way|other": {
+      "pairs": 2,
+      "usd": 26.99
+    },
+    "no_prior_one_way|victim": {
+      "pairs": 1,
+      "usd": 8591.08
+    },
+    "prior_contact|other": {
+      "pairs": 179,
+      "usd": 593072.31
+    },
+    "prior_contact|victim": {
+      "pairs": 29,
+      "usd": 112462.28
+    },
+    "self_pair|victim": {
+      "pairs": 17,
+      "usd": 4700.55
+    }
+  },
+  "payout_signer": {
+    "victim": 1848,
+    "other": 16
+  },
+  "zero_method": {
+    "transfer": 1687,
+    "other": 176,
+    "transferFrom": 1
+  }
+}

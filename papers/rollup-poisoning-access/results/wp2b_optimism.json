@@ -1,0 +1,57 @@
+{
+  "chain": "optimism",
+  "window_days": 30,
+  "pairs": 2256049,
+  "attack_transfers_rows": 7613714,
+  "nonzero_rows": 2852517,
+  "d0_reproduces_pipeline": true,
+  "d0": {
+    "no_qualifying_row": 0,
+    "known_counterparty": 62072,
+    "poisoning_success": 280,
+    "poisoning_attempt": 2193697
+  },
+  "d1": {
+    "no_qualifying_row": 1193,
+    "known_counterparty": 62110,
+    "poisoning_success": 56,
+    "poisoning_attempt": 2192690
+  },
+  "d2": {
+    "no_qualifying_row": 1682,
+    "known_counterparty": 61633,
+    "poisoning_success": 54,
+    "poisoning_attempt": 2192680
+  },
+  "d2_not_attack": {
+    "no_time_respecting_row": 1193,
+    "only_victim_signed_or_self": 489
+  },
+  "transition_d0_to_d2": {
+    "known_counterparty": {
+      "no_qualifying_row": 832,
+      "known_counterparty": 61240,
+      "poisoning_success": 0,
+      "poisoning_attempt": 0
+    },
+    "poisoning_success": {
+      "no_qualifying_row": 225,
+      "known_counterparty": 1,
+      "poisoning_success": 54,
+      "poisoning_attempt": 0
+    },
+    "poisoning_attempt": {
+      "no_qualifying_row": 625,
+      "known_counterparty": 392,
+      "poisoning_success": 0,
+      "poisoning_attempt": 2192680
+    }
+  },
+  "d2_attack_pairs": 2254367,
+  "d2_victims": 1667833,
+  "crosscheck_step4": {
+    "status": "identical (set, poison and payout times)",
+    "successes": 54,
+    "stable_usd_from_step4": 27360.32
+  }
+}

@@ -1,0 +1,456 @@
+{
+ "design": "docs/WP11_DESIGN.md",
+ "removed": {
+  "definitions": {
+   "d2": "any X != L of L's 4/4 display key known before the poison; not victim-signed; V != L",
+   "d2b": "as d2 with the detector's recorded best match only"
+  },
+  "chains": {
+   "arbitrum-one": {
+    "d2": {
+     "d0_successes": 2393,
+     "kept": 212,
+     "removed": 2181,
+     "removed_with_victim_signed_d0_poison": 2175,
+     "d0_successes_with_victim_signed_d0_poison": 2175,
+     "removed_by_new_class": {
+      "no_time_respecting_poison": 2110,
+      "no_other_signed_poison": 70,
+      "known_counterparty": 1
+     },
+     "successes_from_d0_attempts": 0,
+     "successes": 212
+    },
+    "d2b": {
+     "d0_successes": 2393,
+     "kept": 168,
+     "removed": 2225,
+     "removed_with_victim_signed_d0_poison": 2175,
+     "d0_successes_with_victim_signed_d0_poison": 2175,
+     "removed_by_new_class": {
+      "no_time_respecting_poison": 2141,
+      "no_other_signed_poison": 62,
+      "known_counterparty": 22
+     },
+     "successes_from_d0_attempts": 3,
+     "successes": 171
+    }
+   },
+   "optimism": {
+    "d2": {
+     "d0_successes": 280,
+     "kept": 54,
+     "removed": 226,
+     "removed_with_victim_signed_d0_poison": 217,
+     "d0_successes_with_victim_signed_d0_poison": 217,
+     "removed_by_new_class": {
+      "no_time_respecting_poison": 211,
+      "no_other_signed_poison": 13,
+      "known_counterparty": 1,
+      "self_pair": 1
+     },
+     "successes_from_d0_attempts": 0,
+     "successes": 54
+    },
+    "d2b": {
+     "d0_successes": 280,
+     "kept": 49,
+     "removed": 231,
+     "removed_with_victim_signed_d0_poison": 217,
+     "d0_successes_with_victim_signed_d0_poison": 217,
+     "removed_by_new_class": {
+      "no_time_respecting_poison": 213,
+      "no_other_signed_poison": 12,
+      "known_counterparty": 5,
+      "self_pair": 1
+     },
+     "successes_from_d0_attempts": 0,
+     "successes": 49
+    }
+   },
+   "base": {
+    "d2": {
+     "d0_successes": 1864,
+     "kept": 181,
+     "removed": 1683,
+     "removed_with_victim_signed_d0_poison": 1675,
+     "d0_successes_with_victim_signed_d0_poison": 1675,
+     "removed_by_new_class": {
+      "no_time_respecting_poison": 1660,
+      "no_other_signed_poison": 18,
+      "known_counterparty": 5
+     },
+     "successes_from_d0_attempts": 0,
+     "successes": 181
+    },
+    "d2b": {
+     "d0_successes": 1864,
+     "kept": 141,
+     "removed": 1723,
+     "removed_with_victim_signed_d0_poison": 1675,
+     "d0_successes_with_victim_signed_d0_poison": 1675,
+     "removed_by_new_class": {
+      "no_time_respecting_poison": 1672,
+      "known_counterparty": 35,
+      "no_other_signed_poison": 16
+     },
+     "successes_from_d0_attempts": 4,
+     "successes": 145
+    }
+   }
+  },
+  "sum_over_chains": {
+   "d2": {
+    "d0_successes": 4537,
+    "kept": 447,
+    "removed": 4090,
+    "removed_with_victim_signed_d0_poison": 4067,
+    "d0_successes_with_victim_signed_d0_poison": 4067,
+    "removed_by_new_class": {
+     "no_time_respecting_poison": 3981,
+     "no_other_signed_poison": 101,
+     "known_counterparty": 7,
+     "self_pair": 1
+    },
+    "successes_from_d0_attempts": 0,
+    "successes": 447
+   },
+   "d2b": {
+    "d0_successes": 4537,
+    "kept": 358,
+    "removed": 4179,
+    "removed_with_victim_signed_d0_poison": 4067,
+    "d0_successes_with_victim_signed_d0_poison": 4067,
+    "removed_by_new_class": {
+     "no_time_respecting_poison": 4026,
+     "no_other_signed_poison": 90,
+     "known_counterparty": 62,
+     "self_pair": 1
+    },
+    "successes_from_d0_attempts": 7,
+    "successes": 365
+   }
+  }
+ },
+ "chains": {
+  "arbitrum-one": {
+   "labels": {
+    "d0": {
+     "successes": 2393,
+     "victims": 2378,
+     "floor_usd": 39260245.43
+    },
+    "d1": {
+     "successes": 219,
+     "victims": 218,
+     "floor_usd": 392223.06
+    },
+    "d2": {
+     "successes": 212,
+     "victims": 211,
+     "floor_usd": 389958.76
+    }
+   },
+   "attack_pair_classes_wp2b": {
+    "d0": {
+     "no_qualifying_row": 0,
+     "known_counterparty": 278411,
+     "poisoning_success": 2393,
+     "poisoning_attempt": 6744714
+    },
+    "d1": {
+     "no_qualifying_row": 9720,
+     "known_counterparty": 275630,
+     "poisoning_success": 219,
+     "poisoning_attempt": 6739949
+    },
+    "d2": {
+     "no_qualifying_row": 13029,
+     "known_counterparty": 272376,
+     "poisoning_success": 212,
+     "poisoning_attempt": 6739901
+    }
+   },
+   "self_pairs_among_d0_successes": 18,
+   "delay_d0_poison_to_payment_removed_victim_signed": {
+    "n": 2175,
+    "q25_s": 64.0,
+    "median_s": 199.0,
+    "q75_s": 1942.5,
+    "share_within_10min": 0.667586,
+    "share_within_1h": 0.769655
+   },
+   "delay_d2_poison_to_payment_d2_successes": {
+    "n": 212,
+    "q25_s": 55212.5,
+    "median_s": 332861.0,
+    "q75_s": 1046616.25,
+    "share_within_10min": 0.066038,
+    "share_within_1h": 0.113208
+   },
+   "families": {
+    "by_class": {
+     "family_two_way": {
+      "pairs": 2111,
+      "stable_usd": 37573711.63,
+      "L_returns": 381,
+      "zero_to_member": 1919,
+      "family_size_median": 3.0
+     },
+     "no_prior_one_way": {
+      "pairs": 2,
+      "stable_usd": 3.55,
+      "L_returns": 1,
+      "zero_to_member": 1,
+      "family_size_median": 1.5
+     },
+     "prior_contact": {
+      "pairs": 262,
+      "stable_usd": 1685065.79,
+      "L_returns": 110,
+      "zero_to_member": 141,
+      "family_size_median": 3.0
+     },
+     "self_pair": {
+      "pairs": 18,
+      "stable_usd": 1464.46,
+      "L_returns": 0,
+      "zero_to_member": 0,
+      "family_size_median": 0.0
+     }
+    },
+    "by_class_and_lookahead": {
+     "family_two_way|lookahead_only": 2111,
+     "no_prior_one_way|time_respecting": 2,
+     "prior_contact|lookahead_only": 91,
+     "prior_contact|time_respecting": 171,
+     "self_pair|lookahead_only": 18
+    },
+    "note": "mechanical classes; their reading waits for the WP2c sample"
+   },
+   "lookahead_d0_successes": {
+    "lookahead_only": 2220,
+    "time_respecting": 173
+   }
+  },
+  "optimism": {
+   "labels": {
+    "d0": {
+     "successes": 280,
+     "victims": 280,
+     "floor_usd": 1067637.44
+    },
+    "d1": {
+     "successes": 56,
+     "victims": 56,
+     "floor_usd": 27392.07
+    },
+    "d2": {
+     "successes": 54,
+     "victims": 54,
+     "floor_usd": 27360.32
+    }
+   },
+   "attack_pair_classes_wp2b": {
+    "d0": {
+     "no_qualifying_row": 0,
+     "known_counterparty": 62072,
+     "poisoning_success": 280,
+     "poisoning_attempt": 2193697
+    },
+    "d1": {
+     "no_qualifying_row": 1193,
+     "known_counterparty": 62110,
+     "poisoning_success": 56,
+     "poisoning_attempt": 2192690
+    },
+    "d2": {
+     "no_qualifying_row": 1682,
+     "known_counterparty": 61633,
+     "poisoning_success": 54,
+     "poisoning_attempt": 2192680
+    }
+   },
+   "self_pairs_among_d0_successes": 2,
+   "delay_d0_poison_to_payment_removed_victim_signed": {
+    "n": 217,
+    "q25_s": 68.0,
+    "median_s": 164.0,
+    "q75_s": 1315.0,
+    "share_within_10min": 0.709677,
+    "share_within_1h": 0.792627
+   },
+   "delay_d2_poison_to_payment_d2_successes": {
+    "n": 54,
+    "q25_s": 1743.0,
+    "median_s": 116437.0,
+    "q75_s": 677583.5,
+    "share_within_10min": 0.074074,
+    "share_within_1h": 0.333333
+   },
+   "families": {
+    "by_class": {
+     "family_two_way": {
+      "pairs": 215,
+      "stable_usd": 1038535.38,
+      "L_returns": 27,
+      "zero_to_member": 183,
+      "family_size_median": 2.0
+     },
+     "no_prior_one_way": {
+      "pairs": 2,
+      "stable_usd": 120.0,
+      "L_returns": 0,
+      "zero_to_member": 0,
+      "family_size_median": 1.5
+     },
+     "prior_contact": {
+      "pairs": 61,
+      "stable_usd": 28982.07,
+      "L_returns": 16,
+      "zero_to_member": 23,
+      "family_size_median": 3.0
+     },
+     "self_pair": {
+      "pairs": 2,
+      "stable_usd": 0.0,
+      "L_returns": 0,
+      "zero_to_member": 0,
+      "family_size_median": 0.0
+     }
+    },
+    "by_class_and_lookahead": {
+     "family_two_way|lookahead_only": 215,
+     "no_prior_one_way|lookahead_only": 1,
+     "no_prior_one_way|time_respecting": 1,
+     "prior_contact|lookahead_only": 13,
+     "prior_contact|time_respecting": 48,
+     "self_pair|lookahead_only": 1,
+     "self_pair|time_respecting": 1
+    },
+    "note": "mechanical classes; their reading waits for the WP2c sample"
+   },
+   "lookahead_d0_successes": {
+    "lookahead_only": 230,
+    "time_respecting": 50
+   }
+  },
+  "base": {
+   "labels": {
+    "d0": {
+     "successes": 1864,
+     "victims": 1847,
+     "floor_usd": 4655638.81
+    },
+    "d1": {
+     "successes": 186,
+     "victims": 184,
+     "floor_usd": 594070.34
+    },
+    "d2": {
+     "successes": 181,
+     "victims": 179,
+     "floor_usd": 593099.3
+    }
+   },
+   "attack_pair_classes_wp2b": {
+    "d0": {
+     "no_qualifying_row": 0,
+     "known_counterparty": 420202,
+     "poisoning_success": 1864,
+     "poisoning_attempt": 13057324
+    },
+    "d1": {
+     "no_qualifying_row": 11050,
+     "known_counterparty": 416844,
+     "poisoning_success": 186,
+     "poisoning_attempt": 13051310
+    },
+    "d2": {
+     "no_qualifying_row": 13370,
+     "known_counterparty": 414539,
+     "poisoning_success": 181,
+     "poisoning_attempt": 13051300
+    }
+   },
+   "self_pairs_among_d0_successes": 17,
+   "delay_d0_poison_to_payment_removed_victim_signed": {
+    "n": 1675,
+    "q25_s": 66.0,
+    "median_s": 230.0,
+    "q75_s": 15716.0,
+    "share_within_10min": 0.626269,
+    "share_within_1h": 0.718209
+   },
+   "delay_d2_poison_to_payment_d2_successes": {
+    "n": 181,
+    "q25_s": 13708.0,
+    "median_s": 206002.0,
+    "q75_s": 774962.0,
+    "share_within_10min": 0.077348,
+    "share_within_1h": 0.187845
+   },
+   "families": {
+    "by_class": {
+     "family_two_way": {
+      "pairs": 1636,
+      "stable_usd": 3936785.6,
+      "L_returns": 226,
+      "zero_to_member": 1598,
+      "family_size_median": 3.0
+     },
+     "no_prior_one_way": {
+      "pairs": 3,
+      "stable_usd": 8618.07,
+      "L_returns": 0,
+      "zero_to_member": 1,
+      "family_size_median": 1.0
+     },
+     "prior_contact": {
+      "pairs": 208,
+      "stable_usd": 705534.59,
+      "L_returns": 101,
+      "zero_to_member": 137,
+      "family_size_median": 4.0
+     },
+     "self_pair": {
+      "pairs": 17,
+      "stable_usd": 4700.55,
+      "L_returns": 0,
+      "zero_to_member": 0,
+      "family_size_median": 0.0
+     }
+    },
+    "by_class_and_lookahead": {
+     "family_two_way|lookahead_only": 1636,
+     "no_prior_one_way|lookahead_only": 1,
+     "no_prior_one_way|time_respecting": 2,
+     "prior_contact|lookahead_only": 73,
+     "prior_contact|time_respecting": 135,
+     "self_pair|lookahead_only": 17
+    },
+    "note": "mechanical classes; their reading waits for the WP2c sample"
+   },
+   "lookahead_d0_successes": {
+    "lookahead_only": 1727,
+    "time_respecting": 137
+   }
+  }
+ },
+ "sum_over_chains": {
+  "d0": {
+   "successes": 4537,
+   "floor_usd": 44983521.68
+  },
+  "d1": {
+   "successes": 461,
+   "floor_usd": 1013685.47
+  },
+  "d2": {
+   "successes": 447,
+   "floor_usd": 1010418.38
+  },
+  "self_pairs_among_d0_successes": 37,
+  "note": "sum over the three chains, not over independent actors"
+ }
+}

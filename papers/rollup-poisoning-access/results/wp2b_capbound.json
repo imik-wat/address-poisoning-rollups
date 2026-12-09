@@ -1,0 +1,45 @@
+{
+  "cap": "detect.UTILITY_CAP (256 in the detection runs; counterparties counted over the victim's whole history)",
+  "chains": {
+    "arbitrum-one": {
+      "ztt_candidates": 45031229,
+      "rows_matched_within_cap": 34760208,
+      "rows_of_capped_victims": 10271021,
+      "share_of_rows_capped": 0.228087
+    },
+    "optimism": {
+      "ztt_candidates": 8179754,
+      "rows_matched_within_cap": 5907088,
+      "rows_of_capped_victims": 2272666,
+      "share_of_rows_capped": 0.27784
+    },
+    "base": {
+      "ztt_candidates": 79124633,
+      "rows_matched_within_cap": 62195497,
+      "rows_of_capped_victims": 16929136,
+      "share_of_rows_capped": 0.213955
+    },
+    "zksync-era": {
+      "ztt_candidates": 1254963,
+      "rows_matched_within_cap": 967918,
+      "rows_of_capped_victims": 287045,
+      "share_of_rows_capped": 0.228728
+    },
+    "polygon-zkevm": {
+      "ztt_candidates": 86407,
+      "rows_matched_within_cap": 81423,
+      "rows_of_capped_victims": 4984,
+      "share_of_rows_capped": 0.057681
+    }
+  },
+  "sensitivity": {
+    "arbitrum-one@cap1024": {
+      "cap": 1024,
+      "ztt_candidates": 45031229,
+      "rows_matched_within_cap": 37282592,
+      "rows_of_capped_victims": 7748637,
+      "share_of_rows_capped": 0.172073,
+      "poisoning_candidates": 30594260
+    }
+  }
+}

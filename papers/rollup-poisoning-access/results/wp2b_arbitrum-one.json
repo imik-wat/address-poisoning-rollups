@@ -1,0 +1,57 @@
+{
+  "chain": "arbitrum-one",
+  "window_days": 30,
+  "pairs": 7025518,
+  "attack_transfers_rows": 64716804,
+  "nonzero_rows": 35351740,
+  "d0_reproduces_pipeline": true,
+  "d0": {
+    "no_qualifying_row": 0,
+    "known_counterparty": 278411,
+    "poisoning_success": 2393,
+    "poisoning_attempt": 6744714
+  },
+  "d1": {
+    "no_qualifying_row": 9720,
+    "known_counterparty": 275630,
+    "poisoning_success": 219,
+    "poisoning_attempt": 6739949
+  },
+  "d2": {
+    "no_qualifying_row": 13029,
+    "known_counterparty": 272376,
+    "poisoning_success": 212,
+    "poisoning_attempt": 6739901
+  },
+  "d2_not_attack": {
+    "no_time_respecting_row": 9720,
+    "only_victim_signed_or_self": 3309
+  },
+  "transition_d0_to_d2": {
+    "known_counterparty": {
+      "no_qualifying_row": 6811,
+      "known_counterparty": 271600,
+      "poisoning_success": 0,
+      "poisoning_attempt": 0
+    },
+    "poisoning_success": {
+      "no_qualifying_row": 2180,
+      "known_counterparty": 1,
+      "poisoning_success": 212,
+      "poisoning_attempt": 0
+    },
+    "poisoning_attempt": {
+      "no_qualifying_row": 4038,
+      "known_counterparty": 775,
+      "poisoning_success": 0,
+      "poisoning_attempt": 6739901
+    }
+  },
+  "d2_attack_pairs": 7012489,
+  "d2_victims": 3588713,
+  "crosscheck_step4": {
+    "status": "identical (set, poison and payout times)",
+    "successes": 212,
+    "stable_usd_from_step4": 389958.76
+  }
+}

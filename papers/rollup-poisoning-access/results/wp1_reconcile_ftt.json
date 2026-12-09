@@ -1,0 +1,129 @@
+{
+ "secrypt_reported": {
+  "source": "submission copy, references/extracted/SECRYPT_2026_73.txt",
+  "arbitrum-one": {
+   "poisoning_transfers": 268370,
+   "payouts": 22,
+   "loss_usd": 174003,
+   "confirmed": 22
+  },
+  "optimism": {
+   "poisoning_transfers": 41057,
+   "payouts": 5,
+   "loss_usd": 18236,
+   "note": "the same payouts as its zero-type payouts (lines 927-931)"
+  },
+  "largest_payout_usd": 82361,
+  "largest_payout_token": "0xa52cd97c022e5373ee305010ff2263d29bb87a70",
+  "lines": "801-805, 927-938, Table 5, 1009-1012, 1024-1081"
+ },
+ "chains": {
+  "arbitrum-one": {
+   "d0": {
+    "successes_all_time": 157,
+    "successes_lure_in_window": 10,
+    "d2_class_of_these": {
+     "no_time_respecting_poison": 7,
+     "poisoning_success": 3
+    },
+    "window": {
+     "payments": 12,
+     "stable_usd": 146498.88
+    },
+    "until_pay_end": {
+     "payments": 19,
+     "stable_usd": 297886.98
+    }
+   },
+   "d2": {
+    "successes_all_time": 57,
+    "successes_lure_in_window": 3,
+    "window": {
+     "payments": 3,
+     "stable_usd": 84561.64
+    },
+    "until_pay_end": {
+     "payments": 3,
+     "stable_usd": 84561.64
+    }
+   },
+   "d2_in_window_in_stratum_F": {
+    "pairs": 3,
+    "final": {
+     "P": 1,
+     "N": 2,
+     "U": 0
+    },
+    "final_q2_script": {
+     "P": 2,
+     "N": 0,
+     "U": 1
+    },
+    "stable_usd_window": 84561.64
+   },
+   "d2_in_window_not_in_stratum_F": 0
+  },
+  "optimism": {
+   "d0": {
+    "successes_all_time": 5692,
+    "successes_lure_in_window": 0,
+    "d2_class_of_these": {},
+    "window": {
+     "payments": 0,
+     "stable_usd": 0.0
+    },
+    "until_pay_end": {
+     "payments": 0,
+     "stable_usd": 0.0
+    }
+   },
+   "d2": {
+    "successes_all_time": 17,
+    "successes_lure_in_window": 0,
+    "window": {
+     "payments": 0,
+     "stable_usd": 0.0
+    },
+    "until_pay_end": {
+     "payments": 0,
+     "stable_usd": 0.0
+    }
+   },
+   "d2_in_window_in_stratum_F": {
+    "pairs": 0,
+    "final": {
+     "P": 0,
+     "N": 0,
+     "U": 0
+    },
+    "final_q2_script": {
+     "P": 0,
+     "N": 0,
+     "U": 0
+    },
+    "stable_usd_window": 0.0
+   },
+   "d2_in_window_not_in_stratum_F": 0
+  }
+ },
+ "secrypt_largest_payout": {
+  "found": true,
+  "counterfeit_token": "0xa52cd97c022e5373ee305010ff2263d29bb87a70",
+  "stable_usd_window": 82360.81,
+  "d0": "poisoning_success",
+  "d2": "poisoning_success",
+  "lure_in_secrypt_window": true,
+  "in_stratum_F": true,
+  "final": "N",
+  "rater1": "P",
+  "rater2": "N",
+  "script": "U",
+  "final_q2_script": "U",
+  "seen": true
+ },
+ "window_utc": [
+  "2023-02-14T00:00:00+00:00",
+  "2024-03-24T23:59:59+00:00"
+ ],
+ "payments_until_utc": "2025-01-01T00:00:00+00:00"
+}

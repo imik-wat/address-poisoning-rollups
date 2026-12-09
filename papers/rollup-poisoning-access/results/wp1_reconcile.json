@@ -1,0 +1,79 @@
+{
+ "design": "docs/WP1_DESIGN.md",
+ "secrypt_reported": {
+  "source": "submission copy, references/extracted/SECRYPT_2026_73.txt",
+  "window": "2023-02-14 to 2024-03-24 (lines 264-270)",
+  "registry_tokens": {
+   "arbitrum-one": 104,
+   "optimism": 150,
+   "zksync-era": 70,
+   "lines": "349-351"
+  },
+  "zero_type": {
+   "arbitrum-one": {
+    "poisoning_transfers": 66359,
+    "payouts": 7,
+    "loss_non_utility_usd": 2546,
+    "loss_possible_utility_usd": 36836
+   },
+   "optimism": {
+    "poisoning_transfers": 29160,
+    "payouts": 5,
+    "loss_non_utility_usd": 18236
+   },
+   "lines": "815-819, Table 5"
+  },
+  "zksync_sybil_like": {
+   "transfers": 91,
+   "lines": "646-653"
+  },
+  "fake_contracts": {
+   "arbitrum-one": 70,
+   "optimism": 32,
+   "lines": "Table 3"
+  },
+  "evaluation": {
+   "arbitrum_zero_type_false_positive": 5,
+   "confirmed": 2,
+   "lines": "1003-1019"
+  }
+ },
+ "window_utc": [
+  "2023-02-14T00:00:00+00:00",
+  "2024-03-24T23:59:59+00:00"
+ ],
+ "payments_until_utc": "2025-01-01T00:00:00+00:00",
+ "d2_in_secrypt_window": {
+  "arbitrum-one": {
+   "attempt_or_success_pairs_with_a_later_payment_poisoned_in_window": 2,
+   "label_window_30_days": {
+    "successes": 2,
+    "floor_usd": 5440.0
+   },
+   "payments_until_2025_01_01": {
+    "successes": 2,
+    "floor_usd": 5440.0
+   }
+  },
+  "optimism": {
+   "attempt_or_success_pairs_with_a_later_payment_poisoned_in_window": 7,
+   "label_window_30_days": {
+    "successes": 3,
+    "floor_usd": 107.71
+   },
+   "payments_until_2025_01_01": {
+    "successes": 7,
+    "floor_usd": 18560.75
+   }
+  }
+ },
+ "zksync": {
+  "candidate_logs": 97,
+  "pairs": 32,
+  "pairs_first_zero_in_secrypt_window": 0,
+  "victim_lookalike_similarity_min_prefix_suffix": {
+   "0": 32
+  },
+  "pairs_victim_lookalike_at_least_4_4": 0
+ }
+}

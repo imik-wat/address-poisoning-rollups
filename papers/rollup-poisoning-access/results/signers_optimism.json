@@ -1,0 +1,43 @@
+{
+  "chain": "optimism",
+  "pairs": 280,
+  "by_class_and_zero_signer": {
+    "family_two_way|other": {
+      "pairs": 7,
+      "usd": 4667.54
+    },
+    "family_two_way|victim": {
+      "pairs": 208,
+      "usd": 1033867.84
+    },
+    "no_prior_one_way|other": {
+      "pairs": 2,
+      "usd": 120.0
+    },
+    "prior_contact|other": {
+      "pairs": 53,
+      "usd": 27250.32
+    },
+    "prior_contact|victim": {
+      "pairs": 8,
+      "usd": 1731.75
+    },
+    "self_pair|other": {
+      "pairs": 1,
+      "usd": 0.0
+    },
+    "self_pair|victim": {
+      "pairs": 1,
+      "usd": 0.0
+    }
+  },
+  "payout_signer": {
+    "victim": 278,
+    "other": 2
+  },
+  "zero_method": {
+    "transfer": 217,
+    "other": 62,
+    "transferFrom": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "note": "rows: the script's verdict; columns: the final verdict (A1.5)",
+ "all": {
+  "P": {
+   "P": 37,
+   "N": 0,
+   "U": 0
+  },
+  "N": {
+   "P": 0,
+   "N": 3,
+   "U": 2
+  },
+  "U": {
+   "P": 1,
+   "N": 4,
+   "U": 3
+  }
+ },
+ "without_seen": {
+  "P": {
+   "P": 34,
+   "N": 0,
+   "U": 0
+  },
+  "N": {
+   "P": 0,
+   "N": 3,
+   "U": 2
+  },
+  "U": {
+   "P": 1,
+   "N": 4,
+   "U": 2
+  }
+ },
+ "largest_success": {
+  "floor_usd": 359808.85606,
+  "chain": "base",
+  "seen": true,
+  "final": "P",
+  "final_source": "both raters",
+  "script": "P",
+  "rater1": "P",
+  "rater2": "P"
+ }
+}

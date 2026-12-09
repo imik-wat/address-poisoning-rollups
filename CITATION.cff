@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these artefacts, please cite the paper."
+title: "Measuring Successful Zero-Value Address Poisoning on Five Ethereum Rollups: artefacts"
+type: software
+license: MIT
+version: "1.0.2"
+repository-code: "https://github.com/imik-wat/address-poisoning-rollups"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24773419"
+    description: "data record: input tables (inputs.tar)"
+authors:
+  - family-names: "Kaczyński"
+    given-names: "Kamil"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    orcid: "https://orcid.org/0000-0002-8540-5538"
+  - family-names: "Wiącek"
+    given-names: "Aleksander"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    orcid: "https://orcid.org/0009-0005-7652-338X"
+preferred-citation:
+  type: article
+  title: "Measuring Successful Zero-Value Address Poisoning on Five Ethereum Rollups"
+  authors:
+    - family-names: "Kaczyński"
+      given-names: "Kamil"
+      orcid: "https://orcid.org/0000-0002-8540-5538"
+    - family-names: "Wiącek"
+      given-names: "Aleksander"
+      orcid: "https://orcid.org/0009-0005-7652-338X"
+  journal: "IEEE Access"
+  status: submitted

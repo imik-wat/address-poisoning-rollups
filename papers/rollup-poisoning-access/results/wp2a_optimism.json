@@ -1,0 +1,38 @@
+{
+  "chain": "optimism",
+  "match_rule": "any counterparty X != L with L's 4/4 display key",
+  "full": {
+    "rows": 4674641,
+    "attack_pairs": 2256049,
+    "victims": 1668079
+  },
+  "tr": {
+    "rows": 4659816,
+    "attack_pairs": 2254856,
+    "victims": 1667905
+  },
+  "tr_other": {
+    "rows": 4657900,
+    "attack_pairs": 2254367,
+    "victims": 1667833
+  },
+  "best_match_only": {
+    "tr": {
+      "rows": 4381760,
+      "attack_pairs": 2216104,
+      "victims": 1660430
+    },
+    "tr_other": {
+      "rows": 4379868,
+      "attack_pairs": 2215635,
+      "victims": 1660351
+    }
+  },
+  "rows_victim_sent": 3534,
+  "rows_lookalike_sent": 54,
+  "rows_self_pair": 108,
+  "crosscheck_step4": {
+    "status": "identical",
+    "pairs": 344
+  }
+}

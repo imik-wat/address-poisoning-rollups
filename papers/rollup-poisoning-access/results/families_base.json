@@ -1,0 +1,44 @@
+{
+  "chain": "base",
+  "success_pairs": 1864,
+  "victim_log_rows": 1181837,
+  "by_class": {
+    "family_two_way": {
+      "pairs": 1636,
+      "stable_usd": 3936785.6,
+      "L_returns": 226,
+      "zero_to_member": 1598,
+      "family_size_median": 3.0
+    },
+    "no_prior_one_way": {
+      "pairs": 3,
+      "stable_usd": 8618.07,
+      "L_returns": 0,
+      "zero_to_member": 1,
+      "family_size_median": 1.0
+    },
+    "prior_contact": {
+      "pairs": 208,
+      "stable_usd": 705534.59,
+      "L_returns": 101,
+      "zero_to_member": 137,
+      "family_size_median": 4.0
+    },
+    "self_pair": {
+      "pairs": 17,
+      "stable_usd": 4700.55,
+      "L_returns": 0,
+      "zero_to_member": 0,
+      "family_size_median": 0.0
+    }
+  },
+  "by_class_and_lookahead": {
+    "family_two_way|lookahead_only": 1636,
+    "no_prior_one_way|lookahead_only": 1,
+    "no_prior_one_way|time_respecting": 2,
+    "prior_contact|lookahead_only": 73,
+    "prior_contact|time_respecting": 135,
+    "self_pair|lookahead_only": 17
+  },
+  "stable_usd_total": 4655638.81
+}

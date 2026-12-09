@@ -1,0 +1,59 @@
+{
+ "chains": {
+  "optimism": {
+   "d2_known_counterparties": 61633,
+   "covered_by_dust_logs": 53899,
+   "not_covered_keep_class": 7734,
+   "relabelled": {
+    "poisoning_attempt": 53622,
+    "known_counterparty": 274,
+    "poisoning_success": 3
+   },
+   "new_successes": 3,
+   "new_successes_with_payment_of_1_usd_or_more_or_unpriced": 2,
+   "new_successes_stable_usd": 2503.15
+  },
+  "arbitrum-one": {
+   "d2_known_counterparties": 272376,
+   "covered_by_dust_logs": 267895,
+   "not_covered_keep_class": 4481,
+   "relabelled": {
+    "poisoning_attempt": 267658,
+    "known_counterparty": 230,
+    "poisoning_success": 7
+   },
+   "new_successes": 7,
+   "new_successes_with_payment_of_1_usd_or_more_or_unpriced": 4,
+   "new_successes_stable_usd": 1060.14
+  },
+  "base": {
+   "d2_known_counterparties": 414539,
+   "covered_by_dust_logs": 413743,
+   "not_covered_keep_class": 796,
+   "relabelled": {
+    "poisoning_attempt": 413687,
+    "known_counterparty": 30,
+    "poisoning_success": 26
+   },
+   "new_successes": 26,
+   "new_successes_with_payment_of_1_usd_or_more_or_unpriced": 19,
+   "new_successes_stable_usd": 3728.99
+  }
+ },
+ "dust_usd": 1.0,
+ "window_days": 30,
+ "rule": "prior transfers below one dollar (stablecoins, WETH) not counted as a relationship; other registry tokens always counted; poison unchanged; the time-respecting match is not varied",
+ "pooled": {
+  "d2_known_counterparties": 748548,
+  "covered_by_dust_logs": 735537,
+  "not_covered_keep_class": 13011,
+  "new_successes": 36,
+  "new_successes_with_payment_of_1_usd_or_more_or_unpriced": 25,
+  "new_successes_stable_usd": 7292.28,
+  "chains": [
+   "arbitrum-one",
+   "optimism",
+   "base"
+  ]
+ }
+}

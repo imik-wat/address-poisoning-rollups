@@ -1,0 +1,38 @@
+{
+  "chain": "arbitrum-one",
+  "match_rule": "any counterparty X != L with L's 4/4 display key",
+  "full": {
+    "rows": 28963494,
+    "attack_pairs": 7025518,
+    "victims": 3590589
+  },
+  "tr": {
+    "rows": 28679896,
+    "attack_pairs": 7015798,
+    "victims": 3588949
+  },
+  "tr_other": {
+    "rows": 28664164,
+    "attack_pairs": 7012489,
+    "victims": 3588713
+  },
+  "best_match_only": {
+    "tr": {
+      "rows": 25129666,
+      "attack_pairs": 6624100,
+      "victims": 3542281
+    },
+    "tr_other": {
+      "rows": 25114620,
+      "attack_pairs": 6621166,
+      "victims": 3542042
+    }
+  },
+  "rows_victim_sent": 24281,
+  "rows_lookalike_sent": 480,
+  "rows_self_pair": 142,
+  "crosscheck_step4": {
+    "status": "identical",
+    "pairs": 2715
+  }
+}

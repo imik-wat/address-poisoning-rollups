@@ -1,0 +1,43 @@
+{
+ "note": "workstation on which the corpus was pulled and every stage ran, as recorded when this file was written; corpus sizes are file sizes of the chunk files",
+ "machine": {
+  "cpu": "Apple M5 Max",
+  "cores": 18,
+  "memory_bytes": 137438953472,
+  "os": "macOS 26.7.3"
+ },
+ "software": {
+  "python": "3.11.13",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "pyarrow": "17.0.0",
+  "hypersync": "1.2.0"
+ },
+ "corpus": {
+  "arbitrum-one": {
+   "chunks": 99,
+   "logs_bytes": 99747833814,
+   "blocks_bytes": 770522855
+  },
+  "optimism": {
+   "chunks": 32,
+   "logs_bytes": 54059356581,
+   "blocks_bytes": 202277898
+  },
+  "base": {
+   "chunks": 10,
+   "logs_bytes": 298066549284,
+   "blocks_bytes": 99231676
+  },
+  "zksync-era": {
+   "chunks": 15,
+   "logs_bytes": 106433930593,
+   "blocks_bytes": 173824773
+  },
+  "polygon-zkevm": {
+   "chunks": 7,
+   "logs_bytes": 481158679,
+   "blocks_bytes": 16456864
+  }
+ }
+}

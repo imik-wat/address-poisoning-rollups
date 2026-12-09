@@ -1,0 +1,16 @@
+{
+  "chain": "base",
+  "success_pairs": 1864,
+  "status_counts": {
+    "lookahead_only": 1727,
+    "time_respecting": 137
+  },
+  "definition": "time_respecting: some matched counterparty had a non-zero registry-token transfer with the victim strictly before the poisoning timestamp of the pair's first payout; lookahead_only: every matched counterparty was first seen at or after it",
+  "inputs": [
+    "results/base_success_pairs_direct.csv",
+    "results/base_payouts_direct.csv",
+    "results/base_ztt_candidates.csv",
+    "corpus base",
+    "analysis/config/tokens.json"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "chain": "optimism",
+  "success_pairs": 280,
+  "victim_log_rows": 99017,
+  "by_class": {
+    "family_two_way": {
+      "pairs": 215,
+      "stable_usd": 1038535.38,
+      "L_returns": 27,
+      "zero_to_member": 183,
+      "family_size_median": 2.0
+    },
+    "no_prior_one_way": {
+      "pairs": 2,
+      "stable_usd": 120.0,
+      "L_returns": 0,
+      "zero_to_member": 0,
+      "family_size_median": 1.5
+    },
+    "prior_contact": {
+      "pairs": 61,
+      "stable_usd": 28982.07,
+      "L_returns": 16,
+      "zero_to_member": 23,
+      "family_size_median": 3.0
+    },
+    "self_pair": {
+      "pairs": 2,
+      "stable_usd": 0.0,
+      "L_returns": 0,
+      "zero_to_member": 0,
+      "family_size_median": 0.0
+    }
+  },
+  "by_class_and_lookahead": {
+    "family_two_way|lookahead_only": 215,
+    "no_prior_one_way|lookahead_only": 1,
+    "no_prior_one_way|time_respecting": 1,
+    "prior_contact|lookahead_only": 13,
+    "prior_contact|time_respecting": 48,
+    "self_pair|lookahead_only": 1,
+    "self_pair|time_respecting": 1
+  },
+  "stable_usd_total": 1067637.44
+}

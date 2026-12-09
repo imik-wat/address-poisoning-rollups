@@ -1,0 +1,988 @@
+{
+ "release": "r1",
+ "version": "1.0.2",
+ "code_repository": "https://github.com/imik-wat/address-poisoning-rollups",
+ "data_record": "https://doi.org/10.5281/zenodo.24773419",
+ "data_archive": {
+  "name": "inputs.tar",
+  "sha256": "a4c9d5e612640ca7713009bbba86b65905b24fb5bc3aac4775dbeb8228737ea3"
+ },
+ "reproduced_only_with_later_release": [
+  "signers_arbitrum-one.json",
+  "signers_base.json",
+  "signers_optimism.json",
+  "wp11_failure.json",
+  "wp11_removed.json",
+  "wp1_reconcile.json",
+  "wp2d_losses.json",
+  "wp2d_window.json",
+  "wp3_dust.json",
+  "wp3_invisible.json",
+  "wp3_recall.json",
+  "wp5_exposure.json",
+  "wp6_ftt.json",
+  "wp7_counterfactual.json"
+ ],
+ "files": {
+  "CITATION.cff": {
+   "sha256": "6a7164d38a83c15face05bcd8e133c204e99b96d19765e4cbb7c5ef4356d7e25",
+   "bytes": 1185,
+   "part": "code repository"
+  },
+  "LICENSE": {
+   "sha256": "2b76cb75d699ba7da4745de37f626a7b9bd0ffde9f42ba32866a3646c58894a6",
+   "bytes": 1096,
+   "part": "code repository"
+  },
+  "LICENSE-DATA": {
+   "sha256": "579daba97adee085a7ed3337cf1df29975e470ee50b4b16d86d2d69e68f0be8e",
+   "bytes": 392,
+   "part": "code repository"
+  },
+  "README.md": {
+   "sha256": "dd8236b988e792120a854ceed6b89db9fb0f5d3ed0020b95b9f0e3f48fa549fb",
+   "bytes": 9374,
+   "part": "code repository"
+  },
+  "analysis/config/token_decimals.json": {
+   "sha256": "5db6d0708e9ab63092d8dc82276cdebd6f28c4bf84e5c13e6b478f5972ed2fd0",
+   "bytes": 1657,
+   "part": "code repository"
+  },
+  "analysis/config/tokens.json": {
+   "sha256": "626488b4eeb57c1c4579952fd915f6906c2e16e0d300ce5bdb5c535f75b5580f",
+   "bytes": 11449,
+   "part": "code repository"
+  },
+  "analysis/src/__init__.py": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "part": "code repository"
+  },
+  "analysis/src/codemeta.py": {
+   "sha256": "fcd12fa8f6ea6aa0438a5b623e2387fcccbeb1220817490236909f8bd8bbbf5e",
+   "bytes": 12042,
+   "part": "code repository"
+  },
+  "analysis/src/detect.py": {
+   "sha256": "bc02370991ae147237d39b3c30536aa0c5e45739bfc8d1fb6e4b0cdaaa7633cd",
+   "bytes": 17978,
+   "part": "code repository"
+  },
+  "analysis/src/heuristic.py": {
+   "sha256": "79c57933d11e4adc089b3d8b375a00b59145f1b672dacbb0409e031ab07a2ffd",
+   "bytes": 9736,
+   "part": "code repository"
+  },
+  "analysis/src/labeling.py": {
+   "sha256": "627a9f0f690aa73f3e839f15663b4d6334ce210a3b172d2222b9511cc9b27359",
+   "bytes": 11321,
+   "part": "code repository"
+  },
+  "analysis/src/prices.py": {
+   "sha256": "f56fc7acea993eb9f0826964e060559aa0a6e3fafbc44f2e6f0012eede8bdcbb",
+   "bytes": 6281,
+   "part": "code repository"
+  },
+  "analysis/src/registry.py": {
+   "sha256": "76c1fceb0622b86115cf62326d7e8d6ab8540e2b7acbce5c4c2d4c8fbdc51326",
+   "bytes": 6420,
+   "part": "code repository"
+  },
+  "analysis/src/token_meta.py": {
+   "sha256": "c0b6c28b86a31a2ba50f1631ebd16ca970f6bb8204c52f59c3ef916435d7ef3a",
+   "bytes": 13796,
+   "part": "code repository"
+  },
+  "inputs/main/papers/operator-economics/data/prices/coinbase_eth_usd_daily.csv": {
+   "sha256": "2ea3342135feb11a7e78b6d7ac6a1514fe1eb5777e355b0efc41d02897f84465",
+   "bytes": 49649,
+   "part": "data record"
+  },
+  "inputs/main/papers/operator-economics/data/prices/manifest.json": {
+   "sha256": "51742d3b806408e1e498faefae570a8450388d0494871d91a535e1da9d7ea7b1",
+   "bytes": 1223,
+   "part": "data record"
+  },
+  "inputs/main/results/arbitrum-one@cap1024_detection.json": {
+   "sha256": "ccfa5d2db10f48d2c4a4d351086ba93f8dd95cda268f7826ceb605afabc1f1d4",
+   "bytes": 999,
+   "part": "data record"
+  },
+  "inputs/main/results/arbitrum-one_detection.json": {
+   "sha256": "f3a8adb4287f7775e1506892c36c15ef45daf7c5b17208ac54fcb8a3fcbfca85",
+   "bytes": 864,
+   "part": "data record"
+  },
+  "inputs/main/results/arbitrum-one_ftt_detection.json": {
+   "sha256": "ff10c5ad670f3c5b1d35e25b1d7c6199856ab15e9146a54b5d7f3864fba9a8d8",
+   "bytes": 485,
+   "part": "data record"
+  },
+  "inputs/main/results/arbitrum-one_ftt_inbound_detection.json": {
+   "sha256": "6bc11bff6abdf6dde5fdfcb12fbfdbd47ab6adcff4a05db3da93f83a368ba7a0",
+   "bytes": 503,
+   "part": "data record"
+  },
+  "inputs/main/results/base_detection.json": {
+   "sha256": "239cd3390d7c247b7ea154060ec674d8d5444e5fae060cdb47d3eae7b2ca5704",
+   "bytes": 841,
+   "part": "data record"
+  },
+  "inputs/main/results/base_ftt_detection.json": {
+   "sha256": "7a971ff41f9528ec336b00ce62dc9606c33f0dd89f6236aa569c3b3064afcb64",
+   "bytes": 441,
+   "part": "data record"
+  },
+  "inputs/main/results/base_ftt_inbound_detection.json": {
+   "sha256": "4135e727e6eac609e590522291cad2199301473145e6f76fcadd2990f56d529d",
+   "bytes": 397,
+   "part": "data record"
+  },
+  "inputs/main/results/optimism_detection.json": {
+   "sha256": "a0722419f1acee825580854933457de8d07f12611c9ea8abda84195cf826184f",
+   "bytes": 920,
+   "part": "data record"
+  },
+  "inputs/main/results/optimism_ftt_detection.json": {
+   "sha256": "00ab4ea5606431ccfc6fd46a26278dae5e35d33aa30fa1c0cd35998f4102b4cb",
+   "bytes": 440,
+   "part": "data record"
+  },
+  "inputs/main/results/optimism_ftt_inbound_detection.json": {
+   "sha256": "9493a3403c93241bc6be0547e205c503bed1e264ada5580da0f360abe2c31427",
+   "bytes": 470,
+   "part": "data record"
+  },
+  "inputs/main/results/polygon-zkevm_detection.json": {
+   "sha256": "b22e7d1d5868da333473860a3c416ac4503de592750a8ba0e79f83fe0e740392",
+   "bytes": 661,
+   "part": "data record"
+  },
+  "inputs/main/results/zksync-era_attack_transfers.csv": {
+   "sha256": "ace58404649bb5de8b1d5bcea6176d18b0c0d3a3b11e478930ad2dfc7153541c",
+   "bytes": 119802,
+   "part": "data record"
+  },
+  "inputs/main/results/zksync-era_detection.json": {
+   "sha256": "7ba41b4bcd449075b116b802dcaa5b5fa85ecdb6a38834973be02839b8f0a3d3",
+   "bytes": 716,
+   "part": "data record"
+  },
+  "inputs/main/results/zksync-era_ftt_detection.json": {
+   "sha256": "4e8f1566e793e833c157f52de22bcc7e04c033bc63c1886096a443446b34a850",
+   "bytes": 396,
+   "part": "data record"
+  },
+  "inputs/main/results/zksync-era_ftt_inbound_detection.json": {
+   "sha256": "52907245275554c6d79ee035037c6a76d7c6321f7cd774eb156b14c1207f9257",
+   "bytes": 412,
+   "part": "data record"
+  },
+  "inputs/main/results/zksync-era_labelled_direct.csv": {
+   "sha256": "157adf3ca97fb03105a2e4c492eb9502bff15cdc9e19936cbc03a0fad96cbc4e",
+   "bytes": 4031,
+   "part": "data record"
+  },
+  "inputs/main/results/zksync-era_ztt_candidates.csv": {
+   "sha256": "f50066947135119628df25273949c1f4621330106218200e7af53aad330ea94f",
+   "bytes": 25430,
+   "part": "data record"
+  },
+  "inputs/work/wp2a/arbitrum-one/wp2b_pairs.parquet": {
+   "sha256": "eaf1ec28c1ae077fba2c5a5c23363240d16715c1839e008899d651ca71a3ae93",
+   "bytes": 161559651,
+   "part": "data record"
+  },
+  "inputs/work/wp2a/base/wp2b_pairs.parquet": {
+   "sha256": "b3381dfb7113f5df4b2e34dde4735fb312d087ef5f5b7a0484bfd923404af6cc",
+   "bytes": 261045662,
+   "part": "data record"
+  },
+  "inputs/work/wp2a/optimism/wp2b_pairs.parquet": {
+   "sha256": "222ce0078b99400ee055064d9ff745b3d55770b30df76af994df8a5532f3381f",
+   "bytes": 44552546,
+   "part": "data record"
+  },
+  "inputs/work/wp3/arbitrum-one/labels.parquet": {
+   "sha256": "9e48388b189e6251830c137cef9ffdfacc22acda5b3061958ebfaa645b611912",
+   "bytes": 36240179,
+   "part": "data record"
+  },
+  "inputs/work/wp3/arbitrum-one/pairs.json": {
+   "sha256": "842ae188f61386851f905636d7f8f9a3209760c3cf57dcfae963a90f9a87ac88",
+   "bytes": 224,
+   "part": "data record"
+  },
+  "inputs/work/wp3/base/labels.parquet": {
+   "sha256": "5a8c1e11f50f8c09b5b0cdb25b7c512260695d5547b286ad563fc76681575d56",
+   "bytes": 31566050,
+   "part": "data record"
+  },
+  "inputs/work/wp3/base/pairs.json": {
+   "sha256": "ee854652b61f4135d8a372b2b02f775f27be0a0f5932140347245439805c47c4",
+   "bytes": 226,
+   "part": "data record"
+  },
+  "inputs/work/wp3/optimism/labels.parquet": {
+   "sha256": "460c6566b30b2c35cc8b6384d5f9331e07be99a84c3f01b641b6bf303a0d16a5",
+   "bytes": 6130969,
+   "part": "data record"
+  },
+  "inputs/work/wp3/optimism/pairs.json": {
+   "sha256": "be466db3de1ad4d653516cd670d1168594e32865f69e4a15df34496d05959f02",
+   "bytes": 223,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/arbitrum-one/contacts_summary.json": {
+   "sha256": "9aa2d09fcf6f3fa2530c0246ee1b2420ececbc0ad6c649caac1eda19739d71c5",
+   "bytes": 71,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/arbitrum-one/dust_summary.json": {
+   "sha256": "378bc0205ed33b911dffe07852f28d5a6fee774cc575e69feed64bf2f7b26e52",
+   "bytes": 109,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/arbitrum-one/labels.parquet": {
+   "sha256": "54d11b90dd5cc768912a60bae4d56d47f25ea6de72a00cb42ab7fcd907ae9cdd",
+   "bytes": 268911220,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/base/contacts_summary.json": {
+   "sha256": "70e03ce9fdf0eaaa5d8f5c44586621808d17e8650c41d43543f93826858597ad",
+   "bytes": 71,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/base/dust_summary.json": {
+   "sha256": "33720e1ca3e2e9ba8247849cb49b5482988b8761095fe16985235bf4801f900b",
+   "bytes": 110,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/base/labels.parquet": {
+   "sha256": "cfb79877cb4c8dd5c8e6e6a40342a569c81a45e7872b1b7fea7abe1937f19694",
+   "bytes": 284144818,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/optimism/contacts_summary.json": {
+   "sha256": "ab216cf0ffc7b13a662780258628bca857ce4379fcd5964cc1b5adccddc60150",
+   "bytes": 69,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/optimism/dust_summary.json": {
+   "sha256": "acb3b8886948437f0ef9abed502c53e5c6a16e04cee0db89f29b1e77c863ad0b",
+   "bytes": 108,
+   "part": "data record"
+  },
+  "inputs/work/wp3_dust/optimism/labels.parquet": {
+   "sha256": "f460f80e542ebc1943ff53b9b080670481547b0600e9509d782dae857fdc41af",
+   "bytes": 20862868,
+   "part": "data record"
+  },
+  "inputs/work/wp3_volume_totals/arbitrum-one_volume_totals.json": {
+   "sha256": "cb392fc57e828f69f3d44ca78e706f4b65d4d086ed6b5f1bc66b4fd9f0920cf6",
+   "bytes": 63,
+   "part": "data record"
+  },
+  "inputs/work/wp3_volume_totals/base_volume_totals.json": {
+   "sha256": "1b1aeb4a5837385f76305fe815606e6fae18826095c939a12429b2aff1f2411b",
+   "bytes": 63,
+   "part": "data record"
+  },
+  "inputs/work/wp3_volume_totals/optimism_volume_totals.json": {
+   "sha256": "558345cac3b50cb2b451ba4e18df876a9b4a0a624b6df2a840fa9a9de9633185",
+   "bytes": 63,
+   "part": "data record"
+  },
+  "inputs/work/wp3_volume_totals/zksync-era_volume_totals.json": {
+   "sha256": "ea5c576886f1242bb58609fe492b821d70b5d3723728c209d89d69c79694e587",
+   "bytes": 62,
+   "part": "data record"
+  },
+  "inputs/work/wp4/arbitrum-one_low_sample.parquet": {
+   "sha256": "008a911d9c463926384a2b476b9a4206e360531a653e5d4483b740ff17cb9434",
+   "bytes": 595731,
+   "part": "data record"
+  },
+  "inputs/work/wp4/arbitrum-one_scan.json": {
+   "sha256": "e3e724f933cb06df8686407b0644977f26349e46d53584dcc54403de8d8b913c",
+   "bytes": 3654,
+   "part": "data record"
+  },
+  "inputs/work/wp4/base_low_sample.parquet": {
+   "sha256": "1027d38c092cc2a76aa8c95e44c0cc0aa017524dfc2d2c24ce6330611a941b14",
+   "bytes": 450937,
+   "part": "data record"
+  },
+  "inputs/work/wp4/base_scan.json": {
+   "sha256": "e11e4b82c37ed822f25bf019e1ad45974c9169a12247c88b80e6fed5a0567118",
+   "bytes": 3594,
+   "part": "data record"
+  },
+  "inputs/work/wp4/optimism_low_sample.parquet": {
+   "sha256": "18a0fc7ffba0b62f3614652444b33b7463f14919fde2f8a29b185295c7f43203",
+   "bytes": 195518,
+   "part": "data record"
+  },
+  "inputs/work/wp4/optimism_scan.json": {
+   "sha256": "84bb23c4941a4e7bc713a0555bfcfee4660875a991d963ac80cb79ad03b1ad1b",
+   "bytes": 2893,
+   "part": "data record"
+  },
+  "inputs/work/wp5/arbitrum-one/scan_summary.json": {
+   "sha256": "566355c6ef1e73da924fd8a436926c0e9a1ea4f515611b520f8254766d692001",
+   "bytes": 3431,
+   "part": "data record"
+  },
+  "inputs/work/wp5/arbitrum-one/senders.json": {
+   "sha256": "d69b47bf3b4e745364ae428eed8279299c088583db8d9c87de3048a345e4d20c",
+   "bytes": 1360,
+   "part": "data record"
+  },
+  "inputs/work/wp5/base/scan_summary.json": {
+   "sha256": "b4652199170bbca2a85edf7fe2ae75da04e1869fbbaf33539b1c3271023a321e",
+   "bytes": 2229,
+   "part": "data record"
+  },
+  "inputs/work/wp5/base/senders.json": {
+   "sha256": "141230d425312b822006d9419b7ae998f98e79bca8b224db9155d225090dfbec",
+   "bytes": 845,
+   "part": "data record"
+  },
+  "inputs/work/wp5/optimism/scan_summary.json": {
+   "sha256": "99744d5cb37cafbf958e1bd7e34c83cd7d87059c0f1c727984fc9198de81f13a",
+   "bytes": 3232,
+   "part": "data record"
+  },
+  "inputs/work/wp5/optimism/senders.json": {
+   "sha256": "daa52bb60865761ae8ca05ef770d1047a9173943a814f28675f1571940f594fe",
+   "bytes": 1245,
+   "part": "data record"
+  },
+  "inputs/work/wp5/polygon-zkevm/scan_summary.json": {
+   "sha256": "6866ff4a2da2b497438208b46a8cbccce5cb77b60c058919882e8a0309f6d79d",
+   "bytes": 2072,
+   "part": "data record"
+  },
+  "inputs/work/wp5/polygon-zkevm/senders.json": {
+   "sha256": "af018322980a10fc0a9c425f8dcee7cc49b475b2d21b72a7ff0f9dd41b170956",
+   "bytes": 825,
+   "part": "data record"
+  },
+  "inputs/work/wp5/zksync-era/scan_summary.json": {
+   "sha256": "7045343a9c76b23865f9e7a6f2f1cd413a06a33be1c7d55916d74968e8cf18d6",
+   "bytes": 2294,
+   "part": "data record"
+  },
+  "inputs/work/wp5/zksync-era/senders.json": {
+   "sha256": "20b9343fda5956418e66636a08e6fd3961e6b25acd21cd566554bb1ee07dd07a",
+   "bytes": 901,
+   "part": "data record"
+  },
+  "inputs/work/wp6/arbitrum-one/code.json": {
+   "sha256": "ceac62da90aa0bdedd010255d5d8f28981911df0740f9e5ca5921b46a78d2ed3",
+   "bytes": 3940,
+   "part": "data record"
+  },
+  "inputs/work/wp6/arbitrum-one/fake_rows.parquet": {
+   "sha256": "1b015285365ca61b929cf18f005ac83fef3021d51d6488ce06d6279b170b3f44",
+   "bytes": 6074350,
+   "part": "data record"
+  },
+  "inputs/work/wp6/arbitrum-one/labels.parquet": {
+   "sha256": "eec847121d00ce686306464dbf3974e6bd344c35daf423490f5e2e77fad083ae",
+   "bytes": 77377974,
+   "part": "data record"
+  },
+  "inputs/work/wp6/base/code.json": {
+   "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+   "bytes": 3,
+   "part": "data record"
+  },
+  "inputs/work/wp6/base/fake_rows.parquet": {
+   "sha256": "d68d7a30acff35debfca13fd500f149b5bb50276757a39a52690af6f0736cd41",
+   "bytes": 15063,
+   "part": "data record"
+  },
+  "inputs/work/wp6/base/labels.parquet": {
+   "sha256": "b3d91b52f6964c9d7a316eabd1dfca8d9b0dd9af3aed77887de22049f1d1f109",
+   "bytes": 1086166,
+   "part": "data record"
+  },
+  "inputs/work/wp6/optimism/code.json": {
+   "sha256": "cf29c26318546486f8b2548b746a93c6c8d8f46c9e5c05acaa95862c6e7ed75d",
+   "bytes": 1155,
+   "part": "data record"
+  },
+  "inputs/work/wp6/optimism/fake_rows.parquet": {
+   "sha256": "e589e972907030c7b135b0d05125ffb2b73da18ce10132dffd276df87b7c8a0f",
+   "bytes": 3862709,
+   "part": "data record"
+  },
+  "inputs/work/wp6/optimism/labels.parquet": {
+   "sha256": "335144458ed533d8d03975ab5eda2ef7542387a1b9a5d0669c06fc43e549ef9b",
+   "bytes": 21267406,
+   "part": "data record"
+  },
+  "inputs/work/wp7/arbitrum-one/contacts.parquet": {
+   "sha256": "c6eee299928fe6fd295039dc2a26596e06bf5fa17d7c1249aa84837adf08e1e7",
+   "bytes": 172706,
+   "part": "data record"
+  },
+  "inputs/work/wp7/base/contacts.parquet": {
+   "sha256": "67a78c9140eab6170b62475cff49d8c34de27373eddd868732b64d67c88d6994",
+   "bytes": 174948,
+   "part": "data record"
+  },
+  "inputs/work/wp7/optimism/contacts.parquet": {
+   "sha256": "c04eb6cb0866af969f136140352d75347b1a490eb22cd6e89467bd4d344576f1",
+   "bytes": 24613,
+   "part": "data record"
+  },
+  "papers/rollup-poisoning-access/checks/classify_transactions.py": {
+   "sha256": "9f7ad3ed3d7b3cf892c801f740dbd9afc15aeaf876d7af2430320769d0e64f09",
+   "bytes": 5351,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/corpus_index.py": {
+   "sha256": "b27586ca242bceb06fac60c0363f7dc43d97f46184d1b0d5b2acd5557539f22c",
+   "bytes": 2549,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/corpus_relation.py": {
+   "sha256": "5eb580958e3d07304c58e7ce5e8734a52fbc826d0469739716063f7b36bc6aad",
+   "bytes": 6884,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/d0_ablation.py": {
+   "sha256": "ee4f4a6a1d164b75f47c1256d11747e788065b93ddd79992e2be9b96ad34358d",
+   "bytes": 9081,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/dust_known_sensitivity.py": {
+   "sha256": "cbef49dae0082e4cc1f3d807d5f6020bb676410fe6cbc29e94ba4ffe4c42ba14",
+   "bytes": 9474,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/keymatch.py": {
+   "sha256": "77f9fcf36adde00e4988b800c472b0c4d4d357060e87db761210d0bbd61b96ce",
+   "bytes": 8466,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/label_nesting.py": {
+   "sha256": "e2fb98211bfd396342a61f5d5d219c4ef61ba627bebed52a035ae519e66dc7c6",
+   "bytes": 1476,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/lookahead_matching.py": {
+   "sha256": "bce0d5f7e7d60a69ec0a0aab6e508e86f0b3d30e39c928871f7ec891e0a37d74",
+   "bytes": 10447,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/pairlogs.py": {
+   "sha256": "618b0dc37c48925160e9eeaf835eb4033168866c1eeb4a2165e337cf86a2dc33",
+   "bytes": 2003,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/prior_labels_corpus.py": {
+   "sha256": "16cccf6c0e86497a7afd2969861a6fa422d0bf15cc94fbd377eb9e76419b4b18",
+   "bytes": 29286,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/relabel_time_respecting.py": {
+   "sha256": "44ce53d1e423005ae024e1b66b313838c226ccb80d110abf86173d2e43b8e85b",
+   "bytes": 21566,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/success_transactions.py": {
+   "sha256": "f7aefecb5dddc1ef97205f355042770401892e3c1740768ea19dfce55f0c90db",
+   "bytes": 8614,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/victim_families.py": {
+   "sha256": "0134853e12f9c23c68801f69646568a7ab3a709c9bfc0e3cc0150a3aec44e024",
+   "bytes": 12836,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp11_failure.py": {
+   "sha256": "51db3a2a4dbb811104dc9214b6d7a5f2b4ee32d6ecb271ab4e42b7f05ea85d9a",
+   "bytes": 4545,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp11_removed.py": {
+   "sha256": "6333cffdb0529c81925326e9bc153298dae5af24cbecc52de38cf9ad95690453",
+   "bytes": 3589,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp1_reconcile.py": {
+   "sha256": "7537a95e7f6c77d0fa41895397c92ebe9246ab6616d287579fb75eaee973728a",
+   "bytes": 6324,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp1_reconcile_ftt.py": {
+   "sha256": "7ff58224a795f3184421715564934cbdfc2c260f19a9d1da2ce53f1599720d58",
+   "bytes": 10184,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2a_candidates.py": {
+   "sha256": "6ea2563d36b590f6846f15ba6676f3a41dc2acdb89da09fc5171e1fe5eed1b50",
+   "bytes": 20978,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2b_label.py": {
+   "sha256": "62274f7cc7d871e22bec7ec52d4a8070aa5bc0fce71abf07375ccd6bbd81b0b3",
+   "bytes": 14554,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2c_analyse.py": {
+   "sha256": "12a9e1559f4e9728384869a4d09fb048b46014ac68d01b376d86b8838919658d",
+   "bytes": 19227,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2c_audit_matrix.py": {
+   "sha256": "f6cfb0d76b16bc7b5f54c76dc411ef4ba32ad9259778e6da551b6b652de4defa",
+   "bytes": 2709,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2c_by_reader.py": {
+   "sha256": "66612729488dfd888aa96432880488afeedd49ef093d4b1897dc5ed8ca321b5a",
+   "bytes": 5232,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2c_dossier.py": {
+   "sha256": "8acfc9bf60fb16b27217a6c6959e477aa5f1e78aeb8f90665fa926658ff49632",
+   "bytes": 40477,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2c_f_q2.py": {
+   "sha256": "786d8b9f66736901ea19bd6d3f6b326c36a06035e8ca4b2d5990dbfcf10c7b2a",
+   "bytes": 7125,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2c_items.py": {
+   "sha256": "aa16c0f6a696de3a7fa44b557a05f88f5d1b102ccc3b061318de9e0a436fa7e5",
+   "bytes": 13233,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2c_rules.py": {
+   "sha256": "4cc29f88e2fb448b335ab7037ba902a754ce57264d931a5265a5c342eb1e7d14",
+   "bytes": 13085,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2d_losses.py": {
+   "sha256": "c9c3debb402d23c0569ad62af9a9438911ab441509e136b6809db74e3aa120f0",
+   "bytes": 10902,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp2d_window.py": {
+   "sha256": "a4e17808c862552b2134ab0e56d5cfae233a1affd3e2d7cca3daf3d20bb2c150",
+   "bytes": 13760,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp3_dust.py": {
+   "sha256": "8084ac0ea411d2edbe673e6c1fe4295ca31b3eec5533400461808bf3a71e0d17",
+   "bytes": 18103,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp3_invisible.py": {
+   "sha256": "0b4d40b503e7ee99ece56df0b08574925b12128d2f70e2d802218dd935fc8634",
+   "bytes": 6751,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp3_recall.py": {
+   "sha256": "46d44034362cc612bf2687a175628bb1da82a54e09405b5a56f9e323dd547033",
+   "bytes": 22062,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp4_null.py": {
+   "sha256": "0ed05380cddd7d860695c51aec01f5aea00165b49d0402edc2d9fd68f3aad21e",
+   "bytes": 14894,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp5_exposure.py": {
+   "sha256": "0d1c13fa6b066792b084c2a080b1e70994e86d352cdbe4ed22643ad000e03d36",
+   "bytes": 14316,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp5_volume_check.py": {
+   "sha256": "aff577bbe47fa1dc9ffbe31aad2b64370de42bec88d6c8b1e392a9533094e0c7",
+   "bytes": 4312,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp6_ftt.py": {
+   "sha256": "fb15e1313b4b7f9a58b1244326f52bd979821736c2a151b8a867312a5954c198",
+   "bytes": 20695,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp7_counterfactual.py": {
+   "sha256": "c1281489fda75c0fddcb3aeb54e12a5d6ea00301ec8d0dac79c006d6f02e5893",
+   "bytes": 9608,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/checks/wp9_records.py": {
+   "sha256": "7ff5cf479f74a80dfa45490fd6fd5c27f76dd571ecf69626c63d6b43c901bf39",
+   "bytes": 15769,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/corpus_index.json": {
+   "sha256": "f8bff4765386922b900277c96b2d1fb7c48adc87ac2512da61ce3bbf0d64a0b5",
+   "bytes": 1055,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/corpus_relation.json": {
+   "sha256": "3a5143e5bea47ca8afc6b45480caf8e704496509aec497cc379a3519a140e659",
+   "bytes": 2030,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/d0_ablation.json": {
+   "sha256": "d32f405950bbef6c394369ac7774d65cfa0887347189907b7f53a33206942332",
+   "bytes": 4471,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/dust_known_sensitivity.json": {
+   "sha256": "f91fc4500be025eb5a507e1966150935df6cedf1846feda06eab1488aed27bd7",
+   "bytes": 1675,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/families_arbitrum-one.json": {
+   "sha256": "ffb666c531f89d7dc1c5f4ef72cfa505fea7c1f5560609a236923f2b2c6814f3",
+   "bytes": 1029,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/families_arbitrum-one_pairs.csv": {
+   "sha256": "79bc659ddfec44180ae765ee97fc6eef1fb9a4a0a46b5fe9657b2c721357ad89",
+   "bytes": 350301,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/families_base.json": {
+   "sha256": "8dd2287b00e7df13d313823a156ca0829a66fad9847fc84775502bdd3f940f33",
+   "bytes": 1062,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/families_base_pairs.csv": {
+   "sha256": "1e02fe40ada438e11ef16d76000ace7b064fb9a08a06070d8554718bd099778b",
+   "bytes": 272176,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/families_optimism.json": {
+   "sha256": "1fdc541e34b8eb5ce62cf22f2290c6146eb1d680f14f64a3bbb52bdaed6a81d0",
+   "bytes": 1083,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/families_optimism_pairs.csv": {
+   "sha256": "60baa822c8fdb05b395de87218f41d23b44426b663bea5c210b1098e208c43cc",
+   "bytes": 39461,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/label_nesting.json": {
+   "sha256": "e67b72806d5052222277106de71e50992520b62017e182ff6a7560ad455a3c7d",
+   "bytes": 408,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/lookahead_arbitrum-one.json": {
+   "sha256": "1dc415d247934c98719eb1255e7612aa9ee3152f264837cac0e0b16c8360089f",
+   "bytes": 621,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/lookahead_base.json": {
+   "sha256": "b2aba87786f1db53090f3f353d9bb3012ccfa8ab577d00ec99f920e2c7d76810",
+   "bytes": 581,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/lookahead_optimism.json": {
+   "sha256": "ddeeb7db6a8c64cee4031125b439c5e1630f02b351f37391b47881dcc58a5ab0",
+   "bytes": 598,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/prior_labels_corpus.json": {
+   "sha256": "8818bf60dd4399401a447021795773c8a29c9d14416dcb4d30793671f690efc5",
+   "bytes": 9853,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_arbitrum-one.json": {
+   "sha256": "f20124a4b1227018953a0fb651e883a26497d23705c7130e7e186a0845d52bed",
+   "bytes": 1557,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_arbitrum-one@cap1024.json": {
+   "sha256": "d0ca46b0c5514d482f9e223ce37e8a441b69a62731f78ca7ce5478d911b4a6e5",
+   "bytes": 1565,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_arbitrum-one_anymatch.csv": {
+   "sha256": "dc4e376e3d78a95b4dd38ee23c5cd82cebd235eb2ae32c7db67696b2476379f7",
+   "bytes": 255822,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_arbitrum-one_labels.csv": {
+   "sha256": "4af8c710d6801cdff55f527a15a4ee160f2851b9c9d398f70a583bbdb568fcce",
+   "bytes": 753128,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_arbitrum-one_logs.csv": {
+   "sha256": "c1eca0da6978b24d229ecc46a956fa99dd4037a03bfbe1692c11914c1dc41947",
+   "bytes": 9857174,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_base.json": {
+   "sha256": "cb1089755d5048ac9f843c88d91ef9499956e5fb38303fe295e4ee9dbd52dea2",
+   "bytes": 1542,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_base_anymatch.csv": {
+   "sha256": "dae02fe8ef5518a39e676a7d90cf962ef62b21932f8ec17b8f36084ce6e739a8",
+   "bytes": 190832,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_base_labels.csv": {
+   "sha256": "b73eb1968d5895e8c4dc07fdc8c115c639f4e00cc24cc29290989954a4fd3256",
+   "bytes": 563723,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_base_logs.csv": {
+   "sha256": "e0d1992e7f0d9b31ee9fd88f12af260d3c1478637f61c68d4325fff067c14ea1",
+   "bytes": 6726883,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_optimism.json": {
+   "sha256": "48c61845acaae1b3a24300345b072fe15695e9c60bf74272ffbf4865605f4cd3",
+   "bytes": 1565,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_optimism_anymatch.csv": {
+   "sha256": "a2fa8a39c468092a9c1d43326b505357f3d9215ea5d7b036dea3794f5686b81c",
+   "bytes": 31558,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_optimism_labels.csv": {
+   "sha256": "3cd858c63e9e8473f2837aea19cc06db6e6448e8cca8bf4dd88f27809115a960",
+   "bytes": 94152,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/relabel_optimism_logs.csv": {
+   "sha256": "9bc4bdffff963e15cde2b636ebece03359fe9bef770dc2937e82cca6e89bb8da",
+   "bytes": 2421747,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/signers_arbitrum-one.json": {
+   "sha256": "bcb97c41f2f1563fda5d5085f9f114680924582039517f1db5b929d910e31843",
+   "bytes": 853,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/signers_arbitrum-one_pairs.csv": {
+   "sha256": "abc994e1f6af192f4ea21dfd6fc74257a7b75d2c17aaee6aaac34666e69d07ae",
+   "bytes": 337926,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/signers_base.json": {
+   "sha256": "33e90f578f5f4af58c21eaa8e062d5e35536ac3fd6c00aa6dffe36ff30f1f575",
+   "bytes": 769,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/signers_base_pairs.csv": {
+   "sha256": "1425060f9602f3c9f7dc41f6414f194a8ed4da53a97a3a42c4946e71d360c21a",
+   "bytes": 262699,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/signers_optimism.json": {
+   "sha256": "6df00039f1dd714c450bdce5abda12188337d027f6641cfcd21d0b1333b9931b",
+   "bytes": 744,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/signers_optimism_pairs.csv": {
+   "sha256": "b4d2ba03027e41d1ad04f7b3dda853642ef1606e1e28420ce2604391c74a34f5",
+   "bytes": 37955,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/success_logs_arbitrum-one.csv": {
+   "sha256": "c2254dc44e3a5a859addc308222a66caed3138e1bd3ee2ee1cb4fb39eaab0051",
+   "bytes": 5841233,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/success_logs_base.csv": {
+   "sha256": "c7605f0e11d09a48a07a6b0c27a5061b898dc9b54fe5a6a0c0a84642edf9cbfb",
+   "bytes": 4600348,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/success_logs_optimism.csv": {
+   "sha256": "578a7b73957a9c03175b347ea067dafd52d192b8337235797bc796607f2c3873",
+   "bytes": 1269582,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/success_txs_arbitrum-one.parquet": {
+   "sha256": "87d7872ad65d7308d27039c026e86a94fe9fd235ae5579e46abff26e2dcdbd74",
+   "bytes": 1034342,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/success_txs_base.parquet": {
+   "sha256": "0e98286099923933d030ee23e2938601c834acac0066375a08618e6a2fb988f9",
+   "bytes": 796867,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/success_txs_optimism.parquet": {
+   "sha256": "1de5f9cd23294e4620a3a30a459b4d59a47bfd94d7bc10835eee81e84efd4394",
+   "bytes": 223166,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp11_failure.json": {
+   "sha256": "9a99104ea16765c4b7dbaa06d48e339b983a013458c58626a4156af70ed1896f",
+   "bytes": 11168,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp11_removed.json": {
+   "sha256": "864f9cffbe271d5fc05ce0cd24eaa88c3c0652611e59aca201f3dd6a67aa1719",
+   "bytes": 3880,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp1_reconcile.json": {
+   "sha256": "73accc7e17755a2f3b82c3add79fcccb694185a0bbc231580bb1f263ae1c1bc0",
+   "bytes": 1787,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp1_reconcile_ftt.json": {
+   "sha256": "5389683a375c9c235cf2f459b0097e27be0a11dba2ea425f40ab1223ea235b78",
+   "bytes": 2669,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2a_arbitrum-one.json": {
+   "sha256": "f3842e14e8605d673b762c6522b57aa9a40048e0d118354342363ccd26b7410e",
+   "bytes": 762,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2a_base.json": {
+   "sha256": "d2e365c5cd8642c6a4517b59afdd0a3b5e3c78dfb7f53ce709cfdba2050ede66",
+   "bytes": 762,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2a_optimism.json": {
+   "sha256": "dcb44bdde91694fe4dd70fb5a168bef5463db40adc2b9c11a1d973283fc7669a",
+   "bytes": 750,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2b_arbitrum-one.json": {
+   "sha256": "6023870932f9c86687b8e57f2ac5ef8d942aa8666864e5818a1d68564d8bd468",
+   "bytes": 1420,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2b_base.json": {
+   "sha256": "e4c96681ef58b201aa28ee9c649e642c2e5be5e354ab4525aa7fa515a7789fc7",
+   "bytes": 1420,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2b_capbound.json": {
+   "sha256": "8021f761ff705e5ba4b0793c9e5d66b2e2aade9602274111ac021348a6e62c28",
+   "bytes": 1315,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2b_optimism.json": {
+   "sha256": "16428e7d7ab5d67a837518ae2c8f70d016b48841d0a462da4d9326756a897f64",
+   "bytes": 1399,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2c.json": {
+   "sha256": "dff5ea1eed505a564203e3a42d860e01b652303025435ec44bfbccb72416eff9",
+   "bytes": 29242,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2c_audit_matrix.json": {
+   "sha256": "994c68cc8b67d44ba811da1c49399441e33d0ad6910128b7b9bb9810a107d760",
+   "bytes": 579,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2c_by_reader.json": {
+   "sha256": "84f43c5469b9e257e3d16ba1b3ec4cf9d7b11868d053c253a998f49fad0109bc",
+   "bytes": 7918,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2c_f_q2.json": {
+   "sha256": "3bc5a37605bd8599fe3e87a903ccbf85398207de7c7b524c0d8cbeb04a7ca148",
+   "bytes": 2476,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2d_losses.json": {
+   "sha256": "41d7f2855847abf296ba337e161819b8cec0d6a40b7bb1bf1be9ea34286f721f",
+   "bytes": 49858,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp2d_window.json": {
+   "sha256": "7459b42c0b1ccbde48b3c12ee7ab1f9bd34fbe1dbed7a7ddcdc32361f906e68f",
+   "bytes": 29656,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp3_dust.json": {
+   "sha256": "7a8d4c06cdc0a05fb3374978ec3b48dfdbc8951379a8258c4305b29022701aa0",
+   "bytes": 2736,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp3_invisible.json": {
+   "sha256": "45d88b63be01ec82f171d4f85fc9e4e824206b3ee8a3d54df077fec86f3ff976",
+   "bytes": 5808,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp3_recall.json": {
+   "sha256": "cdaa7515ca97b69fa822ca3440feb50023cab39f732f790dc10d0b7b65d18589",
+   "bytes": 4278,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp4_null.json": {
+   "sha256": "8ef8b9ce259031bd17b77845b73c3d2511b35ed3debcc0d14199d8b55120e2f7",
+   "bytes": 96500,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp5_exposure.json": {
+   "sha256": "f6dd522073da2606c12f4a860880296154ce0eeac03f502da5af914b8f670478",
+   "bytes": 39712,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp5_volume_check.json": {
+   "sha256": "fa827ec616a87346071d42a4b8cd8ced04ea4d3fb956cdcfdcb729ee67f82d39",
+   "bytes": 2691,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp6_ftt.json": {
+   "sha256": "35ec897a069ffeb98ff81aedce9341b62b2c2b32f0b209f094f3a0773bdb9e3c",
+   "bytes": 5310,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp7_counterfactual.json": {
+   "sha256": "69f91a10add0772dcf2e5d7952cae45a0810148326b429895f2cc94b3fc2000f",
+   "bytes": 6061,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp9_environment.json": {
+   "sha256": "2dc147c15ca0ae636fb7c08febffc5b95798011f1e14f8bc00b5ffd8642f01f0",
+   "bytes": 913,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp9_parameters.json": {
+   "sha256": "673549fae7bb93c4cfba3bdb1d16a36b9ad7fa87c094247f10cad6d949fc6f6b",
+   "bytes": 1595,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp9_provenance.json": {
+   "sha256": "b4438c1b4df79fbc9ef5a73014488210d08aad12ad7f8eb96f355357e3f9e32d",
+   "bytes": 4380,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/results/wp9_registry.csv": {
+   "sha256": "b58ce7e02854779af9973e19de8e06a73252a1748ba02ea3e9ca19622bbf0264",
+   "bytes": 3883,
+   "part": "code repository"
+  },
+  "papers/rollup-poisoning-access/scripts/paths.py": {
+   "sha256": "4d30b6f59955a52bc0afa3af9384d29e146cde242137cf1a6e1c8c306c717bc0",
+   "bytes": 2300,
+   "part": "code repository"
+  },
+  "reproduce.py": {
+   "sha256": "c63a6601508d3bcd3886eedede9177316290da6a4a2d5f250b9c9b0982694ea0",
+   "bytes": 5875,
+   "part": "code repository"
+  },
+  "requirements.txt": {
+   "sha256": "a8276bf16d8393909680e90de94e5545a9d07889dee8f6d2f88441fbb59f4bf5",
+   "bytes": 74,
+   "part": "code repository"
+  }
+ }
+}

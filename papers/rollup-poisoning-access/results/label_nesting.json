@@ -1,0 +1,32 @@
+{
+ "arbitrum-one": {
+  "successes": {
+   "d0": 2393,
+   "d1": 219,
+   "d2": 212
+  },
+  "d2_not_d1": 0,
+  "d2_not_d0": 0,
+  "d1_not_d0": 0
+ },
+ "optimism": {
+  "successes": {
+   "d0": 280,
+   "d1": 56,
+   "d2": 54
+  },
+  "d2_not_d1": 0,
+  "d2_not_d0": 0,
+  "d1_not_d0": 0
+ },
+ "base": {
+  "successes": {
+   "d0": 1864,
+   "d1": 186,
+   "d2": 181
+  },
+  "d2_not_d1": 0,
+  "d2_not_d0": 0,
+  "d1_not_d0": 0
+ }
+}

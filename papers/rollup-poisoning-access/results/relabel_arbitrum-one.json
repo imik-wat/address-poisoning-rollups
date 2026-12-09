@@ -1,0 +1,66 @@
+{
+  "chain": "arbitrum-one",
+  "pairs_relabelled": 2715,
+  "d0_reproduces_pipeline": true,
+  "window_days": 30,
+  "match_rule": {
+    "d1, d2": "any counterparty X != L with L's 4/4 display key, before t",
+    "d1b, d2b": "the detector's recorded best match only, before t"
+  },
+  "d0": {
+    "classes": {
+      "poisoning_success": 2393,
+      "poisoning_attempt": 322
+    },
+    "successes": 2393,
+    "victims": 2378,
+    "stable_usd": 39260245.43
+  },
+  "d1": {
+    "classes": {
+      "no_time_respecting_poison": 2259,
+      "poisoning_success": 219,
+      "poisoning_attempt": 171,
+      "known_counterparty": 66
+    },
+    "successes": 219,
+    "victims": 218,
+    "stable_usd": 392223.06
+  },
+  "d2": {
+    "classes": {
+      "no_time_respecting_poison": 2259,
+      "poisoning_success": 212,
+      "poisoning_attempt": 171,
+      "no_other_signed_poison": 72,
+      "known_counterparty": 1
+    },
+    "successes": 212,
+    "victims": 211,
+    "stable_usd": 389958.76
+  },
+  "d1b": {
+    "classes": {
+      "no_time_respecting_poison": 2306,
+      "poisoning_success": 178,
+      "poisoning_attempt": 119,
+      "known_counterparty": 112
+    },
+    "successes": 178,
+    "victims": 176,
+    "stable_usd": 219537.04
+  },
+  "d2b": {
+    "classes": {
+      "no_time_respecting_poison": 2306,
+      "poisoning_success": 171,
+      "poisoning_attempt": 119,
+      "no_other_signed_poison": 64,
+      "known_counterparty": 55
+    },
+    "successes": 171,
+    "victims": 169,
+    "stable_usd": 217272.75
+  },
+  "d2_successes_that_were_d0_successes": 212
+}

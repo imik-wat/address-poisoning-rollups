@@ -1,0 +1,96 @@
+{
+ "access_reported": {
+  "corpus_gb": 603,
+  "codec": "Snappy",
+  "residual_rows": 3024,
+  "source": "papers/lure-broadcast/results/systems.json (corpus_bytes_on_disk = every *.parquet under data/raw/hypersync), sections/systems.tex"
+ },
+ "parquet_bytes": {
+  "rollups": 560051143017,
+  "other_directories": {
+   "eth": 42507073365
+  },
+  "all": 602558216382
+ },
+ "rollup_log_codecs": {
+  "ZSTD": 159,
+  "UNCOMPRESSED": 4
+ },
+ "uncompressed_log_chunks": {
+  "zksync-era": {
+   "chunks": [
+    "chunk_000000000000_000005000000",
+    "chunk_000005000000_000010000000",
+    "chunk_000010000000_000015000000",
+    "chunk_000015000000_000020000000"
+   ],
+   "lowest": true
+  }
+ },
+ "first_log": {
+  "arbitrum-one": {
+   "block": 60,
+   "time_utc": "2021-05-30T04:09:11+00:00"
+  },
+  "optimism": {
+   "block": 102,
+   "time_utc": "2021-11-11T21:40:52+00:00"
+  },
+  "base": {
+   "block": 5891,
+   "time_utc": "2023-06-15T03:52:09+00:00"
+  },
+  "zksync-era": {
+   "block": 3,
+   "time_utc": "2023-02-15T02:47:52+00:00"
+  },
+  "polygon-zkevm": {
+   "block": 6,
+   "time_utc": "2023-03-24T17:56:19+00:00"
+  }
+ },
+ "residual_rows": {
+  "arbitrum-one": 1970,
+  "optimism": 82,
+  "base": 972,
+  "zksync-era": 0
+ },
+ "registry": {
+  "arbitrum-one": {
+   "first_committed": "2026-08-07",
+   "commit": "78aac3a",
+   "pull_completed": "2026-08-06",
+   "tokens": 8,
+   "max_data_rank": 15
+  },
+  "optimism": {
+   "first_committed": "2026-08-09",
+   "commit": "b51e4eb",
+   "pull_completed": "2026-08-07",
+   "tokens": 8,
+   "max_data_rank": 33
+  },
+  "base": {
+   "first_committed": "2026-08-10",
+   "commit": "9108f93",
+   "pull_completed": "2026-08-09",
+   "tokens": 6,
+   "max_data_rank": 18
+  },
+  "zksync-era": {
+   "first_committed": "2026-08-06",
+   "commit": "215ac87",
+   "pull_completed": "2026-08-05",
+   "tokens": 7,
+   "max_data_rank": 28
+  },
+  "polygon-zkevm": {
+   "first_committed": "2026-08-05",
+   "commit": "bcce62b",
+   "pull_completed": "2026-08-05",
+   "tokens": 5,
+   "max_data_rank": 7
+  }
+ },
+ "computed": "2026-12-06"
+}

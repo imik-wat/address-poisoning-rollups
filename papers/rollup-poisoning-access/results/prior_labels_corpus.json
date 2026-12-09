@@ -1,0 +1,400 @@
+{
+ "chains": {
+  "optimism": {
+   "universe": {
+    "pairs": {
+     "wp3": 1916,
+     "l4_known": 1824,
+     "l4": 344
+    },
+    "wp3_by_level": {
+     "0": 1576,
+     "1": 168,
+     "2": 24,
+     "3": 148
+    },
+    "victims": 3794
+   },
+   "scan": {
+    "rows": 2258690,
+    "zero_rows": 371553,
+    "chunks": 32,
+    "crosscheck": {
+     "l4": {
+      "pairs": 344,
+      "v_to_l_rows": 5240,
+      "status": "identical"
+     },
+     "wp3": {
+      "pairs": 1916,
+      "v_to_l_rows": 2207066,
+      "status": "identical"
+     }
+    }
+   },
+   "gl": {
+    "classes": {
+     "prior_transfer": 1826,
+     "no_suspicious_lure": 371,
+     "success": 78,
+     "no_match": 65
+    },
+    "successes": 78,
+    "stable_usd": 71158.45,
+    "successes_level4": 78,
+    "successes_levels_2_3": 0,
+    "in_d0": 46,
+    "in_d1": 46,
+    "in_d2": 46,
+    "levels_2_3_in_wp3_d2": 0,
+    "by_source": {
+     "l4": 78
+    },
+    "d2_not_in_label": 8,
+    "d2_not_in_label_classes": {
+     "no_match": 7,
+     "prior_transfer": 1
+    },
+    "successes_within_30d": 46,
+    "stable_usd_30d": 27249.72,
+    "within_30d_in_d2": 46,
+    "within_30d_not_d2": {
+     "levels_2_3": 0,
+     "level4_by_d2_class": {}
+    },
+    "levels_0_1": {
+     "sampled_pairs": 1744,
+     "positive_in_sample": 0,
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "ts": {
+    "classes": {
+     "no_intended_transfer": 2160,
+     "not_detected": 111,
+     "success": 68,
+     "attempt": 1
+    },
+    "successes": 68,
+    "stable_usd": 73272.19,
+    "successes_level4": 68,
+    "successes_levels_2_3": 0,
+    "in_d0": 39,
+    "in_d1": 39,
+    "in_d2": 39,
+    "levels_2_3_in_wp3_d2": 0,
+    "by_source": {
+     "l4": 65,
+     "l4_known": 3
+    },
+    "d2_not_in_label": 15,
+    "d2_not_in_label_classes": {
+     "no_intended_transfer": 13,
+     "not_detected": 2
+    },
+    "successes_within_30d": 42,
+    "stable_usd_30d": 29363.46,
+    "within_30d_in_d2": 39,
+    "within_30d_not_d2": {
+     "levels_2_3": 0,
+     "level4_by_d2_class": {
+      "known_counterparty": 3
+     }
+    },
+    "levels_0_1": {
+     "sampled_pairs": 1744,
+     "positive_in_sample": 0,
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "arbitrum-one": {
+   "universe": {
+    "pairs": {
+     "wp3": 6034,
+     "l4_known": 5409,
+     "l4": 2715
+    },
+    "wp3_by_level": {
+     "0": 5307,
+     "1": 367,
+     "2": 39,
+     "3": 321
+    },
+    "victims": 13372
+   },
+   "scan": {
+    "rows": 14294784,
+    "zero_rows": 2175094,
+    "chunks": 99,
+    "crosscheck": {
+     "l4": {
+      "pairs": 2715,
+      "v_to_l_rows": 24980,
+      "status": "identical"
+     },
+     "wp3": {
+      "pairs": 6034,
+      "v_to_l_rows": 12095551,
+      "status": "identical"
+     }
+    }
+   },
+   "gl": {
+    "classes": {
+     "prior_transfer": 5409,
+     "no_suspicious_lure": 2639,
+     "success": 385,
+     "no_match": 51
+    },
+    "successes": 385,
+    "stable_usd": 819799.89,
+    "successes_level4": 372,
+    "successes_levels_2_3": 13,
+    "in_d0": 208,
+    "in_d1": 207,
+    "in_d2": 207,
+    "levels_2_3_in_wp3_d2": 12,
+    "by_source": {
+     "l4": 372,
+     "wp3": 13
+    },
+    "d2_not_in_label": 5,
+    "d2_not_in_label_classes": {
+     "no_match": 5
+    },
+    "successes_within_30d": 220,
+    "stable_usd_30d": 391157.1,
+    "within_30d_in_d2": 207,
+    "within_30d_not_d2": {
+     "levels_2_3": 12,
+     "level4_by_d2_class": {
+      "no_time_respecting_poison": 1
+     }
+    },
+    "levels_0_1": {
+     "sampled_pairs": 5674,
+     "positive_in_sample": 0,
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "ts": {
+    "classes": {
+     "no_intended_transfer": 8090,
+     "success": 351,
+     "not_detected": 43
+    },
+    "successes": 351,
+    "stable_usd": 817631.4,
+    "successes_level4": 348,
+    "successes_levels_2_3": 3,
+    "in_d0": 189,
+    "in_d1": 188,
+    "in_d2": 186,
+    "levels_2_3_in_wp3_d2": 3,
+    "by_source": {
+     "l4": 339,
+     "l4_known": 9,
+     "wp3": 3
+    },
+    "d2_not_in_label": 26,
+    "d2_not_in_label_classes": {
+     "no_intended_transfer": 14,
+     "not_detected": 12
+    },
+    "successes_within_30d": 199,
+    "stable_usd_30d": 386535.02,
+    "within_30d_in_d2": 186,
+    "within_30d_not_d2": {
+     "levels_2_3": 3,
+     "level4_by_d2_class": {
+      "known_counterparty": 7,
+      "no_other_signed_poison": 2,
+      "no_time_respecting_poison": 1
+     }
+    },
+    "levels_0_1": {
+     "sampled_pairs": 5674,
+     "positive_in_sample": 0,
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "base": {
+   "universe": {
+    "pairs": {
+     "l4_known": 3230,
+     "wp3": 3017,
+     "l4": 2027
+    },
+    "wp3_by_level": {
+     "0": 1954,
+     "1": 199,
+     "2": 136,
+     "3": 728
+    },
+    "victims": 7904
+   },
+   "scan": {
+    "rows": 6770652,
+    "zero_rows": 1206846,
+    "chunks": 10,
+    "crosscheck": {
+     "l4": {
+      "pairs": 2027,
+      "v_to_l_rows": 16686,
+      "status": "identical"
+     },
+     "wp3": {
+      "pairs": 3017,
+      "v_to_l_rows": 6016191,
+      "status": "identical"
+     }
+    }
+   },
+   "gl": {
+    "classes": {
+     "prior_transfer": 3232,
+     "no_suspicious_lure": 2361,
+     "success": 269,
+     "no_match": 259
+    },
+    "successes": 269,
+    "stable_usd": 636402.56,
+    "successes_level4": 266,
+    "successes_levels_2_3": 3,
+    "in_d0": 175,
+    "in_d1": 174,
+    "in_d2": 174,
+    "levels_2_3_in_wp3_d2": 3,
+    "by_source": {
+     "l4": 266,
+     "wp3": 3
+    },
+    "d2_not_in_label": 7,
+    "d2_not_in_label_classes": {
+     "no_match": 7
+    },
+    "successes_within_30d": 178,
+    "stable_usd_30d": 593125.43,
+    "within_30d_in_d2": 174,
+    "within_30d_not_d2": {
+     "levels_2_3": 3,
+     "level4_by_d2_class": {
+      "known_counterparty": 1
+     }
+    },
+    "levels_0_1": {
+     "sampled_pairs": 2153,
+     "positive_in_sample": 0,
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "ts": {
+    "classes": {
+     "no_intended_transfer": 5811,
+     "success": 284,
+     "not_detected": 25,
+     "attempt": 1
+    },
+    "successes": 284,
+    "stable_usd": 626400.25,
+    "successes_level4": 284,
+    "successes_levels_2_3": 0,
+    "in_d0": 171,
+    "in_d1": 171,
+    "in_d2": 170,
+    "levels_2_3_in_wp3_d2": 0,
+    "by_source": {
+     "l4": 261,
+     "l4_known": 23
+    },
+    "d2_not_in_label": 11,
+    "d2_not_in_label_classes": {
+     "not_detected": 10,
+     "no_intended_transfer": 1
+    },
+    "successes_within_30d": 187,
+    "stable_usd_30d": 583011.15,
+    "within_30d_in_d2": 170,
+    "within_30d_not_d2": {
+     "levels_2_3": 0,
+     "level4_by_d2_class": {
+      "known_counterparty": 16,
+      "no_other_signed_poison": 1
+     }
+    },
+    "levels_0_1": {
+     "sampled_pairs": 2153,
+     "positive_in_sample": 0,
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ },
+ "labels": {
+  "gl": "Guan and Li, CCS 2024, sections 4.2, 4.3.1-4.3.2, 5.3.1",
+  "ts": "Tsuchiya et al., USENIX Security 2025, section 4.1 steps 1-5"
+ },
+ "quotes": "docs/WP11_PRIOR_LABELS.md",
+ "seed": 20261202,
+ "bootstrap": 2000,
+ "stated_choices": "-------\nHow the labels of the two published Ethereum studies count successes on this corpus, beside D0,\nD1 and D2. Both labels are applied as their method sections state them\n(quotes and page numbers in docs/WP11_PRIOR_LABELS.md), to zero-value lures only, with the\nregistry tokens as the authentic or legitimate tokens. The unit is the pair (V, L); a pair is a\nsuccess if at least one payment of V to L qualifies under the label.\n\nGL  Guan and Li, sections 4.2, 4.3 and 5.3.1.\n    lure       a zero-value V->L log whose transaction sender is not V (section 4.2);\n    match      V sent some R != L, R != V, at least one whole token of a registry token in a\n               block before the lure's block (a \"legitimate transfer\", amounts >= 1, sharing the\n               from address, section 4.3.1), and R is similar to L: the first two and the last\n               two hex characters are the same or similar (section 4.3.2: case-insensitive, and\n               the pairs (0, d), (6, b), (8, b) are similar);\n    sifting    the part of section 4.3.3 visible in this data: no non-zero registry-token\n               transfer between V and L before the earliest matched lure;\n    success    a non-zero registry-token payment V->L in a block not earlier than the earliest\n               matched lure (section 5.3.1, condition 2; no end limit).\nTS  Tsuchiya et al., section 4.1, steps 1 to 5.\n    intended   V sent a non-zero amount of a registry stablecoin to R != L, and R and L share\n               at least the first three and the last four hex characters (step 3, a >= 3, b >= 4);\n    detection  a zero-value V->L log in a later block within 20 minutes of an intended transfer\n               (step 2; 20 minutes instead of a block count);\n    payoff     a non-zero registry-token payment V->L; confirmed if an intended transfer and a\n               zero-value V->L log lie before it in that order (step 5, recheck over the full\n               history); no signer check (stated by the authors), no end limit.",
+ "pooled": {
+  "gl": {
+   "successes": 732,
+   "successes_level4": 716,
+   "successes_levels_2_3": 16,
+   "in_d0": 429,
+   "in_d1": 427,
+   "in_d2": 427,
+   "d2_not_in_label": 20,
+   "successes_within_30d": 444,
+   "within_30d_in_d2": 427,
+   "stable_usd": 1527360.9,
+   "stable_usd_30d": 1011532.25
+  },
+  "ts": {
+   "successes": 703,
+   "successes_level4": 700,
+   "successes_levels_2_3": 3,
+   "in_d0": 399,
+   "in_d1": 398,
+   "in_d2": 395,
+   "d2_not_in_label": 52,
+   "successes_within_30d": 428,
+   "within_30d_in_d2": 395,
+   "stable_usd": 1517303.84,
+   "stable_usd_30d": 998909.63
+  },
+  "chains": [
+   "arbitrum-one",
+   "optimism",
+   "base"
+  ]
+ }
+}

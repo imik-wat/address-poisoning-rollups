@@ -1,0 +1,130 @@
+{
+ "client": {
+  "hypersync": "1.2.0",
+  "pyarrow": "17.0.0",
+  "pandas": "2.2.3"
+ },
+ "chains": {
+  "arbitrum-one": {
+   "source": "https://arbitrum.hypersync.xyz",
+   "first_block": 0,
+   "last_block": 491701805,
+   "last_log_block": 491701805,
+   "last_log_time_utc": "2026-08-06 12:18:25",
+   "chunks": 99,
+   "pull_completed": "2026-08-06",
+   "transfer_logs": 3120371412,
+   "registry_transfer_logs": 2140077033,
+   "transfer_logs_note": null,
+   "erc20_transfers": 3120373382,
+   "registry_tokens": 8
+  },
+  "optimism": {
+   "source": "https://optimism.hypersync.xyz",
+   "first_block": 0,
+   "last_block": 155265269,
+   "last_log_block": 155265269,
+   "last_log_time_utc": "2026-08-07 19:01:55",
+   "chunks": 32,
+   "pull_completed": "2026-08-07",
+   "transfer_logs": 2528844292,
+   "registry_transfer_logs": 1153456306,
+   "transfer_logs_note": null,
+   "erc20_transfers": 2528844374,
+   "registry_tokens": 8
+  },
+  "base": {
+   "source": "https://base.hypersync.xyz",
+   "first_block": 0,
+   "last_block": 49743279,
+   "last_log_block": 49743279,
+   "last_log_time_utc": "2026-08-09 11:45:05",
+   "chunks": 10,
+   "pull_completed": "2026-08-09",
+   "transfer_logs": 9468734929,
+   "registry_transfer_logs": 4334815410,
+   "transfer_logs_note": null,
+   "erc20_transfers": 9468735901,
+   "registry_tokens": 6
+  },
+  "zksync-era": {
+   "source": "https://zksync.hypersync.xyz",
+   "first_block": 0,
+   "last_block": 71454451,
+   "last_log_block": 71454451,
+   "last_log_time_utc": "2026-08-05 18:35:34",
+   "chunks": 15,
+   "pull_completed": "2026-08-05",
+   "transfer_logs": 2175681014,
+   "registry_transfer_logs": 436682847,
+   "transfer_logs_note": null,
+   "erc20_transfers": 2175681014,
+   "registry_tokens": 7
+  },
+  "polygon-zkevm": {
+   "source": "https://polygon-zkevm.hypersync.xyz",
+   "first_block": 0,
+   "last_block": 33391889,
+   "last_log_block": 33390594,
+   "last_log_time_utc": "2026-07-03 14:44:49",
+   "chunks": 7,
+   "pull_completed": "2026-08-05",
+   "transfer_logs": null,
+   "registry_transfer_logs": null,
+   "transfer_logs_note": "no polygon-zkevm_token_volumes.csv in the main results; not counted",
+   "erc20_transfers": 16328448,
+   "registry_tokens": 5
+  }
+ },
+ "storage_note": "compressing the last Base chunk failed after the corpus moved (pull log: compaction reported problems, originals left intact); the chunk is stored uncompressed and is complete",
+ "prices": {
+  "source": "Coinbase Exchange ETH-USD daily close",
+  "sha256": "2ea3342135feb11a7e78b6d7ac6a1514fe1eb5777e355b0efc41d02897f84465",
+  "first_day": "2021-06-01",
+  "last_day": "2026-08-22",
+  "snapshot_manifest": {
+   "purpose": "Pinned daily ETH/USD series. All five rollups and Ethereum charge gas in ETH, so one series converts every chain's fees.",
+   "requested_range": [
+    "2021-06-01",
+    "2026-08-22"
+   ],
+   "primary": {
+    "source": "coinbase ETH-USD daily candles",
+    "endpoint": "https://api.exchange.coinbase.com/products/ETH-USD/candles",
+    "file": "coinbase_eth_usd_daily.csv",
+    "days": 1909,
+    "first": "2021-06-01",
+    "last": "2026-08-22",
+    "sha256": "2ea3342135feb11a7e78b6d7ac6a1514fe1eb5777e355b0efc41d02897f84465"
+   },
+   "cross_check": {
+    "source": "binance vision ETHUSDT-1d monthly archives",
+    "endpoint": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-{ym}.zip",
+    "file": "binance_eth_usdt_daily.csv",
+    "days": 1887,
+    "archives_checksum_verified": 62,
+    "sha256": "33dea5a87f290bcd230ebdabf248fb9b6a0efcd9c81f8ce9e9c3c4274aada21e",
+    "note": "ETHUSDT is not USD; the deviation below is the size of that assumption."
+   },
+   "deviation": {
+    "days_compared": 1887,
+    "mean_relative": 0.000479,
+    "max_relative": 0.007893,
+    "max_relative_day": "2023-03-11"
+   },
+   "accessed": "2026-08-23T12:29:31Z",
+   "git_commit": "4de4ca5",
+   "producer": "papers/operator-economics/scripts/fetch_prices.py"
+  }
+ },
+ "registry": {
+  "source": "CoinGecko /coins/{platform}/contract/{address}, reverse lookup from top-volume tokens in pulled data",
+  "verified_date": "2026-08-05"
+ },
+ "decimals_read_from_chain": {
+  "polygon-zkevm:0x1e4a5963abfd975d8c9021ce480b42188849d41d": 6,
+  "polygon-zkevm:0xa8ce8aee21bc2a48a5ef670afcc9274c7bbbc035": 6,
+  "polygon-zkevm:0xc5015b9d9161dca7e18e32f6f25c4ad850731fd4": 18,
+  "polygon-zkevm:0x4f9a0e7fd2bf6067db6994cf12e4495df938e6e9": 18
+ }
+}

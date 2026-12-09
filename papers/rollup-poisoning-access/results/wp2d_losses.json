@@ -1,0 +1,2311 @@
+{
+ "design": "docs/WP2D_DESIGN.md",
+ "window_days": 30,
+ "thresholds_usd": [
+  1,
+  10,
+  100,
+  1000,
+  10000
+ ],
+ "valuations": {
+  "F": "registry stablecoins at $1, other tokens $0",
+  "P": "F plus WETH at the Coinbase ETH-USD daily close (snapshot of WP2c Amendment 1)"
+ },
+ "labels": {
+  "d2": {
+   "arbitrum-one": {
+    "unpriced_logs": 19,
+    "incidents_with_unpriced_log": 17,
+    "F": {
+     "concentration": {
+      "incidents": 212,
+      "total_usd": 389958.76,
+      "incidents_with_zero_loss": 17,
+      "median_usd": 59.57,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.205123
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.653919
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.771818
+       },
+       {
+        "k": "1%",
+        "incidents": 3,
+        "all": false,
+        "share": 0.512874
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.995502
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.205123,
+        "total_without_usd": 309969.26
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.653919,
+        "total_without_usd": 134957.18
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.771818,
+        "total_without_usd": 88981.53
+       }
+      ],
+      "victims": 211
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 195,
+        "share_of_incidents": 0.919811,
+        "loss_usd": 389958.76
+       },
+       "per_incident": {
+        "incidents": 195,
+        "share_of_incidents": 0.919811,
+        "loss_usd": 389958.76
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 178,
+        "share_of_incidents": 0.839623,
+        "loss_usd": 389956.16
+       },
+       "per_incident": {
+        "incidents": 178,
+        "share_of_incidents": 0.839623,
+        "loss_usd": 389956.16
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 147,
+        "share_of_incidents": 0.693396,
+        "loss_usd": 389791.09
+       },
+       "per_incident": {
+        "incidents": 150,
+        "share_of_incidents": 0.707547,
+        "loss_usd": 389834.74
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 96,
+        "share_of_incidents": 0.45283,
+        "loss_usd": 387817.15
+       },
+       "per_incident": {
+        "incidents": 98,
+        "share_of_incidents": 0.462264,
+        "loss_usd": 388018.69
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 37,
+        "share_of_incidents": 0.174528,
+        "loss_usd": 364718.94
+       },
+       "per_incident": {
+        "incidents": 37,
+        "share_of_incidents": 0.174528,
+        "loss_usd": 364718.94
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 6,
+        "share_of_incidents": 0.028302,
+        "loss_usd": 266297.59
+       },
+       "per_incident": {
+        "incidents": 7,
+        "share_of_incidents": 0.033019,
+        "loss_usd": 276297.59
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 212,
+      "total_usd": 389958.76,
+      "incidents_with_zero_loss": 17,
+      "median_usd": 59.57,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.205123
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.653919
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.771818
+       },
+       {
+        "k": "1%",
+        "incidents": 3,
+        "all": false,
+        "share": 0.512874
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.995502
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.205123,
+        "total_without_usd": 309969.26
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.653919,
+        "total_without_usd": 134957.18
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.771818,
+        "total_without_usd": 88981.53
+       }
+      ],
+      "victims": 211
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 195,
+        "share_of_incidents": 0.919811,
+        "loss_usd": 389958.76
+       },
+       "per_incident": {
+        "incidents": 195,
+        "share_of_incidents": 0.919811,
+        "loss_usd": 389958.76
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 178,
+        "share_of_incidents": 0.839623,
+        "loss_usd": 389956.16
+       },
+       "per_incident": {
+        "incidents": 178,
+        "share_of_incidents": 0.839623,
+        "loss_usd": 389956.16
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 147,
+        "share_of_incidents": 0.693396,
+        "loss_usd": 389791.09
+       },
+       "per_incident": {
+        "incidents": 150,
+        "share_of_incidents": 0.707547,
+        "loss_usd": 389834.74
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 96,
+        "share_of_incidents": 0.45283,
+        "loss_usd": 387817.15
+       },
+       "per_incident": {
+        "incidents": 98,
+        "share_of_incidents": 0.462264,
+        "loss_usd": 388018.69
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 37,
+        "share_of_incidents": 0.174528,
+        "loss_usd": 364718.94
+       },
+       "per_incident": {
+        "incidents": 37,
+        "share_of_incidents": 0.174528,
+        "loss_usd": 364718.94
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 6,
+        "share_of_incidents": 0.028302,
+        "loss_usd": 266297.59
+       },
+       "per_incident": {
+        "incidents": 7,
+        "share_of_incidents": 0.033019,
+        "loss_usd": 276297.59
+       }
+      }
+     ]
+    }
+   },
+   "optimism": {
+    "unpriced_logs": 16,
+    "incidents_with_unpriced_log": 15,
+    "F": {
+     "concentration": {
+      "incidents": 54,
+      "total_usd": 27360.32,
+      "incidents_with_zero_loss": 15,
+      "median_usd": 12.5,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.365495
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.7428
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.901544
+       },
+       {
+        "k": "1%",
+        "incidents": 1,
+        "all": false,
+        "share": 0.365495
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": true,
+        "share": 1.0
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.365495,
+        "total_without_usd": 17360.27
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.7428,
+        "total_without_usd": 7037.06
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.901544,
+        "total_without_usd": 2693.78
+       }
+      ],
+      "victims": 54
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 39,
+        "share_of_incidents": 0.722222,
+        "loss_usd": 27360.32
+       },
+       "per_incident": {
+        "incidents": 39,
+        "share_of_incidents": 0.722222,
+        "loss_usd": 27360.32
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 36,
+        "share_of_incidents": 0.666667,
+        "loss_usd": 27359.52
+       },
+       "per_incident": {
+        "incidents": 36,
+        "share_of_incidents": 0.666667,
+        "loss_usd": 27359.52
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 28,
+        "share_of_incidents": 0.518519,
+        "loss_usd": 27322.32
+       },
+       "per_incident": {
+        "incidents": 28,
+        "share_of_incidents": 0.518519,
+        "loss_usd": 27322.32
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 18,
+        "share_of_incidents": 0.333333,
+        "loss_usd": 26948.97
+       },
+       "per_incident": {
+        "incidents": 18,
+        "share_of_incidents": 0.333333,
+        "loss_usd": 26958.97
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 8,
+        "share_of_incidents": 0.148148,
+        "loss_usd": 23666.81
+       },
+       "per_incident": {
+        "incidents": 8,
+        "share_of_incidents": 0.148148,
+        "loss_usd": 23666.81
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 1,
+        "share_of_incidents": 0.018519,
+        "loss_usd": 10000.05
+       },
+       "per_incident": {
+        "incidents": 1,
+        "share_of_incidents": 0.018519,
+        "loss_usd": 10000.05
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 54,
+      "total_usd": 27360.32,
+      "incidents_with_zero_loss": 15,
+      "median_usd": 12.5,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.365495
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.7428
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.901544
+       },
+       {
+        "k": "1%",
+        "incidents": 1,
+        "all": false,
+        "share": 0.365495
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": true,
+        "share": 1.0
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.365495,
+        "total_without_usd": 17360.27
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.7428,
+        "total_without_usd": 7037.06
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.901544,
+        "total_without_usd": 2693.78
+       }
+      ],
+      "victims": 54
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 39,
+        "share_of_incidents": 0.722222,
+        "loss_usd": 27360.32
+       },
+       "per_incident": {
+        "incidents": 39,
+        "share_of_incidents": 0.722222,
+        "loss_usd": 27360.32
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 36,
+        "share_of_incidents": 0.666667,
+        "loss_usd": 27359.52
+       },
+       "per_incident": {
+        "incidents": 36,
+        "share_of_incidents": 0.666667,
+        "loss_usd": 27359.52
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 28,
+        "share_of_incidents": 0.518519,
+        "loss_usd": 27322.32
+       },
+       "per_incident": {
+        "incidents": 28,
+        "share_of_incidents": 0.518519,
+        "loss_usd": 27322.32
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 18,
+        "share_of_incidents": 0.333333,
+        "loss_usd": 26948.97
+       },
+       "per_incident": {
+        "incidents": 18,
+        "share_of_incidents": 0.333333,
+        "loss_usd": 26958.97
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 8,
+        "share_of_incidents": 0.148148,
+        "loss_usd": 23666.81
+       },
+       "per_incident": {
+        "incidents": 8,
+        "share_of_incidents": 0.148148,
+        "loss_usd": 23666.81
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 1,
+        "share_of_incidents": 0.018519,
+        "loss_usd": 10000.05
+       },
+       "per_incident": {
+        "incidents": 1,
+        "share_of_incidents": 0.018519,
+        "loss_usd": 10000.05
+       }
+      }
+     ]
+    }
+   },
+   "base": {
+    "unpriced_logs": 1,
+    "incidents_with_unpriced_log": 1,
+    "F": {
+     "concentration": {
+      "incidents": 181,
+      "total_usd": 593099.3,
+      "incidents_with_zero_loss": 1,
+      "median_usd": 25.0,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.606659
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.824645
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.881699
+       },
+       {
+        "k": "1%",
+        "incidents": 2,
+        "all": false,
+        "share": 0.691879
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.999503
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.606659,
+        "total_without_usd": 233290.45
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.824645,
+        "total_without_usd": 104003.16
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.881699,
+        "total_without_usd": 70164.15
+       }
+      ],
+      "victims": 179
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 180,
+        "share_of_incidents": 0.994475,
+        "loss_usd": 593099.3
+       },
+       "per_incident": {
+        "incidents": 180,
+        "share_of_incidents": 0.994475,
+        "loss_usd": 593099.3
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 156,
+        "share_of_incidents": 0.861878,
+        "loss_usd": 593096.01
+       },
+       "per_incident": {
+        "incidents": 156,
+        "share_of_incidents": 0.861878,
+        "loss_usd": 593096.01
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 112,
+        "share_of_incidents": 0.618785,
+        "loss_usd": 592902.63
+       },
+       "per_incident": {
+        "incidents": 114,
+        "share_of_incidents": 0.629834,
+        "loss_usd": 592947.84
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 70,
+        "share_of_incidents": 0.38674,
+        "loss_usd": 591660.87
+       },
+       "per_incident": {
+        "incidents": 70,
+        "share_of_incidents": 0.38674,
+        "loss_usd": 591685.97
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 36,
+        "share_of_incidents": 0.198895,
+        "loss_usd": 577833.88
+       },
+       "per_incident": {
+        "incidents": 36,
+        "share_of_incidents": 0.198895,
+        "loss_usd": 580024.61
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 6,
+        "share_of_incidents": 0.033149,
+        "loss_usd": 499096.15
+       },
+       "per_incident": {
+        "incidents": 6,
+        "share_of_incidents": 0.033149,
+        "loss_usd": 499096.15
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 181,
+      "total_usd": 593099.3,
+      "incidents_with_zero_loss": 1,
+      "median_usd": 25.0,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.606659
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.824645
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.881699
+       },
+       {
+        "k": "1%",
+        "incidents": 2,
+        "all": false,
+        "share": 0.691879
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.999503
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.606659,
+        "total_without_usd": 233290.45
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.824645,
+        "total_without_usd": 104003.16
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.881699,
+        "total_without_usd": 70164.15
+       }
+      ],
+      "victims": 179
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 180,
+        "share_of_incidents": 0.994475,
+        "loss_usd": 593099.3
+       },
+       "per_incident": {
+        "incidents": 180,
+        "share_of_incidents": 0.994475,
+        "loss_usd": 593099.3
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 156,
+        "share_of_incidents": 0.861878,
+        "loss_usd": 593096.01
+       },
+       "per_incident": {
+        "incidents": 156,
+        "share_of_incidents": 0.861878,
+        "loss_usd": 593096.01
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 112,
+        "share_of_incidents": 0.618785,
+        "loss_usd": 592902.63
+       },
+       "per_incident": {
+        "incidents": 114,
+        "share_of_incidents": 0.629834,
+        "loss_usd": 592947.84
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 70,
+        "share_of_incidents": 0.38674,
+        "loss_usd": 591660.87
+       },
+       "per_incident": {
+        "incidents": 70,
+        "share_of_incidents": 0.38674,
+        "loss_usd": 591685.97
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 36,
+        "share_of_incidents": 0.198895,
+        "loss_usd": 577833.88
+       },
+       "per_incident": {
+        "incidents": 36,
+        "share_of_incidents": 0.198895,
+        "loss_usd": 580024.61
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 6,
+        "share_of_incidents": 0.033149,
+        "loss_usd": 499096.15
+       },
+       "per_incident": {
+        "incidents": 6,
+        "share_of_incidents": 0.033149,
+        "loss_usd": 499096.15
+       }
+      }
+     ]
+    }
+   },
+   "pooled": {
+    "unpriced_logs": 36,
+    "incidents_with_unpriced_log": 33,
+    "F": {
+     "concentration": {
+      "incidents": 447,
+      "total_usd": 1010418.38,
+      "incidents_with_zero_loss": 33,
+      "median_usd": 32.98,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.356099
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.604059
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.736425
+       },
+       {
+        "k": "1%",
+        "incidents": 5,
+        "all": false,
+        "share": 0.604059
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.97371
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.356099,
+        "total_without_usd": 650609.53
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.604059,
+        "total_without_usd": 400066.07
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.736425,
+        "total_without_usd": 266320.66
+       }
+      ],
+      "victims": 444
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 414,
+        "share_of_incidents": 0.926174,
+        "loss_usd": 1010418.38
+       },
+       "per_incident": {
+        "incidents": 414,
+        "share_of_incidents": 0.926174,
+        "loss_usd": 1010418.38
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 370,
+        "share_of_incidents": 0.82774,
+        "loss_usd": 1010411.69
+       },
+       "per_incident": {
+        "incidents": 370,
+        "share_of_incidents": 0.82774,
+        "loss_usd": 1010411.69
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 287,
+        "share_of_incidents": 0.642058,
+        "loss_usd": 1010016.04
+       },
+       "per_incident": {
+        "incidents": 292,
+        "share_of_incidents": 0.653244,
+        "loss_usd": 1010104.89
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 184,
+        "share_of_incidents": 0.411633,
+        "loss_usd": 1006426.99
+       },
+       "per_incident": {
+        "incidents": 186,
+        "share_of_incidents": 0.416107,
+        "loss_usd": 1006663.63
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 81,
+        "share_of_incidents": 0.181208,
+        "loss_usd": 966219.63
+       },
+       "per_incident": {
+        "incidents": 81,
+        "share_of_incidents": 0.181208,
+        "loss_usd": 968410.36
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 13,
+        "share_of_incidents": 0.029083,
+        "loss_usd": 775393.79
+       },
+       "per_incident": {
+        "incidents": 14,
+        "share_of_incidents": 0.03132,
+        "loss_usd": 785393.79
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 447,
+      "total_usd": 1010418.38,
+      "incidents_with_zero_loss": 33,
+      "median_usd": 32.98,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.356099
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.604059
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.736425
+       },
+       {
+        "k": "1%",
+        "incidents": 5,
+        "all": false,
+        "share": 0.604059
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.97371
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.356099,
+        "total_without_usd": 650609.53
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.604059,
+        "total_without_usd": 400066.07
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.736425,
+        "total_without_usd": 266320.66
+       }
+      ],
+      "victims": 444
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 414,
+        "share_of_incidents": 0.926174,
+        "loss_usd": 1010418.38
+       },
+       "per_incident": {
+        "incidents": 414,
+        "share_of_incidents": 0.926174,
+        "loss_usd": 1010418.38
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 370,
+        "share_of_incidents": 0.82774,
+        "loss_usd": 1010411.69
+       },
+       "per_incident": {
+        "incidents": 370,
+        "share_of_incidents": 0.82774,
+        "loss_usd": 1010411.69
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 287,
+        "share_of_incidents": 0.642058,
+        "loss_usd": 1010016.04
+       },
+       "per_incident": {
+        "incidents": 292,
+        "share_of_incidents": 0.653244,
+        "loss_usd": 1010104.89
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 184,
+        "share_of_incidents": 0.411633,
+        "loss_usd": 1006426.99
+       },
+       "per_incident": {
+        "incidents": 186,
+        "share_of_incidents": 0.416107,
+        "loss_usd": 1006663.63
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 81,
+        "share_of_incidents": 0.181208,
+        "loss_usd": 966219.63
+       },
+       "per_incident": {
+        "incidents": 81,
+        "share_of_incidents": 0.181208,
+        "loss_usd": 968410.36
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 13,
+        "share_of_incidents": 0.029083,
+        "loss_usd": 775393.79
+       },
+       "per_incident": {
+        "incidents": 14,
+        "share_of_incidents": 0.03132,
+        "loss_usd": 785393.79
+       }
+      }
+     ]
+    },
+    "note": "sum over the three chains, not over independent actors; a victim is an address, so one address with successes on two chains is one victim"
+   }
+  },
+  "d0": {
+   "arbitrum-one": {
+    "unpriced_logs": 343,
+    "incidents_with_unpriced_log": 290,
+    "F": {
+     "concentration": {
+      "incidents": 2393,
+      "total_usd": 39260245.43,
+      "incidents_with_zero_loss": 242,
+      "median_usd": 249.76,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.1594
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.480985
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.602239
+       },
+       {
+        "k": "1%",
+        "incidents": 24,
+        "all": false,
+        "share": 0.736475
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.88996
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.1594,
+        "total_without_usd": 33002176.98
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.480985,
+        "total_without_usd": 20376656.34
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.602239,
+        "total_without_usd": 15616194.98
+       }
+      ],
+      "victims": 2378
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 2151,
+        "share_of_incidents": 0.898872,
+        "loss_usd": 39260245.43
+       },
+       "per_incident": {
+        "incidents": 2151,
+        "share_of_incidents": 0.898872,
+        "loss_usd": 39260245.43
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 2103,
+        "share_of_incidents": 0.878813,
+        "loss_usd": 39260217.72
+       },
+       "per_incident": {
+        "incidents": 2104,
+        "share_of_incidents": 0.879231,
+        "loss_usd": 39260234.45
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 1923,
+        "share_of_incidents": 0.803594,
+        "loss_usd": 39258036.1
+       },
+       "per_incident": {
+        "incidents": 1937,
+        "share_of_incidents": 0.809444,
+        "loss_usd": 39259406.44
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 1487,
+        "share_of_incidents": 0.621396,
+        "loss_usd": 39213532.55
+       },
+       "per_incident": {
+        "incidents": 1531,
+        "share_of_incidents": 0.639783,
+        "loss_usd": 39243515.1
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 806,
+        "share_of_incidents": 0.336816,
+        "loss_usd": 38810742.97
+       },
+       "per_incident": {
+        "incidents": 862,
+        "share_of_incidents": 0.360217,
+        "loss_usd": 39014240.08
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 187,
+        "share_of_incidents": 0.078145,
+        "loss_usd": 35587041.25
+       },
+       "per_incident": {
+        "incidents": 220,
+        "share_of_incidents": 0.091935,
+        "loss_usd": 36902262.28
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 2393,
+      "total_usd": 39270819.78,
+      "incidents_with_zero_loss": 239,
+      "median_usd": 250.0,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.159357
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.480855
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.602077
+       },
+       {
+        "k": "1%",
+        "incidents": 24,
+        "all": false,
+        "share": 0.736277
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.88972
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.159357,
+        "total_without_usd": 33012751.33
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.480855,
+        "total_without_usd": 20387230.69
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.602077,
+        "total_without_usd": 15626769.33
+       }
+      ],
+      "victims": 2378
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 2154,
+        "share_of_incidents": 0.900125,
+        "loss_usd": 39270819.78
+       },
+       "per_incident": {
+        "incidents": 2154,
+        "share_of_incidents": 0.900125,
+        "loss_usd": 39270819.78
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 2106,
+        "share_of_incidents": 0.880067,
+        "loss_usd": 39270790.95
+       },
+       "per_incident": {
+        "incidents": 2107,
+        "share_of_incidents": 0.880485,
+        "loss_usd": 39270808.79
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 1926,
+        "share_of_incidents": 0.804847,
+        "loss_usd": 39268606.39
+       },
+       "per_incident": {
+        "incidents": 1940,
+        "share_of_incidents": 0.810698,
+        "loss_usd": 39269977.93
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 1490,
+        "share_of_incidents": 0.622649,
+        "loss_usd": 39223945.58
+       },
+       "per_incident": {
+        "incidents": 1534,
+        "share_of_incidents": 0.641036,
+        "loss_usd": 39254086.59
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 808,
+        "share_of_incidents": 0.337651,
+        "loss_usd": 38820978.41
+       },
+       "per_incident": {
+        "incidents": 864,
+        "share_of_incidents": 0.361053,
+        "loss_usd": 39024601.48
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 187,
+        "share_of_incidents": 0.078145,
+        "loss_usd": 35587041.25
+       },
+       "per_incident": {
+        "incidents": 220,
+        "share_of_incidents": 0.091935,
+        "loss_usd": 36902302.29
+       }
+      }
+     ]
+    }
+   },
+   "optimism": {
+    "unpriced_logs": 85,
+    "incidents_with_unpriced_log": 58,
+    "F": {
+     "concentration": {
+      "incidents": 280,
+      "total_usd": 1067637.44,
+      "incidents_with_zero_loss": 51,
+      "median_usd": 30.55,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.335298
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.680618
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.745398
+       },
+       {
+        "k": "1%",
+        "incidents": 3,
+        "all": false,
+        "share": 0.593704
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.995139
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.335298,
+        "total_without_usd": 709661.14
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.680618,
+        "total_without_usd": 340983.72
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.745398,
+        "total_without_usd": 271822.3
+       }
+      ],
+      "victims": 280
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 229,
+        "share_of_incidents": 0.817857,
+        "loss_usd": 1067637.44
+       },
+       "per_incident": {
+        "incidents": 229,
+        "share_of_incidents": 0.817857,
+        "loss_usd": 1067637.44
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 199,
+        "share_of_incidents": 0.710714,
+        "loss_usd": 1067631.31
+       },
+       "per_incident": {
+        "incidents": 199,
+        "share_of_incidents": 0.710714,
+        "loss_usd": 1067632.91
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 164,
+        "share_of_incidents": 0.585714,
+        "loss_usd": 1067431.94
+       },
+       "per_incident": {
+        "incidents": 164,
+        "share_of_incidents": 0.585714,
+        "loss_usd": 1067475.54
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 122,
+        "share_of_incidents": 0.435714,
+        "loss_usd": 1065767.46
+       },
+       "per_incident": {
+        "incidents": 123,
+        "share_of_incidents": 0.439286,
+        "loss_usd": 1066181.48
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 70,
+        "share_of_incidents": 0.25,
+        "loss_usd": 1038693.04
+       },
+       "per_incident": {
+        "incidents": 73,
+        "share_of_incidents": 0.260714,
+        "loss_usd": 1050834.4
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 13,
+        "share_of_incidents": 0.046429,
+        "loss_usd": 823259.31
+       },
+       "per_incident": {
+        "incidents": 16,
+        "share_of_incidents": 0.057143,
+        "loss_usd": 865334.08
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 280,
+      "total_usd": 1067677.25,
+      "incidents_with_zero_loss": 51,
+      "median_usd": 30.55,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.335285
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.680593
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.745371
+       },
+       {
+        "k": "1%",
+        "incidents": 3,
+        "all": false,
+        "share": 0.593682
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.995139
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.335285,
+        "total_without_usd": 709700.95
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.680593,
+        "total_without_usd": 341023.53
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.745371,
+        "total_without_usd": 271862.11
+       }
+      ],
+      "victims": 280
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 229,
+        "share_of_incidents": 0.817857,
+        "loss_usd": 1067677.25
+       },
+       "per_incident": {
+        "incidents": 229,
+        "share_of_incidents": 0.817857,
+        "loss_usd": 1067677.25
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 199,
+        "share_of_incidents": 0.710714,
+        "loss_usd": 1067671.12
+       },
+       "per_incident": {
+        "incidents": 199,
+        "share_of_incidents": 0.710714,
+        "loss_usd": 1067672.73
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 164,
+        "share_of_incidents": 0.585714,
+        "loss_usd": 1067471.75
+       },
+       "per_incident": {
+        "incidents": 164,
+        "share_of_incidents": 0.585714,
+        "loss_usd": 1067515.35
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 122,
+        "share_of_incidents": 0.435714,
+        "loss_usd": 1065767.46
+       },
+       "per_incident": {
+        "incidents": 123,
+        "share_of_incidents": 0.439286,
+        "loss_usd": 1066221.29
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 70,
+        "share_of_incidents": 0.25,
+        "loss_usd": 1038693.04
+       },
+       "per_incident": {
+        "incidents": 73,
+        "share_of_incidents": 0.260714,
+        "loss_usd": 1050874.22
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 13,
+        "share_of_incidents": 0.046429,
+        "loss_usd": 823259.31
+       },
+       "per_incident": {
+        "incidents": 16,
+        "share_of_incidents": 0.057143,
+        "loss_usd": 865334.08
+       }
+      }
+     ]
+    }
+   },
+   "base": {
+    "unpriced_logs": 21,
+    "incidents_with_unpriced_log": 16,
+    "F": {
+     "concentration": {
+      "incidents": 1864,
+      "total_usd": 4655638.81,
+      "incidents_with_zero_loss": 16,
+      "median_usd": 21.75,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.077285
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.257619
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.372297
+       },
+       {
+        "k": "1%",
+        "incidents": 19,
+        "all": false,
+        "share": 0.519231
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.842857
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.077285,
+        "total_without_usd": 4295829.95
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.257619,
+        "total_without_usd": 3456255.99
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.372297,
+        "total_without_usd": 2922360.16
+       }
+      ],
+      "victims": 1847
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 1848,
+        "share_of_incidents": 0.991416,
+        "loss_usd": 4655638.81
+       },
+       "per_incident": {
+        "incidents": 1848,
+        "share_of_incidents": 0.991416,
+        "loss_usd": 4655638.81
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 1616,
+        "share_of_incidents": 0.866953,
+        "loss_usd": 4655509.24
+       },
+       "per_incident": {
+        "incidents": 1617,
+        "share_of_incidents": 0.867489,
+        "loss_usd": 4655530.72
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 1159,
+        "share_of_incidents": 0.621781,
+        "loss_usd": 4652921.51
+       },
+       "per_incident": {
+        "incidents": 1172,
+        "share_of_incidents": 0.628755,
+        "loss_usd": 4653858.59
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 689,
+        "share_of_incidents": 0.369635,
+        "loss_usd": 4626483.28
+       },
+       "per_incident": {
+        "incidents": 708,
+        "share_of_incidents": 0.379828,
+        "loss_usd": 4639459.39
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 314,
+        "share_of_incidents": 0.168455,
+        "loss_usd": 4346664.57
+       },
+       "per_incident": {
+        "incidents": 342,
+        "share_of_incidents": 0.183476,
+        "loss_usd": 4494306.16
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 62,
+        "share_of_incidents": 0.033262,
+        "loss_usd": 3251191.62
+       },
+       "per_incident": {
+        "incidents": 78,
+        "share_of_incidents": 0.041845,
+        "loss_usd": 3739867.58
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 1864,
+      "total_usd": 4732170.84,
+      "incidents_with_zero_loss": 2,
+      "median_usd": 23.02,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.076035
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.253453
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.366276
+       },
+       {
+        "k": "1%",
+        "incidents": 19,
+        "all": false,
+        "share": 0.510833
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.836555
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.076035,
+        "total_without_usd": 4372361.98
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.253453,
+        "total_without_usd": 3532788.02
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.366276,
+        "total_without_usd": 2998892.19
+       }
+      ],
+      "victims": 1847
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 1862,
+        "share_of_incidents": 0.998927,
+        "loss_usd": 4732170.84
+       },
+       "per_incident": {
+        "incidents": 1862,
+        "share_of_incidents": 0.998927,
+        "loss_usd": 4732170.84
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 1630,
+        "share_of_incidents": 0.874464,
+        "loss_usd": 4732041.05
+       },
+       "per_incident": {
+        "incidents": 1631,
+        "share_of_incidents": 0.875,
+        "loss_usd": 4732062.75
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 1173,
+        "share_of_incidents": 0.629292,
+        "loss_usd": 4729427.5
+       },
+       "per_incident": {
+        "incidents": 1186,
+        "share_of_incidents": 0.636266,
+        "loss_usd": 4730382.98
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 700,
+        "share_of_incidents": 0.375536,
+        "loss_usd": 4702720.32
+       },
+       "per_incident": {
+        "incidents": 719,
+        "share_of_incidents": 0.38573,
+        "loss_usd": 4715901.29
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 322,
+        "share_of_incidents": 0.172747,
+        "loss_usd": 4418913.95
+       },
+       "per_incident": {
+        "incidents": 350,
+        "share_of_incidents": 0.187768,
+        "loss_usd": 4568496.5
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 65,
+        "share_of_incidents": 0.034871,
+        "loss_usd": 3291817.54
+       },
+       "per_incident": {
+        "incidents": 81,
+        "share_of_incidents": 0.043455,
+        "loss_usd": 3791447.21
+       }
+      }
+     ]
+    }
+   },
+   "pooled": {
+    "unpriced_logs": 449,
+    "incidents_with_unpriced_log": 364,
+    "F": {
+     "concentration": {
+      "incidents": 4537,
+      "total_usd": 44983521.68,
+      "incidents_with_zero_loss": 309,
+      "median_usd": 103.5,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.139119
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.419789
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.525616
+       },
+       {
+        "k": "1%",
+        "incidents": 46,
+        "all": false,
+        "share": 0.739719
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.828047
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.139119,
+        "total_without_usd": 38725453.24
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.419789,
+        "total_without_usd": 26099932.6
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.525616,
+        "total_without_usd": 21339471.23
+       }
+      ],
+      "victims": 4499
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 4228,
+        "share_of_incidents": 0.931893,
+        "loss_usd": 44983521.68
+       },
+       "per_incident": {
+        "incidents": 4228,
+        "share_of_incidents": 0.931893,
+        "loss_usd": 44983521.68
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 3918,
+        "share_of_incidents": 0.863566,
+        "loss_usd": 44983358.27
+       },
+       "per_incident": {
+        "incidents": 3920,
+        "share_of_incidents": 0.864007,
+        "loss_usd": 44983398.08
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 3246,
+        "share_of_incidents": 0.715451,
+        "loss_usd": 44978389.56
+       },
+       "per_incident": {
+        "incidents": 3273,
+        "share_of_incidents": 0.721402,
+        "loss_usd": 44980740.57
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 2298,
+        "share_of_incidents": 0.506502,
+        "loss_usd": 44905783.29
+       },
+       "per_incident": {
+        "incidents": 2362,
+        "share_of_incidents": 0.520608,
+        "loss_usd": 44949155.98
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 1190,
+        "share_of_incidents": 0.262288,
+        "loss_usd": 44196100.58
+       },
+       "per_incident": {
+        "incidents": 1277,
+        "share_of_incidents": 0.281464,
+        "loss_usd": 44559380.64
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 262,
+        "share_of_incidents": 0.057747,
+        "loss_usd": 39661492.17
+       },
+       "per_incident": {
+        "incidents": 314,
+        "share_of_incidents": 0.069209,
+        "loss_usd": 41507463.95
+       }
+      }
+     ]
+    },
+    "P": {
+     "concentration": {
+      "incidents": 4537,
+      "total_usd": 45070667.87,
+      "incidents_with_zero_loss": 292,
+      "median_usd": 104.88,
+      "top_incidents": [
+       {
+        "k": 1,
+        "incidents": 1,
+        "all": false,
+        "share": 0.13885
+       },
+       {
+        "k": 5,
+        "incidents": 5,
+        "all": false,
+        "share": 0.418977
+       },
+       {
+        "k": 10,
+        "incidents": 10,
+        "all": false,
+        "share": 0.5246
+       },
+       {
+        "k": "1%",
+        "incidents": 46,
+        "all": false,
+        "share": 0.738289
+       },
+       {
+        "k": 100,
+        "incidents": 100,
+        "all": false,
+        "share": 0.826446
+       }
+      ],
+      "top_victims": [
+       {
+        "k": 1,
+        "all": false,
+        "share": 0.13885,
+        "total_without_usd": 38812599.42
+       },
+       {
+        "k": 5,
+        "all": false,
+        "share": 0.418977,
+        "total_without_usd": 26187078.78
+       },
+       {
+        "k": 10,
+        "all": false,
+        "share": 0.5246,
+        "total_without_usd": 21426617.42
+       }
+      ],
+      "victims": 4499
+     },
+     "sweep": [
+      {
+       "threshold_usd": 0,
+       "per_transfer": {
+        "incidents": 4245,
+        "share_of_incidents": 0.93564,
+        "loss_usd": 45070667.87
+       },
+       "per_incident": {
+        "incidents": 4245,
+        "share_of_incidents": 0.93564,
+        "loss_usd": 45070667.87
+       }
+      },
+      {
+       "threshold_usd": 1,
+       "per_transfer": {
+        "incidents": 3935,
+        "share_of_incidents": 0.867313,
+        "loss_usd": 45070503.12
+       },
+       "per_incident": {
+        "incidents": 3937,
+        "share_of_incidents": 0.867754,
+        "loss_usd": 45070544.27
+       }
+      },
+      {
+       "threshold_usd": 10,
+       "per_transfer": {
+        "incidents": 3263,
+        "share_of_incidents": 0.719198,
+        "loss_usd": 45065505.64
+       },
+       "per_incident": {
+        "incidents": 3290,
+        "share_of_incidents": 0.725149,
+        "loss_usd": 45067876.26
+       }
+      },
+      {
+       "threshold_usd": 100,
+       "per_transfer": {
+        "incidents": 2312,
+        "share_of_incidents": 0.509588,
+        "loss_usd": 44992433.36
+       },
+       "per_incident": {
+        "incidents": 2376,
+        "share_of_incidents": 0.523694,
+        "loss_usd": 45036209.17
+       }
+      },
+      {
+       "threshold_usd": 1000,
+       "per_transfer": {
+        "incidents": 1200,
+        "share_of_incidents": 0.264492,
+        "loss_usd": 44278585.41
+       },
+       "per_incident": {
+        "incidents": 1287,
+        "share_of_incidents": 0.283668,
+        "loss_usd": 44643972.19
+       }
+      },
+      {
+       "threshold_usd": 10000,
+       "per_transfer": {
+        "incidents": 265,
+        "share_of_incidents": 0.058409,
+        "loss_usd": 39702118.09
+       },
+       "per_incident": {
+        "incidents": 317,
+        "share_of_incidents": 0.06987,
+        "loss_usd": 41559083.58
+       }
+      }
+     ]
+    },
+    "note": "sum over the three chains, not over independent actors; a victim is an address, so one address with successes on two chains is one victim"
+   }
+  }
+ }
+}

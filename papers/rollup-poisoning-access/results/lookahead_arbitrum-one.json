@@ -1,0 +1,16 @@
+{
+  "chain": "arbitrum-one",
+  "success_pairs": 2393,
+  "status_counts": {
+    "lookahead_only": 2220,
+    "time_respecting": 173
+  },
+  "definition": "time_respecting: some matched counterparty had a non-zero registry-token transfer with the victim strictly before the poisoning timestamp of the pair's first payout; lookahead_only: every matched counterparty was first seen at or after it",
+  "inputs": [
+    "results/arbitrum-one_success_pairs_direct.csv",
+    "results/arbitrum-one_payouts_direct.csv",
+    "results/arbitrum-one_ztt_candidates.csv",
+    "corpus arbitrum-one",
+    "analysis/config/tokens.json"
+  ]
+}

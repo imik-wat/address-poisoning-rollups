@@ -1,0 +1,132 @@
+{
+  "definitions": {
+    "d2": "any X != L of L's 4/4 display key known before the poison; not victim-signed; V != L",
+    "d2b": "as d2 with the detector's recorded best match only"
+  },
+  "chains": {
+    "arbitrum-one": {
+      "d2": {
+        "d0_successes": 2393,
+        "kept": 212,
+        "removed": 2181,
+        "removed_with_victim_signed_d0_poison": 2175,
+        "d0_successes_with_victim_signed_d0_poison": 2175,
+        "removed_by_new_class": {
+          "no_time_respecting_poison": 2110,
+          "no_other_signed_poison": 70,
+          "known_counterparty": 1
+        },
+        "successes_from_d0_attempts": 0,
+        "successes": 212
+      },
+      "d2b": {
+        "d0_successes": 2393,
+        "kept": 168,
+        "removed": 2225,
+        "removed_with_victim_signed_d0_poison": 2175,
+        "d0_successes_with_victim_signed_d0_poison": 2175,
+        "removed_by_new_class": {
+          "no_time_respecting_poison": 2141,
+          "no_other_signed_poison": 62,
+          "known_counterparty": 22
+        },
+        "successes_from_d0_attempts": 3,
+        "successes": 171
+      }
+    },
+    "optimism": {
+      "d2": {
+        "d0_successes": 280,
+        "kept": 54,
+        "removed": 226,
+        "removed_with_victim_signed_d0_poison": 217,
+        "d0_successes_with_victim_signed_d0_poison": 217,
+        "removed_by_new_class": {
+          "no_time_respecting_poison": 211,
+          "no_other_signed_poison": 13,
+          "known_counterparty": 1,
+          "self_pair": 1
+        },
+        "successes_from_d0_attempts": 0,
+        "successes": 54
+      },
+      "d2b": {
+        "d0_successes": 280,
+        "kept": 49,
+        "removed": 231,
+        "removed_with_victim_signed_d0_poison": 217,
+        "d0_successes_with_victim_signed_d0_poison": 217,
+        "removed_by_new_class": {
+          "no_time_respecting_poison": 213,
+          "no_other_signed_poison": 12,
+          "known_counterparty": 5,
+          "self_pair": 1
+        },
+        "successes_from_d0_attempts": 0,
+        "successes": 49
+      }
+    },
+    "base": {
+      "d2": {
+        "d0_successes": 1864,
+        "kept": 181,
+        "removed": 1683,
+        "removed_with_victim_signed_d0_poison": 1675,
+        "d0_successes_with_victim_signed_d0_poison": 1675,
+        "removed_by_new_class": {
+          "no_time_respecting_poison": 1660,
+          "no_other_signed_poison": 18,
+          "known_counterparty": 5
+        },
+        "successes_from_d0_attempts": 0,
+        "successes": 181
+      },
+      "d2b": {
+        "d0_successes": 1864,
+        "kept": 141,
+        "removed": 1723,
+        "removed_with_victim_signed_d0_poison": 1675,
+        "d0_successes_with_victim_signed_d0_poison": 1675,
+        "removed_by_new_class": {
+          "no_time_respecting_poison": 1672,
+          "known_counterparty": 35,
+          "no_other_signed_poison": 16
+        },
+        "successes_from_d0_attempts": 4,
+        "successes": 145
+      }
+    }
+  },
+  "sum_over_chains": {
+    "d2": {
+      "d0_successes": 4537,
+      "kept": 447,
+      "removed": 4090,
+      "removed_with_victim_signed_d0_poison": 4067,
+      "d0_successes_with_victim_signed_d0_poison": 4067,
+      "removed_by_new_class": {
+        "no_time_respecting_poison": 3981,
+        "no_other_signed_poison": 101,
+        "known_counterparty": 7,
+        "self_pair": 1
+      },
+      "successes_from_d0_attempts": 0,
+      "successes": 447
+    },
+    "d2b": {
+      "d0_successes": 4537,
+      "kept": 358,
+      "removed": 4179,
+      "removed_with_victim_signed_d0_poison": 4067,
+      "d0_successes_with_victim_signed_d0_poison": 4067,
+      "removed_by_new_class": {
+        "no_time_respecting_poison": 4026,
+        "no_other_signed_poison": 90,
+        "known_counterparty": 62,
+        "self_pair": 1
+      },
+      "successes_from_d0_attempts": 7,
+      "successes": 365
+    }
+  }
+}

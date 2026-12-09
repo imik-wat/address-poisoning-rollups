@@ -1,0 +1,10 @@
+Data licence
+
+The data files of this package (everything under inputs/ and the files under
+papers/rollup-poisoning-access/results/) are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Kamil Kaczyński and Aleksander Wiącek
+
+The code is licensed under the MIT licence (LICENSE).

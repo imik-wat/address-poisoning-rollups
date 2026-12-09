@@ -1,0 +1,1105 @@
+{
+ "design": "docs/WP2D_DESIGN_WINDOW.md",
+ "windows_days": [
+  7,
+  30,
+  90,
+  180
+ ],
+ "recent_days": 180,
+ "losses": "floors: F stablecoins at $1, P F plus WETH",
+ "end_of_data": {
+  "arbitrum-one": {
+   "ts": 1786018705,
+   "utc": "2026-08-06 12:18:25"
+  },
+  "optimism": {
+   "ts": 1786129315,
+   "utc": "2026-08-07 19:01:55"
+  },
+  "base": {
+   "ts": 1786275905,
+   "utc": "2026-08-09 11:45:05"
+  }
+ },
+ "labels": {
+  "d2": {
+   "arbitrum-one": {
+    "windows": {
+     "7": {
+      "successes": 138,
+      "loss_F_usd": 319123.75,
+      "loss_P_usd": 319123.75,
+      "pairs": 6740113,
+      "per_100k": 2.0474,
+      "censoring": {
+       "pairs_window_not_covered": 11724,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 11724,
+       "fully_observed": {
+        "pairs": 6728389,
+        "successes": 138,
+        "rate": 2.05101e-05,
+        "wilson95": [
+         1.736e-05,
+         2.423e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 239724,
+        "recent_successes": 4,
+        "recent_rate": 1.66859e-05,
+        "expected_further_successes": 0.196,
+        "bound_every_censored_attempt_converts": 11724
+       }
+      }
+     },
+     "30": {
+      "successes": 212,
+      "loss_F_usd": 389958.76,
+      "loss_P_usd": 389958.76,
+      "pairs": 6740113,
+      "per_100k": 3.1453,
+      "censoring": {
+       "pairs_window_not_covered": 52201,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 52201,
+       "fully_observed": {
+        "pairs": 6687912,
+        "successes": 212,
+        "rate": 3.1699e-05,
+        "wilson95": [
+         2.771e-05,
+         3.626e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 387054,
+        "recent_successes": 8,
+        "recent_rate": 2.0669e-05,
+        "expected_further_successes": 1.079,
+        "bound_every_censored_attempt_converts": 52201
+       }
+      }
+     },
+     "90": {
+      "successes": 292,
+      "loss_F_usd": 767614.28,
+      "loss_P_usd": 767614.28,
+      "pairs": 6740113,
+      "per_100k": 4.3323,
+      "censoring": {
+       "pairs_window_not_covered": 127268,
+       "successes_already_observed": 4,
+       "attempts_that_might_convert": 127264,
+       "fully_observed": {
+        "pairs": 6612845,
+        "successes": 288,
+        "rate": 4.35516e-05,
+        "wilson95": [
+         3.88e-05,
+         4.888e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 1524172,
+        "recent_successes": 33,
+        "recent_rate": 2.16511e-05,
+        "expected_further_successes": 2.755,
+        "bound_every_censored_attempt_converts": 127264
+       }
+      }
+     },
+     "180": {
+      "successes": 338,
+      "loss_F_usd": 785218.95,
+      "loss_P_usd": 785218.95,
+      "pairs": 6740113,
+      "per_100k": 5.0148,
+      "censoring": {
+       "pairs_window_not_covered": 234509,
+       "successes_already_observed": 9,
+       "attempts_that_might_convert": 234500,
+       "fully_observed": {
+        "pairs": 6505604,
+        "successes": 329,
+        "rate": 5.05718e-05,
+        "wilson95": [
+         4.539e-05,
+         5.634e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 2805957,
+        "recent_successes": 77,
+        "recent_rate": 2.74416e-05,
+        "expected_further_successes": 6.435,
+        "bound_every_censored_attempt_converts": 234500
+       }
+      }
+     },
+     "end": {
+      "successes": 383,
+      "loss_F_usd": 818502.65,
+      "loss_P_usd": 818502.65,
+      "pairs": 6740113,
+      "per_100k": 5.6824
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 383,
+     "median_s": 1652032.0,
+     "share_within": {
+      "1h": 0.062663,
+      "1d": 0.174935,
+      "7d": 0.360313,
+      "30d": 0.553525,
+      "90d": 0.762402,
+      "180d": 0.882507
+     }
+    }
+   },
+   "optimism": {
+    "windows": {
+     "7": {
+      "successes": 39,
+      "loss_F_usd": 9473.14,
+      "loss_P_usd": 9473.14,
+      "pairs": 2192734,
+      "per_100k": 1.7786,
+      "censoring": {
+       "pairs_window_not_covered": 239,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 239,
+       "fully_observed": {
+        "pairs": 2192495,
+        "successes": 39,
+        "rate": 1.7788e-05,
+        "wilson95": [
+         1.301e-05,
+         2.431e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 9203,
+        "recent_successes": 0,
+        "recent_rate": 0.0,
+        "expected_further_successes": 0.0,
+        "bound_every_censored_attempt_converts": 239
+       }
+      }
+     },
+     "30": {
+      "successes": 54,
+      "loss_F_usd": 27360.32,
+      "loss_P_usd": 27360.32,
+      "pairs": 2192734,
+      "per_100k": 2.4627,
+      "censoring": {
+       "pairs_window_not_covered": 1194,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 1194,
+       "fully_observed": {
+        "pairs": 2191540,
+        "successes": 54,
+        "rate": 2.46402e-05,
+        "wilson95": [
+         1.889e-05,
+         3.215e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 42049,
+        "recent_successes": 1,
+        "recent_rate": 2.37818e-05,
+        "expected_further_successes": 0.028,
+        "bound_every_censored_attempt_converts": 1194
+       }
+      }
+     },
+     "90": {
+      "successes": 68,
+      "loss_F_usd": 50786.23,
+      "loss_P_usd": 50786.23,
+      "pairs": 2192734,
+      "per_100k": 3.1012,
+      "censoring": {
+       "pairs_window_not_covered": 2784,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 2784,
+       "fully_observed": {
+        "pairs": 2189950,
+        "successes": 68,
+        "rate": 3.10509e-05,
+        "wilson95": [
+         2.45e-05,
+         3.936e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 333950,
+        "recent_successes": 1,
+        "recent_rate": 2.9945e-06,
+        "expected_further_successes": 0.008,
+        "bound_every_censored_attempt_converts": 2784
+       }
+      }
+     },
+     "180": {
+      "successes": 79,
+      "loss_F_usd": 69833.82,
+      "loss_P_usd": 69833.82,
+      "pairs": 2192734,
+      "per_100k": 3.6028,
+      "censoring": {
+       "pairs_window_not_covered": 8655,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 8655,
+       "fully_observed": {
+        "pairs": 2184079,
+        "successes": 79,
+        "rate": 3.61709e-05,
+        "wilson95": [
+         2.903e-05,
+         4.507e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 641843,
+        "recent_successes": 3,
+        "recent_rate": 4.674e-06,
+        "expected_further_successes": 0.04,
+        "bound_every_censored_attempt_converts": 8655
+       }
+      }
+     },
+     "end": {
+      "successes": 86,
+      "loss_F_usd": 71269.05,
+      "loss_P_usd": 71269.05,
+      "pairs": 2192734,
+      "per_100k": 3.922
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 86,
+     "median_s": 777756.0,
+     "share_within": {
+      "1h": 0.209302,
+      "1d": 0.290698,
+      "7d": 0.453488,
+      "30d": 0.627907,
+      "90d": 0.790698,
+      "180d": 0.918605
+     }
+    }
+   },
+   "base": {
+    "windows": {
+     "7": {
+      "successes": 128,
+      "loss_F_usd": 504148.62,
+      "loss_P_usd": 504148.62,
+      "pairs": 13051481,
+      "per_100k": 0.9807,
+      "censoring": {
+       "pairs_window_not_covered": 7759,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 7759,
+       "fully_observed": {
+        "pairs": 13043722,
+        "successes": 128,
+        "rate": 9.8131e-06,
+        "wilson95": [
+         8.25e-06,
+         1.167e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 3518960,
+        "recent_successes": 18,
+        "recent_rate": 5.1151e-06,
+        "expected_further_successes": 0.04,
+        "bound_every_censored_attempt_converts": 7759
+       }
+      }
+     },
+     "30": {
+      "successes": 181,
+      "loss_F_usd": 593099.3,
+      "loss_P_usd": 593099.3,
+      "pairs": 13051481,
+      "per_100k": 1.3868,
+      "censoring": {
+       "pairs_window_not_covered": 189476,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 189476,
+       "fully_observed": {
+        "pairs": 12862005,
+        "successes": 181,
+        "rate": 1.40725e-05,
+        "wilson95": [
+         1.217e-05,
+         1.628e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 3948744,
+        "recent_successes": 27,
+        "recent_rate": 6.8376e-06,
+        "expected_further_successes": 1.296,
+        "bound_every_censored_attempt_converts": 189476
+       }
+      }
+     },
+     "90": {
+      "successes": 228,
+      "loss_F_usd": 613041.27,
+      "loss_P_usd": 613041.27,
+      "pairs": 13051481,
+      "per_100k": 1.7469,
+      "censoring": {
+       "pairs_window_not_covered": 1460940,
+       "successes_already_observed": 9,
+       "attempts_that_might_convert": 1460931,
+       "fully_observed": {
+        "pairs": 11590541,
+        "successes": 219,
+        "rate": 1.88947e-05,
+        "wilson95": [
+         1.655e-05,
+         2.157e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 6119847,
+        "recent_successes": 42,
+        "recent_rate": 6.8629e-06,
+        "expected_further_successes": 10.026,
+        "bound_every_censored_attempt_converts": 1460931
+       }
+      }
+     },
+     "180": {
+      "successes": 262,
+      "loss_F_usd": 633638.56,
+      "loss_P_usd": 633638.56,
+      "pairs": 13051481,
+      "per_100k": 2.0074,
+      "censoring": {
+       "pairs_window_not_covered": 3351601,
+       "successes_already_observed": 25,
+       "attempts_that_might_convert": 3351576,
+       "fully_observed": {
+        "pairs": 9699880,
+        "successes": 237,
+        "rate": 2.44333e-05,
+        "wilson95": [
+         2.151e-05,
+         2.775e-05
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 7068184,
+        "recent_successes": 83,
+        "recent_rate": 1.17428e-05,
+        "expected_further_successes": 39.357,
+        "bound_every_censored_attempt_converts": 3351576
+       }
+      }
+     },
+     "end": {
+      "successes": 275,
+      "loss_F_usd": 636387.89,
+      "loss_P_usd": 636387.89,
+      "pairs": 13051481,
+      "per_100k": 2.107
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 275,
+     "median_s": 783590.0,
+     "share_within": {
+      "1h": 0.123636,
+      "1d": 0.247273,
+      "7d": 0.465455,
+      "30d": 0.658182,
+      "90d": 0.829091,
+      "180d": 0.952727
+     }
+    }
+   },
+   "pooled": {
+    "note": "sum over the three chains, not over independent actors",
+    "windows": {
+     "7": {
+      "successes": 305,
+      "loss_F_usd": 832745.51,
+      "loss_P_usd": 832745.51,
+      "pairs": 21984328,
+      "per_100k": 1.3874,
+      "censoring": {
+       "pairs_window_not_covered": 19722,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 19722,
+       "fully_observed": {
+        "pairs": 21964606,
+        "successes": 305,
+        "rate": 1.3886e-05,
+        "wilson95": [
+         1.241e-05,
+         1.553e-05
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 0.236
+       }
+      }
+     },
+     "30": {
+      "successes": 447,
+      "loss_F_usd": 1010418.38,
+      "loss_P_usd": 1010418.38,
+      "pairs": 21984328,
+      "per_100k": 2.0333,
+      "censoring": {
+       "pairs_window_not_covered": 242871,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 242871,
+       "fully_observed": {
+        "pairs": 21741457,
+        "successes": 447,
+        "rate": 2.05598e-05,
+        "wilson95": [
+         1.874e-05,
+         2.256e-05
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 2.403
+       }
+      }
+     },
+     "90": {
+      "successes": 588,
+      "loss_F_usd": 1431441.78,
+      "loss_P_usd": 1431441.78,
+      "pairs": 21984328,
+      "per_100k": 2.6746,
+      "censoring": {
+       "pairs_window_not_covered": 1590992,
+       "successes_already_observed": 13,
+       "attempts_that_might_convert": 1590979,
+       "fully_observed": {
+        "pairs": 20393336,
+        "successes": 575,
+        "rate": 2.81955e-05,
+        "wilson95": [
+         2.598e-05,
+         3.06e-05
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 12.789
+       }
+      }
+     },
+     "180": {
+      "successes": 679,
+      "loss_F_usd": 1488691.33,
+      "loss_P_usd": 1488691.33,
+      "pairs": 21984328,
+      "per_100k": 3.0886,
+      "censoring": {
+       "pairs_window_not_covered": 3594765,
+       "successes_already_observed": 34,
+       "attempts_that_might_convert": 3594731,
+       "fully_observed": {
+        "pairs": 18389563,
+        "successes": 645,
+        "rate": 3.50742e-05,
+        "wilson95": [
+         3.247e-05,
+         3.789e-05
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 45.832
+       }
+      }
+     },
+     "end": {
+      "successes": 744,
+      "loss_F_usd": 1526159.59,
+      "loss_P_usd": 1526159.59,
+      "pairs": 21984328,
+      "per_100k": 3.3842
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 744,
+     "median_s": 1213177.5,
+     "share_within": {
+      "1h": 0.102151,
+      "1d": 0.215054,
+      "7d": 0.409946,
+      "30d": 0.600806,
+      "90d": 0.790323,
+      "180d": 0.912634
+     }
+    }
+   }
+  },
+  "d0": {
+   "arbitrum-one": {
+    "windows": {
+     "7": {
+      "successes": 2096,
+      "loss_F_usd": 28602316.62,
+      "loss_P_usd": 28612890.96,
+      "pairs": 6747107,
+      "per_100k": 31.0652,
+      "censoring": {
+       "pairs_window_not_covered": 11860,
+       "successes_already_observed": 1,
+       "attempts_that_might_convert": 11859,
+       "fully_observed": {
+        "pairs": 6735247,
+        "successes": 2095,
+        "rate": 0.0003110502,
+        "wilson95": [
+         0.00029801,
+         0.00032466
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 240909,
+        "recent_successes": 96,
+        "recent_rate": 0.0003984907,
+        "expected_further_successes": 4.726,
+        "bound_every_censored_attempt_converts": 11859
+       }
+      }
+     },
+     "30": {
+      "successes": 2393,
+      "loss_F_usd": 39260245.43,
+      "loss_P_usd": 39270819.78,
+      "pairs": 6747107,
+      "per_100k": 35.4671,
+      "censoring": {
+       "pairs_window_not_covered": 53105,
+       "successes_already_observed": 11,
+       "attempts_that_might_convert": 53094,
+       "fully_observed": {
+        "pairs": 6694002,
+        "successes": 2382,
+        "rate": 0.0003558409,
+        "wilson95": [
+         0.00034184,
+         0.00037042
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 387559,
+        "recent_successes": 135,
+        "recent_rate": 0.0003483341,
+        "expected_further_successes": 18.494,
+        "bound_every_censored_attempt_converts": 53094
+       }
+      }
+     },
+     "90": {
+      "successes": 2551,
+      "loss_F_usd": 50662902.21,
+      "loss_P_usd": 50673760.69,
+      "pairs": 6747107,
+      "per_100k": 37.8088,
+      "censoring": {
+       "pairs_window_not_covered": 128501,
+       "successes_already_observed": 45,
+       "attempts_that_might_convert": 128456,
+       "fully_observed": {
+        "pairs": 6618606,
+        "successes": 2506,
+        "rate": 0.0003786296,
+        "wilson95": [
+         0.0003641,
+         0.00039374
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 1524704,
+        "recent_successes": 258,
+        "recent_rate": 0.0001692132,
+        "expected_further_successes": 21.736,
+        "bound_every_censored_attempt_converts": 128456
+       }
+      }
+     },
+     "180": {
+      "successes": 2636,
+      "loss_F_usd": 59023818.81,
+      "loss_P_usd": 59035822.07,
+      "pairs": 6747107,
+      "per_100k": 39.0686,
+      "censoring": {
+       "pairs_window_not_covered": 235807,
+       "successes_already_observed": 98,
+       "attempts_that_might_convert": 235709,
+       "fully_observed": {
+        "pairs": 6511300,
+        "successes": 2538,
+        "rate": 0.0003897839,
+        "wilson95": [
+         0.00037491,
+         0.00040524
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 2807635,
+        "recent_successes": 723,
+        "recent_rate": 0.0002575121,
+        "expected_further_successes": 60.698,
+        "bound_every_censored_attempt_converts": 235709
+       }
+      }
+     },
+     "end": {
+      "successes": 2715,
+      "loss_F_usd": 86258610.42,
+      "loss_P_usd": 86289542.37,
+      "pairs": 6747107,
+      "per_100k": 40.2395
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 2715,
+     "median_s": 393.0,
+     "share_within": {
+      "1h": 0.626888,
+      "1d": 0.706077,
+      "7d": 0.772007,
+      "30d": 0.8814,
+      "90d": 0.939595,
+      "180d": 0.970902
+     }
+    }
+   },
+   "optimism": {
+    "windows": {
+     "7": {
+      "successes": 256,
+      "loss_F_usd": 900258.45,
+      "loss_P_usd": 900298.26,
+      "pairs": 2193977,
+      "per_100k": 11.6683,
+      "censoring": {
+       "pairs_window_not_covered": 239,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 239,
+       "fully_observed": {
+        "pairs": 2193738,
+        "successes": 256,
+        "rate": 0.0001166958,
+        "wilson95": [
+         0.00010325,
+         0.00013189
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 9210,
+        "recent_successes": 7,
+        "recent_rate": 0.0007600434,
+        "expected_further_successes": 0.182,
+        "bound_every_censored_attempt_converts": 239
+       }
+      }
+     },
+     "30": {
+      "successes": 280,
+      "loss_F_usd": 1067637.44,
+      "loss_P_usd": 1067677.25,
+      "pairs": 2193977,
+      "per_100k": 12.7622,
+      "censoring": {
+       "pairs_window_not_covered": 1194,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 1194,
+       "fully_observed": {
+        "pairs": 2192783,
+        "successes": 280,
+        "rate": 0.0001276916,
+        "wilson95": [
+         0.00011359,
+         0.00014355
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 42058,
+        "recent_successes": 9,
+        "recent_rate": 0.0002139902,
+        "expected_further_successes": 0.256,
+        "bound_every_censored_attempt_converts": 1194
+       }
+      }
+     },
+     "90": {
+      "successes": 316,
+      "loss_F_usd": 1253639.57,
+      "loss_P_usd": 1253679.38,
+      "pairs": 2193977,
+      "per_100k": 14.4031,
+      "censoring": {
+       "pairs_window_not_covered": 2784,
+       "successes_already_observed": 0,
+       "attempts_that_might_convert": 2784,
+       "fully_observed": {
+        "pairs": 2191193,
+        "successes": 316,
+        "rate": 0.0001442137,
+        "wilson95": [
+         0.00012917,
+         0.00016101
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 333983,
+        "recent_successes": 9,
+        "recent_rate": 2.69475e-05,
+        "expected_further_successes": 0.075,
+        "bound_every_censored_attempt_converts": 2784
+       }
+      }
+     },
+     "180": {
+      "successes": 335,
+      "loss_F_usd": 1392944.7,
+      "loss_P_usd": 1392984.51,
+      "pairs": 2193977,
+      "per_100k": 15.2691,
+      "censoring": {
+       "pairs_window_not_covered": 8662,
+       "successes_already_observed": 7,
+       "attempts_that_might_convert": 8655,
+       "fully_observed": {
+        "pairs": 2185315,
+        "successes": 328,
+        "rate": 0.0001500928,
+        "wilson95": [
+         0.00013471,
+         0.00016724
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 642020,
+        "recent_successes": 30,
+        "recent_rate": 4.67275e-05,
+        "expected_further_successes": 0.404,
+        "bound_every_censored_attempt_converts": 8655
+       }
+      }
+     },
+     "end": {
+      "successes": 344,
+      "loss_F_usd": 2169700.24,
+      "loss_P_usd": 2169740.05,
+      "pairs": 2193977,
+      "per_100k": 15.6793
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 344,
+     "median_s": 1054.0,
+     "share_within": {
+      "1h": 0.55814,
+      "1d": 0.633721,
+      "7d": 0.744186,
+      "30d": 0.813953,
+      "90d": 0.918605,
+      "180d": 0.973837
+     }
+    }
+   },
+   "base": {
+    "windows": {
+     "7": {
+      "successes": 1770,
+      "loss_F_usd": 3922987.57,
+      "loss_P_usd": 3998558.02,
+      "pairs": 13059188,
+      "per_100k": 13.5537,
+      "censoring": {
+       "pairs_window_not_covered": 8183,
+       "successes_already_observed": 1,
+       "attempts_that_might_convert": 8182,
+       "fully_observed": {
+        "pairs": 13051005,
+        "successes": 1769,
+        "rate": 0.0001355451,
+        "wilson95": [
+         0.00012937,
+         0.00014201
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 3520154,
+        "recent_successes": 137,
+        "recent_rate": 3.89188e-05,
+        "expected_further_successes": 0.318,
+        "bound_every_censored_attempt_converts": 8182
+       }
+      }
+     },
+     "30": {
+      "successes": 1864,
+      "loss_F_usd": 4655638.81,
+      "loss_P_usd": 4732170.84,
+      "pairs": 13059188,
+      "per_100k": 14.2735,
+      "censoring": {
+       "pairs_window_not_covered": 190276,
+       "successes_already_observed": 4,
+       "attempts_that_might_convert": 190272,
+       "fully_observed": {
+        "pairs": 12868912,
+        "successes": 1860,
+        "rate": 0.0001445344,
+        "wilson95": [
+         0.00013811,
+         0.00015125
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 3950014,
+        "recent_successes": 172,
+        "recent_rate": 4.35441e-05,
+        "expected_further_successes": 8.285,
+        "bound_every_censored_attempt_converts": 190272
+       }
+      }
+     },
+     "90": {
+      "successes": 1952,
+      "loss_F_usd": 5900654.54,
+      "loss_P_usd": 5977272.12,
+      "pairs": 13059188,
+      "per_100k": 14.9473,
+      "censoring": {
+       "pairs_window_not_covered": 1461914,
+       "successes_already_observed": 35,
+       "attempts_that_might_convert": 1461879,
+       "fully_observed": {
+        "pairs": 11597274,
+        "successes": 1917,
+        "rate": 0.0001652975,
+        "wilson95": [
+         0.00015806,
+         0.00017286
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 6121916,
+        "recent_successes": 214,
+        "recent_rate": 3.49564e-05,
+        "expected_further_successes": 51.102,
+        "bound_every_censored_attempt_converts": 1461879
+       }
+      }
+     },
+     "180": {
+      "successes": 2006,
+      "loss_F_usd": 7184274.04,
+      "loss_P_usd": 7260932.63,
+      "pairs": 13059188,
+      "per_100k": 15.3608,
+      "censoring": {
+       "pairs_window_not_covered": 3353196,
+       "successes_already_observed": 157,
+       "attempts_that_might_convert": 3353039,
+       "fully_observed": {
+        "pairs": 9705992,
+        "successes": 1849,
+        "rate": 0.0001905009,
+        "wilson95": [
+         0.00018201,
+         0.00019938
+        ]
+       },
+       "estimate": {
+        "assumption": "censored attempts convert at the rate of the fully observed pairs poisoned in the 180 days before E - W",
+        "recent_pairs": 7071986,
+        "recent_successes": 376,
+        "recent_rate": 5.31675e-05,
+        "expected_further_successes": 178.273,
+        "bound_every_censored_attempt_converts": 3353039
+       }
+      }
+     },
+     "end": {
+      "successes": 2027,
+      "loss_F_usd": 8102393.91,
+      "loss_P_usd": 8179173.84,
+      "pairs": 13059188,
+      "per_100k": 15.5216
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 2027,
+     "median_s": 448.0,
+     "share_within": {
+      "1h": 0.611248,
+      "1d": 0.671929,
+      "7d": 0.873212,
+      "30d": 0.919586,
+      "90d": 0.963,
+      "180d": 0.98964
+     }
+    }
+   },
+   "pooled": {
+    "note": "sum over the three chains, not over independent actors",
+    "windows": {
+     "7": {
+      "successes": 4122,
+      "loss_F_usd": 33425562.64,
+      "loss_P_usd": 33511747.24,
+      "pairs": 22000272,
+      "per_100k": 18.7361,
+      "censoring": {
+       "pairs_window_not_covered": 20282,
+       "successes_already_observed": 2,
+       "attempts_that_might_convert": 20280,
+       "fully_observed": {
+        "pairs": 21979990,
+        "successes": 4120,
+        "rate": 0.0001874432,
+        "wilson95": [
+         0.00018181,
+         0.00019325
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 5.226
+       }
+      }
+     },
+     "30": {
+      "successes": 4537,
+      "loss_F_usd": 44983521.68,
+      "loss_P_usd": 45070667.87,
+      "pairs": 22000272,
+      "per_100k": 20.6225,
+      "censoring": {
+       "pairs_window_not_covered": 244575,
+       "successes_already_observed": 15,
+       "attempts_that_might_convert": 244560,
+       "fully_observed": {
+        "pairs": 21755697,
+        "successes": 4522,
+        "rate": 0.0002078536,
+        "wilson95": [
+         0.00020188,
+         0.000214
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 27.035
+       }
+      }
+     },
+     "90": {
+      "successes": 4819,
+      "loss_F_usd": 57817196.32,
+      "loss_P_usd": 57904712.19,
+      "pairs": 22000272,
+      "per_100k": 21.9043,
+      "censoring": {
+       "pairs_window_not_covered": 1593199,
+       "successes_already_observed": 80,
+       "attempts_that_might_convert": 1593119,
+       "fully_observed": {
+        "pairs": 20407073,
+        "successes": 4739,
+        "rate": 0.0002322234,
+        "wilson95": [
+         0.00022571,
+         0.00023893
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 72.913
+       }
+      }
+     },
+     "180": {
+      "successes": 4977,
+      "loss_F_usd": 67601037.55,
+      "loss_P_usd": 67689739.21,
+      "pairs": 22000272,
+      "per_100k": 22.6224,
+      "censoring": {
+       "pairs_window_not_covered": 3597665,
+       "successes_already_observed": 262,
+       "attempts_that_might_convert": 3597403,
+       "fully_observed": {
+        "pairs": 18402607,
+        "successes": 4715,
+        "rate": 0.0002562137,
+        "wilson95": [
+         0.000249,
+         0.00026363
+        ]
+       },
+       "estimate": {
+        "expected_further_successes": 239.375
+       }
+      }
+     },
+     "end": {
+      "successes": 5086,
+      "loss_F_usd": 96530704.57,
+      "loss_P_usd": 96638456.26,
+      "pairs": 22000272,
+      "per_100k": 23.1179
+     }
+    },
+    "delay_to_first_payout": {
+     "pairs": 5086,
+     "median_s": 435.5,
+     "share_within": {
+      "1h": 0.616005,
+      "1d": 0.687574,
+      "7d": 0.81046,
+      "30d": 0.892057,
+      "90d": 0.947503,
+      "180d": 0.978569
+     }
+    }
+   }
+  }
+ }
+}
